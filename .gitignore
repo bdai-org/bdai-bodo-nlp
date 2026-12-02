@@ -24,3 +24,5 @@ Thumbs.db
 # Local temporary exports / scratch files
 *.bak
 *.tmp
+
+desktop.ini

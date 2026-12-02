@@ -3691,9 +3691,19 @@ class BodoDraftTranslator:
         # Disambiguate Bodo जा (transitive "eat" vs. intransitive "become / happen / be")
         # Only switch जा away from "eat" when:
         #   - "मा" is present ("What happened?") -> "happen"
-        #   - A non-edible predicate complement (adj or non-subject noun) is present -> "be" (in conditionals) or "become"
+        #   - A non-edible predicate complement (adj or non-subject noun) is present -> "be" (conditionals/imperatives) or "become"
         # Otherwise (e.g. "नों जा।", "नों जादो।", "आं ओंखाम जायो।", "बियो जादों।"), जा stays "eat"!
         if main_verb is not None and main_verb["stem"] == "जा":
+            is_imp_ja = (
+                main_verb["features"].get("mood") == "imperative"
+                or main_verb["features"].get("neg") == "neg_imp"
+                or (
+                    main_verb["features"].get("tense") is None
+                    and main_verb["features"].get("aspect") is None
+                    and main_verb["features"].get("mood") is None
+                    and main_verb["features"].get("neg") is None
+                )
+            )
             has_edible = any(
                 ch["stem"] in EDIBLE_OBJECTS
                 or ch["features"].get("case") == "ACC"
@@ -3707,7 +3717,8 @@ class BodoDraftTranslator:
                 and ch["features"].get("case") is None
                 and ch["stem"] not in EDIBLE_OBJECTS
                 and ch["stem"] not in BUILTIN_PRONOUNS
-                and idx_ch > 0  # complement after subject, or adjective
+                and not ch["features"].get("is_proper_noun")
+                and (idx_ch > 0 or is_imp_ja)
                 for idx_ch, ch in enumerate(chunks)
             ) or any(ch["features"].get("role") == "adj" for ch in chunks)
 
@@ -3715,7 +3726,9 @@ class BodoDraftTranslator:
                 if has_what_subj:
                     main_verb["stem_gloss"] = "happen"
                 elif has_non_edible_pred:
-                    if main_verb["features"].get("mood") in ("if_cond", "if_past_perf"):
+                    if main_verb["features"].get("mood") in ("if_cond", "if_past_perf") or (
+                        is_imp_ja and not main_verb["features"].get("modifiers")
+                    ):
                         main_verb["stem_gloss"] = "be"
                     else:
                         main_verb["stem_gloss"] = "become"
@@ -4372,7 +4385,25 @@ class BodoDraftTranslator:
             else:
                 out_parts.append(o["en"])
         for p in pred_chunks:
-            out_parts.append(p["en"])
+            p_en = p["en"]
+            if (
+                main_verb is not None
+                and main_verb["stem"] == "जा"
+                and main_verb["stem_gloss"] in ("be", "become")
+                and p["features"].get("role") == "noun"
+                and not p["features"].get("plural")
+                and not p["features"].get("is_proper_noun")
+                and p["features"].get("case") is None
+                and p["features"].get("mood") != "nominalized"
+                and p_en
+                and not p_en.strip().lower().startswith(EXISTING_DETERMINER_STARTS)
+                and p_en.strip().lower() not in NO_THE_NOUNS
+                and p_en.strip().lower() not in _BARE_ABSTRACT_EN
+                and (p.get("stem_gloss") or "").strip().lower() not in NO_THE_NOUNS
+                and (p.get("stem_gloss") or "").strip().lower() not in _BARE_ABSTRACT_EN
+            ):
+                p_en = f"{_indefinite_article_for(p_en)} {p_en}"
+            out_parts.append(p_en)
         for oc in other_chunks:
             if oc["features"]["role"] == "infinitive_verb":
                 out_parts.append(oc["en"])
