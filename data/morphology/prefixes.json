@@ -1,0 +1,2550 @@
+{
+  "meta": {
+    "title": "Bodo Prefixes — बर' रावनि सिगां बासेब आरो अनजिमा फोरमायथिग्रा सोदोबफोर",
+    "source": "Bodo Dictionary (bodo_prefixes.json) + Dr. Madhuram Boro's Gojou Rawkhanthi (complete: pp. 61-119, Numeral Definitives/Quantifiers, Affixes & Compounds) + Standard Bodo Grammar",
+    "total_entries": 64,
+    "ipa_convention": "bodo_g2p strict IPA (ɯ/ɔ, aspirated ʰ, ज=z, coda य/व=i/u)",
+    "book_notation_note": "Original book notation preserved in book_ipa ([ə]=ओ, [ɔ]=अ/', [əi]=ओइ/ै, [j]=ज, [y/w]=य/व)",
+    "schema_version": "2.0-pos-aware"
+  },
+  "prefixes": [
+    {
+      "id": "001",
+      "dict_id": null,
+      "prefix": "अ",
+      "homonym": null,
+      "category": "negative",
+      "variants": [],
+      "surface_forms": [
+        "अ"
+      ],
+      "ipa": "ɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ɔ"
+      ],
+      "r": [
+        "o"
+      ],
+      "b": [
+        "नङा एबा उलथा ओंथि दिन्थिनो सोदोबनि सिगाङाव फज'नाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "a negative/privative prefix ('un-, non-, not') used in loan and literary compounds"
+      ],
+      "examples": [
+        "असैथो",
+        "अगियान",
+        "अधोरोम",
+        "अलायक",
+        "अबोथोर"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 88, 98, 112)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "002",
+      "dict_id": "190",
+      "prefix": "अना",
+      "homonym": null,
+      "category": "negative",
+      "variants": [],
+      "surface_forms": [
+        "अना"
+      ],
+      "ipa": "ɔna",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ɔna"
+      ],
+      "r": [
+        "ona",
+        "onaa"
+      ],
+      "b": [
+        "मोनसे सिगां बासेब (बेयो सोदोबनि सिगाङाव जानानै ना, नङा, नंखाय, हामाफोर ओंथि बुजायो)"
+      ],
+      "e": [
+        "a negative prefix signifying no, not, bad, lacking, or un-/in-"
+      ],
+      "examples": [
+        "अनागारि",
+        "अनाहाम",
+        "अनासुबुं"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "003",
+      "dict_id": null,
+      "prefix": "आ",
+      "homonym": null,
+      "category": "kinship_possessive",
+      "variants": [],
+      "surface_forms": [
+        "आ"
+      ],
+      "ipa": "a",
+      "variant_ipa": {},
+      "book_ipa": [
+        "a"
+      ],
+      "r": [
+        "a",
+        "aa"
+      ],
+      "b": [
+        "गिबि सुबुंनि सोमोन्दो फोरमायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a 1st-person possessive kinship prefix ('my')"
+      ],
+      "examples": [
+        "आफा",
+        "आइ",
+        "आदा",
+        "आब'",
+        "आबौ"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "004",
+      "dict_id": null,
+      "prefix": "उन",
+      "homonym": null,
+      "category": "derivational_positional",
+      "variants": [],
+      "surface_forms": [
+        "उन"
+      ],
+      "ipa": "un",
+      "variant_ipa": {},
+      "book_ipa": [
+        "un"
+      ],
+      "r": [
+        "un"
+      ],
+      "b": [
+        "उनाव एबा उनथिं ओंथि फोरमायनो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a derivational prefix denoting 'after, behind, later, or remorseful'"
+      ],
+      "examples": [
+        "उन दाहा",
+        "उनदाहा",
+        "उनखालि",
+        "उनथिं"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "005",
+      "dict_id": null,
+      "prefix": "खादा",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "खादा"
+      ],
+      "ipa": "kʰada",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khada"
+      ],
+      "r": [
+        "khada",
+        "khaadaa"
+      ],
+      "b": [
+        "साननो हायि मुवाखौ आगजेंजों साननो एबा सुनो (Quantifier) बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a measure/container quantifier prefix used in counting basketfuls (e.g. खादासे माय)"
+      ],
+      "examples": [
+        "खादासे माय",
+        "खादानै माय"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 92)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "006",
+      "dict_id": null,
+      "prefix": "खाव",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "खाव"
+      ],
+      "ipa": "kʰau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khaw"
+      ],
+      "r": [
+        "khau"
+      ],
+      "b": [
+        "सिंखावनाय बाहागो साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting halved or split portions"
+      ],
+      "examples": [
+        "खावसे गय",
+        "खावसे फाथै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "007",
+      "dict_id": null,
+      "prefix": "खुरै",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "खुरै"
+      ],
+      "ipa": "kʰurɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khurəi"
+      ],
+      "r": [
+        "khurwi"
+      ],
+      "b": [
+        "साननो हायि मुवाखौ आगजेंजों साननो एबा सुनो (Quantifier) बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a measure/container quantifier prefix used in counting bowlfuls (e.g. खुरैसे ओंख्रि)"
+      ],
+      "examples": [
+        "खुरैसे ओंख्रि",
+        "खुरैनै ओंख्रि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 92)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "008",
+      "dict_id": "2573",
+      "prefix": "खेब",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "खेब"
+      ],
+      "ipa": "kʰeb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "kheb"
+      ],
+      "r": [
+        "kheb"
+      ],
+      "b": [
+        "बिसाननि सिगां बासेब (खेब एबा सम साननो बाहायग्रा)"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting times or occurrences"
+      ],
+      "examples": [
+        "खेबसे",
+        "खेबनै",
+        "खेबथाम"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "009",
+      "dict_id": null,
+      "prefix": "ग",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "ग"
+      ],
+      "ipa": "gɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔ"
+      ],
+      "r": [
+        "go"
+      ],
+      "b": [
+        "थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational prefix (vowel-harmonic allomorph of गो with /ɔ/)"
+      ],
+      "examples": [
+        "गथा",
+        "गब्लं"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "ɔ"
+    },
+    {
+      "id": "010",
+      "dict_id": "3479",
+      "prefix": "गं",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गं"
+      ],
+      "ipa": "gɔŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔŋ"
+      ],
+      "r": [
+        "gong"
+      ],
+      "b": [
+        "गोरा गिदिर मुवा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "न', गन आरिफोरखौ सानग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive used in counting large solid objects, houses, sticks, etc."
+      ],
+      "examples": [
+        "गंसे न'",
+        "गंनै न'",
+        "गंसे गन"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "011",
+      "dict_id": null,
+      "prefix": "गर",
+      "homonym": 1,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गर"
+      ],
+      "ipa": "gɔr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔr"
+      ],
+      "r": [
+        "gor"
+      ],
+      "b": [
+        "बेगर बादि जिराद साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting seed-like, grain-like, or small coin-like objects"
+      ],
+      "examples": [
+        "गरसे पैसा",
+        "गरसे फैसा",
+        "गरनै बेगर"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "012",
+      "dict_id": null,
+      "prefix": "गर",
+      "homonym": 2,
+      "category": "negative",
+      "variants": [],
+      "surface_forms": [
+        "गर"
+      ],
+      "ipa": "gɔr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔr"
+      ],
+      "r": [
+        "gor"
+      ],
+      "b": [
+        "नङा एबा गोरोबै ओंथि दिन्थिनो सोदोबनि सिगाङाव फज'नाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "a negative/privative prefix denoting 'mismatch, lack of, non-' (e.g. गर मिल)"
+      ],
+      "examples": [
+        "गर मिल",
+        "गरमिल"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 86)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "013",
+      "dict_id": null,
+      "prefix": "गा",
+      "homonym": 1,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गा"
+      ],
+      "ipa": "ga",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ga"
+      ],
+      "r": [
+        "ga",
+        "gaa"
+      ],
+      "b": [
+        "खेबसे दिन्थिनो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix denoting a single instance or unit of speech/matter"
+      ],
+      "examples": [
+        "गासे बाथ्रा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "014",
+      "dict_id": null,
+      "prefix": "गा",
+      "homonym": 2,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "गा"
+      ],
+      "ipa": "ga",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ga"
+      ],
+      "r": [
+        "ga",
+        "gaa"
+      ],
+      "b": [
+        "थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational prefix (vowel-harmonic allomorph of गो with /a/)"
+      ],
+      "examples": [
+        "गाहाम",
+        "गाहाय",
+        "गाज्रि"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "a"
+    },
+    {
+      "id": "015",
+      "dict_id": null,
+      "prefix": "गां",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गां"
+      ],
+      "ipa": "gaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gaŋ"
+      ],
+      "r": [
+        "gang",
+        "gaang"
+      ],
+      "b": [
+        "गुवार जिराद साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting flat and wide objects (books, sheets, paper, cloth)"
+      ],
+      "examples": [
+        "गांसे बिजाब",
+        "गांनै बिजाब"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "016",
+      "dict_id": null,
+      "prefix": "गारि",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गारि"
+      ],
+      "ipa": "gari",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gari"
+      ],
+      "r": [
+        "gari",
+        "gaari"
+      ],
+      "b": [
+        "साननो हानायखौबो सानाजासे जयै लाफाना साननो (Collective Quantifier) बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a collective/container quantifier prefix used in counting vehicle-loads or cartloads (e.g. गारिसे मानसि)"
+      ],
+      "examples": [
+        "गारिसे मानसि",
+        "गारिनै मानसि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 92)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "017",
+      "dict_id": null,
+      "prefix": "गि",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "गि"
+      ],
+      "ipa": "gi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gi"
+      ],
+      "r": [
+        "gi"
+      ],
+      "b": [
+        "थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational prefix (vowel-harmonic allomorph of गो with /i/)"
+      ],
+      "examples": [
+        "गिदिर",
+        "गिलिर",
+        "गिसि"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "i"
+    },
+    {
+      "id": "018",
+      "dict_id": null,
+      "prefix": "गु",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "गु"
+      ],
+      "ipa": "gu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gu"
+      ],
+      "r": [
+        "gu"
+      ],
+      "b": [
+        "थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational prefix (vowel-harmonic allomorph of गो with /u/)"
+      ],
+      "examples": [
+        "गुफुर",
+        "गुदुं",
+        "गुसु",
+        "गुवार",
+        "गुसुं"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "u"
+    },
+    {
+      "id": "019",
+      "dict_id": "3358",
+      "prefix": "गुर",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गुर"
+      ],
+      "ipa": "gur",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gur"
+      ],
+      "r": [
+        "gur"
+      ],
+      "b": [
+        "दाब्ले गुवार दिन्थिग्रा बिसाननि सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix denoting flat and wide things"
+      ],
+      "examples": [
+        "गुरसे",
+        "गुरनै"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "020",
+      "dict_id": null,
+      "prefix": "गे",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "गे"
+      ],
+      "ipa": "ge",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ge"
+      ],
+      "r": [
+        "ge"
+      ],
+      "b": [
+        "थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational prefix (vowel-harmonic allomorph of गो with /e/)"
+      ],
+      "examples": [
+        "गेदेर",
+        "गेजेर"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "e"
+    },
+    {
+      "id": "021",
+      "dict_id": null,
+      "prefix": "गो",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "गो"
+      ],
+      "ipa": "gɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gə"
+      ],
+      "r": [
+        "gw"
+      ],
+      "b": [
+        "थाइजा एबा थारजानिफ्राय थाइलालि (बिगुन) सोदोब दानो बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a productive adjectival prefix forming adjectives from verb or bound roots (vowel-harmonic with /ɯ/)"
+      ],
+      "examples": [
+        "गोथां",
+        "गोदान",
+        "गोलाव",
+        "गोजौ",
+        "गोदै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective",
+      "vowel_harmony": "ɯ"
+    },
+    {
+      "id": "022",
+      "dict_id": "3854",
+      "prefix": "जाब",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "जाब"
+      ],
+      "ipa": "zab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jab"
+      ],
+      "r": [
+        "jab",
+        "jaab"
+      ],
+      "b": [
+        "जाबनानै थानाय, थुब्रा ओंथि फोरमायग्रा बिसानारि सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting stacked, piled, or layered things"
+      ],
+      "examples": [
+        "जाबसे",
+        "जाबनै"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "023",
+      "dict_id": "4545",
+      "prefix": "थ",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "थ"
+      ],
+      "ipa": "tʰɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thɔ"
+      ],
+      "r": [
+        "tho"
+      ],
+      "b": [
+        "गन बादि गोलाव मुवा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "गथा मुवाखौ फोरमायनाय बिसाननि सिगाङाव बाहायजाग्रा बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used for solid long stick-like objects (e.g., firewood, sticks)"
+      ],
+      "examples": [
+        "थसे बन",
+        "थसे",
+        "थनै"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "024",
+      "dict_id": null,
+      "prefix": "थं",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "थं"
+      ],
+      "ipa": "tʰɔŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thɔŋ"
+      ],
+      "r": [
+        "thong"
+      ],
+      "b": [
+        "गिदिर गोथों गोलाव-मुवा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting large, straight, long objects (logs, trunks, posts)"
+      ],
+      "examples": [
+        "थंसे दंफां",
+        "थंनै दंफां"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "025",
+      "dict_id": null,
+      "prefix": "थर",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [
+        "दर"
+      ],
+      "surface_forms": [
+        "थर",
+        "दर"
+      ],
+      "ipa": "tʰɔr",
+      "variant_ipa": {
+        "दर": "dɔr"
+      },
+      "book_ipa": [
+        "thɔr",
+        "dɔr"
+      ],
+      "r": [
+        "thor",
+        "dor"
+      ],
+      "b": [
+        "दुलुर जिराद साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting round or lump-shaped objects (potatoes, clods of earth)"
+      ],
+      "examples": [
+        "थरसे हाथर",
+        "दरसे आलु"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "026",
+      "dict_id": "4667",
+      "prefix": "थाइ",
+      "homonym": 1,
+      "category": "derivational_botanical",
+      "variants": [
+        "थाय"
+      ],
+      "surface_forms": [
+        "थाइ",
+        "थाय"
+      ],
+      "ipa": "tʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thai",
+        "thay"
+      ],
+      "r": [
+        "thai",
+        "thaai"
+      ],
+      "b": [
+        "फिथाइ थायग्रा हारिनि बिफां दिन्थिग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a prefix denoting fruits and fruit-bearing trees"
+      ],
+      "examples": [
+        "थाइजौ",
+        "थायजौ",
+        "थाइगिर",
+        "थाइस्रि"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "027",
+      "dict_id": "4666",
+      "prefix": "थाइ",
+      "homonym": 2,
+      "category": "numeral_definitive",
+      "variants": [
+        "थाय"
+      ],
+      "surface_forms": [
+        "थाइ",
+        "थाय"
+      ],
+      "ipa": "tʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thai",
+        "thay"
+      ],
+      "r": [
+        "thai",
+        "thaai"
+      ],
+      "b": [
+        "फिथाइ बादि जिरादनि थाखाय बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "फिथाइ हारिखौ अन्जिमा फोरमायनायाव बाहायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting fruits, round objects, and rupees"
+      ],
+      "examples": [
+        "थाइसे थाखा",
+        "थाइसे थाइजौ",
+        "थाइनै थाखा"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "028",
+      "dict_id": null,
+      "prefix": "दा",
+      "homonym": null,
+      "category": "negative_imperative",
+      "variants": [],
+      "surface_forms": [
+        "दा"
+      ],
+      "ipa": "da",
+      "variant_ipa": {},
+      "book_ipa": [
+        "da"
+      ],
+      "r": [
+        "da",
+        "daa"
+      ],
+      "b": [
+        "खावलायनाय महराव बादा होनो (Negative Imperative) थाइजानि सिगाङाव फज'नाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "a negative imperative verbal prefix ('do not ...') attached before verb roots"
+      ],
+      "examples": [
+        "दाजा",
+        "दाफै",
+        "दाथां"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 72, 76)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": null
+    },
+    {
+      "id": "029",
+      "dict_id": null,
+      "prefix": "दाब",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "दाब"
+      ],
+      "ipa": "dab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dab"
+      ],
+      "r": [
+        "dab",
+        "daab"
+      ],
+      "b": [
+        "जायगा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting places or plots of land"
+      ],
+      "examples": [
+        "दाबसे हा",
+        "दाबनै हा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "030",
+      "dict_id": "5383",
+      "prefix": "दों",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "दों"
+      ],
+      "ipa": "dɯŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dəŋ"
+      ],
+      "r": [
+        "dwng"
+      ],
+      "b": [
+        "दिरुं, सिरि, खनथाइ, मेथाइफोरखौ साननायनि सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting ropes, strings, lines, poems, and songs"
+      ],
+      "examples": [
+        "दोंसे दिरुं",
+        "दोंसे मेथाइ",
+        "दोंनै खन्थाइ"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "031",
+      "dict_id": null,
+      "prefix": "ना",
+      "homonym": null,
+      "category": "negative",
+      "variants": [],
+      "surface_forms": [
+        "ना"
+      ],
+      "ipa": "na",
+      "variant_ipa": {},
+      "book_ipa": [
+        "na"
+      ],
+      "r": [
+        "na",
+        "naa"
+      ],
+      "b": [
+        "नङा एबा गोरोबै ओंथि दिन्थिनो सोदोबनि सिगाङाव फज'नाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "a negative prefix denoting 'not, un-, unworthy' (loan prefix, e.g. नालायक)"
+      ],
+      "examples": [
+        "नालायक"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 86)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "032",
+      "dict_id": null,
+      "prefix": "नों",
+      "homonym": null,
+      "category": "kinship_possessive",
+      "variants": [],
+      "surface_forms": [
+        "नों"
+      ],
+      "ipa": "nɯŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nəŋ"
+      ],
+      "r": [
+        "nwng"
+      ],
+      "b": [
+        "नैथि सुबुंनि सोमोन्दो फोरमायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a 2nd-person possessive kinship prefix ('your')"
+      ],
+      "examples": [
+        "नोंफा",
+        "नोंमा",
+        "नोंनानाव",
+        "नोंहामजो"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "033",
+      "dict_id": "5918",
+      "prefix": "फ",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फ"
+      ],
+      "ipa": "pʰɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phɔ"
+      ],
+      "r": [
+        "pho"
+      ],
+      "b": [
+        "बिमावनि सिगां बाहायफ्लायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix used before verb roots"
+      ],
+      "examples": [
+        "फज'",
+        "फसाव",
+        "फखा"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "ɔ"
+    },
+    {
+      "id": "034",
+      "dict_id": "5920",
+      "prefix": "फं",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "फं"
+      ],
+      "ipa": "pʰɔŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phɔŋ"
+      ],
+      "r": [
+        "phong"
+      ],
+      "b": [
+        "बाथ्रानि बिसान फोरमायनाय सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting sentences, words, or utterances"
+      ],
+      "examples": [
+        "फंसे बाथ्रा",
+        "फंनै बाथ्रा"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "035",
+      "dict_id": "5969",
+      "prefix": "फा",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फा"
+      ],
+      "ipa": "pʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "pha"
+      ],
+      "r": [
+        "pha",
+        "phaa"
+      ],
+      "b": [
+        "थांखि गैयि बिमावनि सिगां बाहायजाग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix used before intransitive verb roots"
+      ],
+      "examples": [
+        "फाहाम",
+        "फाथां",
+        "फाजां"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "a"
+    },
+    {
+      "id": "036",
+      "dict_id": "5976",
+      "prefix": "फां",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "फां"
+      ],
+      "ipa": "pʰaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phaŋ"
+      ],
+      "r": [
+        "phang",
+        "phaang"
+      ],
+      "b": [
+        "बिफां बायदिखौ साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "बिफांनि अन्जिमानि सिगाङाव बाहायनाय सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting trees and plants"
+      ],
+      "examples": [
+        "फांसे गय बिफां",
+        "फांनै बिफां"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "037",
+      "dict_id": null,
+      "prefix": "फालो",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "फालो"
+      ],
+      "ipa": "pʰalɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phalə"
+      ],
+      "r": [
+        "phalw",
+        "phaalw"
+      ],
+      "b": [
+        "जथाइ साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting herds, flocks, or groups"
+      ],
+      "examples": [
+        "फालोसे मोसौ",
+        "फालोनै हांसो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "038",
+      "dict_id": "6120",
+      "prefix": "फि",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फि"
+      ],
+      "ipa": "pʰi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phi"
+      ],
+      "r": [
+        "phi"
+      ],
+      "b": [
+        "थांखि गैयि बिमावजों दाजाबजाग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix attached to intransitive verb roots"
+      ],
+      "examples": [
+        "फिदिं",
+        "फिसि",
+        "फिथार"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "i"
+    },
+    {
+      "id": "039",
+      "dict_id": null,
+      "prefix": "फु",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फु"
+      ],
+      "ipa": "pʰu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phu"
+      ],
+      "r": [
+        "phu"
+      ],
+      "b": [
+        "थांखि गैयि बिमावखौ मावहोग्रा खालामनो बाहायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix (vowel-harmonic with /u/, completing the फ/फा/फि/फु/फे/फो series)"
+      ],
+      "examples": [
+        "फुथु",
+        "फुदुं",
+        "फुदुइ"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "u"
+    },
+    {
+      "id": "040",
+      "dict_id": "6218",
+      "prefix": "फे",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फे"
+      ],
+      "ipa": "pʰe",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phe"
+      ],
+      "r": [
+        "phe"
+      ],
+      "b": [
+        "थानाय आरो थांखि गैयि बिमावजों बाहायग्रा बुजायनाय सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix used before intransitive verb roots"
+      ],
+      "examples": [
+        "फेदेर",
+        "फेसेम",
+        "फेरान"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "e"
+    },
+    {
+      "id": "041",
+      "dict_id": "6249",
+      "prefix": "फेर",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "फेर"
+      ],
+      "ipa": "pʰer",
+      "variant_ipa": {},
+      "book_ipa": [
+        "pher"
+      ],
+      "r": [
+        "pher"
+      ],
+      "b": [
+        "मोखांखौ साननायनि सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting faces"
+      ],
+      "examples": [
+        "फेरसे मोखां",
+        "फेरनै"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "042",
+      "dict_id": "6075",
+      "prefix": "फो",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "फो"
+      ],
+      "ipa": "pʰɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phə"
+      ],
+      "r": [
+        "phw"
+      ],
+      "b": [
+        "मालायखौ मावहोग्रा फोरमायनाय सिगां बासेब"
+      ],
+      "e": [
+        "a causative verbal prefix denoting 'to cause someone/something to do'"
+      ],
+      "examples": [
+        "फोरों",
+        "फोजोब",
+        "फोसाव",
+        "फोथां"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "ɯ"
+    },
+    {
+      "id": "043",
+      "dict_id": "7028",
+      "prefix": "बार",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "बार"
+      ],
+      "ipa": "bar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bar"
+      ],
+      "r": [
+        "bar",
+        "baar"
+      ],
+      "b": [
+        "बिबारखौ सानग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting flowers"
+      ],
+      "examples": [
+        "बारसे बिबार",
+        "बारनै बिबार"
+      ],
+      "source": "Bodo Dictionary",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "044",
+      "dict_id": null,
+      "prefix": "बि",
+      "homonym": null,
+      "category": "derivational_nominal",
+      "variants": [],
+      "surface_forms": [
+        "बि"
+      ],
+      "ipa": "bi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bi"
+      ],
+      "r": [
+        "bi"
+      ],
+      "b": [
+        "सोमोन्दो, बिफां-लाइफां आरो देहानि बाहागो फोरमायग्रा मुंमा सोदोबनि सिगां दाजाबदा"
+      ],
+      "e": [
+        "a nominal prefix used in 3rd-person kinship terms, botanical parts, and body-part nouns"
+      ],
+      "examples": [
+        "बिलाइ",
+        "बिफां",
+        "बिबार",
+        "बिफा",
+        "बिमा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "045",
+      "dict_id": null,
+      "prefix": "बे",
+      "homonym": null,
+      "category": "negative",
+      "variants": [],
+      "surface_forms": [
+        "बे"
+      ],
+      "ipa": "be",
+      "variant_ipa": {},
+      "book_ipa": [
+        "be"
+      ],
+      "r": [
+        "be"
+      ],
+      "b": [
+        "बेरेखा एबा उलथा ओंथि दिन्थिनो सोदोबनि सिगाङाव फज'नाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "a negative/privative prefix denoting 'against, without, contrary to' (e.g. बेधोरोम, बेआइन, बेखायदा)"
+      ],
+      "examples": [
+        "बेधोरोम",
+        "बेआइन",
+        "बे खायदा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 112)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "vowel_harmony": null
+    },
+    {
+      "id": "046",
+      "dict_id": null,
+      "prefix": "महन",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "महन"
+      ],
+      "ipa": "mɔhɔn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mɔhɔn"
+      ],
+      "r": [
+        "mohon"
+      ],
+      "b": [
+        "साननो हायि मुवाखौ आगजेंजों सुनो (Quantifier) बाहायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a weight/measure quantifier prefix used in counting maunds (~40 kg, e.g. महनसे मायरं)"
+      ],
+      "examples": [
+        "महनसे मायरं",
+        "महननै मायरं"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 92)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "047",
+      "dict_id": "7784",
+      "prefix": "मा",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "मा"
+      ],
+      "ipa": "ma",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ma"
+      ],
+      "r": [
+        "ma",
+        "maa"
+      ],
+      "b": [
+        "गुबुन जिउ जुनाद साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "मानसिनि अनगायै गासैबो जिउ जुनारफोरखौ फोरमायनाय सोदोबनि सिगाङाव बाहायनाय बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting non-human living beings (animals, birds, insects, worms, etc.)"
+      ],
+      "examples": [
+        "मासे दाउ",
+        "मानै मोसौ"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "048",
+      "dict_id": null,
+      "prefix": "मुथा",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "मुथा"
+      ],
+      "ipa": "mutʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mutha"
+      ],
+      "r": [
+        "mutha",
+        "muthaa"
+      ],
+      "b": [
+        "मोजोमजासे मुवा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting handfuls or small bundles"
+      ],
+      "examples": [
+        "मुथासे खुन्दुं",
+        "मुथानै खुन्दुं"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "049",
+      "dict_id": null,
+      "prefix": "मोन",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "मोन"
+      ],
+      "ipa": "mɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mən"
+      ],
+      "r": [
+        "mwn"
+      ],
+      "b": [
+        "गेजेरारि जिराद साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a general numeral definitive prefix used in counting miscellaneous, abstract, or unspecified objects"
+      ],
+      "examples": [
+        "मोनसे खोथा",
+        "मोननै खोथा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "050",
+      "dict_id": null,
+      "prefix": "स",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "स",
+        "स'"
+      ],
+      "ipa": "sɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sɔ"
+      ],
+      "r": [
+        "so"
+      ],
+      "b": [
+        "गज' मुवा सुनो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting long segmented or jointed stalks (e.g., sugarcane)"
+      ],
+      "examples": [
+        "ससे खुसेर",
+        "सनै खुसेर"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "051",
+      "dict_id": "8906",
+      "prefix": "सा",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "सा"
+      ],
+      "ipa": "sa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sa"
+      ],
+      "r": [
+        "sa",
+        "saa"
+      ],
+      "b": [
+        "मानसि साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब",
+        "सुबुंनि अन्जिमानि सिगाङाव बाहायनाय सिगां बासेब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting human beings (persons)"
+      ],
+      "examples": [
+        "सासे मानसि",
+        "सानै मानसि"
+      ],
+      "source": "Bodo Dictionary; Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "052",
+      "dict_id": null,
+      "prefix": "सि",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "सि"
+      ],
+      "ipa": "si",
+      "variant_ipa": {},
+      "book_ipa": [
+        "si"
+      ],
+      "r": [
+        "si"
+      ],
+      "b": [
+        "थांखि गैयि बिमावखौ मावहोग्रा खालामनो बाहायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative/transitivizing verbal prefix (vowel-harmonic with /i/)"
+      ],
+      "examples": [
+        "सिखार",
+        "सिफाय"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "i"
+    },
+    {
+      "id": "053",
+      "dict_id": null,
+      "prefix": "सु",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "सु"
+      ],
+      "ipa": "su",
+      "variant_ipa": {},
+      "book_ipa": [
+        "su"
+      ],
+      "r": [
+        "su"
+      ],
+      "b": [
+        "थांखि गैयि बिमावखौ मावहोग्रा खालामनो बाहायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative/transitivizing verbal prefix (vowel-harmonic with /u/)"
+      ],
+      "examples": [
+        "सुफुं",
+        "सुस्रां",
+        "सुहाब"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "u"
+    },
+    {
+      "id": "054",
+      "dict_id": null,
+      "prefix": "सो",
+      "homonym": null,
+      "category": "causative",
+      "variants": [],
+      "surface_forms": [
+        "सो"
+      ],
+      "ipa": "sɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sə"
+      ],
+      "r": [
+        "sw"
+      ],
+      "b": [
+        "थांखि गैयि बिमावखौ मावहोग्रा खालामनो बाहायग्रा सिगां बासेब"
+      ],
+      "e": [
+        "a causative/transitivizing verbal prefix (vowel-harmonic with /ɯ/)"
+      ],
+      "examples": [
+        "सोमाव",
+        "सोरजि"
+      ],
+      "source": "Standard Bodo Grammar (harmonic/paradigm companion)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb",
+      "vowel_harmony": "ɯ"
+    },
+    {
+      "id": "055",
+      "dict_id": null,
+      "prefix": "हालि",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "हालि"
+      ],
+      "ipa": "hali",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hali"
+      ],
+      "r": [
+        "hali",
+        "haali"
+      ],
+      "b": [
+        "ज'रा साननो बाहायग्रा अनजिमा फोरमायथिग्रा सोदोब"
+      ],
+      "e": [
+        "a numeral definitive prefix used in counting pairs or yokes (e.g., pair of buffaloes or bullocks)"
+      ],
+      "examples": [
+        "हालिसे मैसो",
+        "हालिनै मोसौ"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "056",
+      "dict_id": null,
+      "prefix": "फि",
+      "homonym": 2,
+      "category": "derivational_nominal",
+      "variants": [],
+      "surface_forms": [
+        "फि"
+      ],
+      "ipa": "pʰi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phi"
+      ],
+      "r": [
+        "phi"
+      ],
+      "b": [
+        "उजेर सुबुंनि सोमोन्दो, बिफां-फिथाइ आरो देहानि बाहागो फोरमायग्रा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a 3rd-person kinship, botanical, and body-part nominal prefix (allomorph of बि-)"
+      ],
+      "examples": [
+        "फिफा",
+        "फिसाइ",
+        "फिथाइ",
+        "फिफां"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, pp. 11-12)",
+      "cross_ref": "बि",
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "057",
+      "dict_id": null,
+      "prefix": "बे",
+      "homonym": 2,
+      "category": "derivational_nominal",
+      "variants": [],
+      "surface_forms": [
+        "बे"
+      ],
+      "ipa": "be",
+      "variant_ipa": {},
+      "book_ipa": [
+        "be"
+      ],
+      "r": [
+        "be"
+      ],
+      "b": [
+        "देहा आरो बिफां-लाइफांनि बाहागो फोरमायग्रा मुंमा सिगां दाजाबदा"
+      ],
+      "e": [
+        "a nominal prefix forming body-part and botanical nouns"
+      ],
+      "examples": [
+        "बेदर",
+        "बेगें",
+        "बेगर",
+        "बेनदों"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 11)",
+      "cross_ref": "बि",
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "058",
+      "dict_id": null,
+      "prefix": "नोम",
+      "homonym": null,
+      "category": "kinship_possessive",
+      "variants": [
+        "नो"
+      ],
+      "surface_forms": [
+        "नोम",
+        "नो"
+      ],
+      "ipa": "nɯm",
+      "variant_ipa": {
+        "नो": "nɯ"
+      },
+      "book_ipa": [
+        "nəm",
+        "nə"
+      ],
+      "r": [
+        "nwm",
+        "nw"
+      ],
+      "b": [
+        "गेजेर सुबुंनि सोमोन्दो फोरमायग्रा रिंसार गोरोबनाय सिगां दाजाबदा"
+      ],
+      "e": [
+        "morphophonemic 2nd-person possessive kinship prefix ('your', variant of नों- before labials)"
+      ],
+      "examples": [
+        "नोम्फा",
+        "नोमबियाइ",
+        "नोमा"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 10)",
+      "cross_ref": "नों",
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "vowel_harmony": null
+    },
+    {
+      "id": "059",
+      "dict_id": null,
+      "prefix": "दाबोर",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "दाबोर"
+      ],
+      "ipa": "dabɔr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dabɔr"
+      ],
+      "r": [
+        "dabor",
+        "daabor"
+      ],
+      "b": [
+        "दोनजायारि सानग्रा (Container Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "container quantifier prefix for basinfuls/bowlfuls of liquid (e.g. दाबोरसे दै)"
+      ],
+      "examples": [
+        "दाबोरसे दै"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 13)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "060",
+      "dict_id": null,
+      "prefix": "थोरसि",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "थोरसि"
+      ],
+      "ipa": "tʰɯrsi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thərsi"
+      ],
+      "r": [
+        "thwrsi"
+      ],
+      "b": [
+        "दोनजायारि सानग्रा (Container Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "container quantifier prefix for platefuls (e.g. थोरसिसे ओंखाम)"
+      ],
+      "examples": [
+        "थोरसिसे ओंखाम"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 13)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "061",
+      "dict_id": null,
+      "prefix": "हान्जा",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "हान्जा"
+      ],
+      "ipa": "hanza",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hanja"
+      ],
+      "r": [
+        "hanja",
+        "haanjaa"
+      ],
+      "b": [
+        "जथाय सानग्रा (Collective Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "collective quantifier prefix for groups or crowds (e.g. हान्जासे मानसि)"
+      ],
+      "examples": [
+        "हान्जासे मानसि"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 13)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "062",
+      "dict_id": null,
+      "prefix": "नाव",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "नाव"
+      ],
+      "ipa": "nau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naw"
+      ],
+      "r": [
+        "nau"
+      ],
+      "b": [
+        "दोनजायारि सानग्रा (Container Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "container quantifier prefix for boatloads (e.g. नावसे माइ)"
+      ],
+      "examples": [
+        "नावसे माइ"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 13)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "063",
+      "dict_id": null,
+      "prefix": "सिरि",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "सिरि"
+      ],
+      "ipa": "siri",
+      "variant_ipa": {},
+      "book_ipa": [
+        "siri"
+      ],
+      "r": [
+        "siri"
+      ],
+      "b": [
+        "फारि एबा सिरि सानग्रा (Collective Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "collective quantifier prefix for rows or lines (e.g. सिरिसे न')"
+      ],
+      "examples": [
+        "सिरिसे न'"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 13)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    },
+    {
+      "id": "064",
+      "dict_id": null,
+      "prefix": "गलि",
+      "homonym": null,
+      "category": "numeral_definitive",
+      "variants": [],
+      "surface_forms": [
+        "गलि"
+      ],
+      "ipa": "gɔli",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔli"
+      ],
+      "r": [
+        "goli"
+      ],
+      "b": [
+        "थख' सानग्रा (Collective Quantifier) सिगां दाजाबदा"
+      ],
+      "e": [
+        "collective quantifier prefix for cowshed-fulls of cattle (e.g. गलिसे मोसौ)"
+      ],
+      "examples": [
+        "गलिसे मोसौ"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 21)",
+      "cross_ref": null,
+      "affix_type": "prefix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": "numeral",
+      "vowel_harmony": null
+    }
+  ]
+}

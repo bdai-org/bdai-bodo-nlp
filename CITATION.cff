@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the BDAI Bodo linguistic datasets, please cite it as below."
+title: "BDAI Bodo (brx) NLP Toolkit: G2P, Morphology, Dictionary & Rule-Based Translator"
+type: software
+authors:
+  - family-names: "Daimary"
+    given-names: "Anjay"
+    affiliation: "Bodo Digital Archive Initiative (BDAI)"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: MIT
+keywords:
+  - Bodo language
+  - brx
+  - Grapheme-to-Phoneme
+  - morphological analyzer
+  - rule-based machine translation
+  - low-resource NLP

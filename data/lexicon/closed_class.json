@@ -1,0 +1,1359 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "description": "Bodo closed-class pronouns, WH-words, numerals, particles, and core function words",
+    "sources": [
+      "Dr. Madhuram Boro — Gojou Rawkhanthi",
+      "Dr. Swarna Prabha Chainary — Boro Rawkhanthi"
+    ],
+    "license": "CC-BY-4.0"
+  },
+  "pronouns": {
+    "आं": {
+      "nom": "I",
+      "obj": "me",
+      "gen": "my",
+      "person": 1,
+      "num": "sg"
+    },
+    "जों": {
+      "nom": "we",
+      "obj": "us",
+      "gen": "our",
+      "person": 1,
+      "num": "pl"
+    },
+    "नों": {
+      "nom": "you",
+      "obj": "you",
+      "gen": "your",
+      "person": 2,
+      "num": "sg"
+    },
+    "नोंसोर": {
+      "nom": "you",
+      "obj": "you",
+      "gen": "your",
+      "person": 2,
+      "num": "pl"
+    },
+    "नोंथां": {
+      "nom": "you",
+      "obj": "you",
+      "gen": "your",
+      "person": 2,
+      "num": "sg",
+      "hon": true
+    },
+    "नोंथांमोन": {
+      "nom": "you",
+      "obj": "you",
+      "gen": "your",
+      "person": 2,
+      "num": "pl",
+      "hon": true
+    },
+    "बि": {
+      "nom": "he/she",
+      "obj": "him/her",
+      "gen": "his/her",
+      "person": 3,
+      "num": "sg"
+    },
+    "बियो": {
+      "nom": "he/she",
+      "obj": "him/her",
+      "gen": "his/her",
+      "person": 3,
+      "num": "sg"
+    },
+    "बिसोर": {
+      "nom": "they",
+      "obj": "them",
+      "gen": "their",
+      "person": 3,
+      "num": "pl"
+    },
+    "बिसोरो": {
+      "nom": "they",
+      "obj": "them",
+      "gen": "their",
+      "person": 3,
+      "num": "pl"
+    },
+    "बिथां": {
+      "nom": "he/she",
+      "obj": "him/her",
+      "gen": "his/her",
+      "person": 3,
+      "num": "sg",
+      "hon": true
+    },
+    "बिथांमोन": {
+      "nom": "they",
+      "obj": "them",
+      "gen": "their",
+      "person": 3,
+      "num": "pl",
+      "hon": true
+    },
+    "बे": {
+      "nom": "this",
+      "obj": "this",
+      "gen": "its",
+      "person": 3,
+      "num": "sg"
+    },
+    "बेयो": {
+      "nom": "it",
+      "obj": "it",
+      "gen": "its",
+      "person": 3,
+      "num": "sg"
+    },
+    "बै": {
+      "nom": "that",
+      "obj": "that",
+      "gen": "that's",
+      "person": 3,
+      "num": "sg"
+    },
+    "बैयो": {
+      "nom": "that",
+      "obj": "that",
+      "gen": "that's",
+      "person": 3,
+      "num": "sg"
+    },
+    "सोर": {
+      "nom": "who",
+      "obj": "whom",
+      "gen": "whose",
+      "person": 3,
+      "num": "sg",
+      "wh": true
+    },
+    "मा": {
+      "nom": "what",
+      "obj": "what",
+      "gen": "of what",
+      "person": 3,
+      "num": "sg",
+      "wh": true
+    },
+    "जाय": {
+      "nom": "who",
+      "obj": "whom",
+      "gen": "whose",
+      "person": 3,
+      "num": "sg"
+    },
+    "बयबो": {
+      "nom": "everyone",
+      "obj": "everyone",
+      "gen": "everyone's",
+      "person": 3,
+      "num": "sg"
+    },
+    "रावबो": {
+      "nom": "nobody",
+      "obj": "anyone",
+      "gen": "nobody's",
+      "person": 3,
+      "num": "sg"
+    },
+    "गाव": {
+      "nom": "self",
+      "obj": "oneself",
+      "gen": "one's own",
+      "person": 3,
+      "num": "sg"
+    },
+    "जेबो": {
+      "nom": "nothing",
+      "obj": "anything",
+      "gen": "nothing's",
+      "person": 3,
+      "num": "sg"
+    }
+  },
+  "wh_words": {
+    "मा": {
+      "en": "what",
+      "wh_kind": "what_det"
+    },
+    "माखौ": {
+      "en": "what",
+      "wh_kind": "obj"
+    },
+    "सोर": {
+      "en": "who",
+      "wh_kind": "subj"
+    },
+    "सोरखौ": {
+      "en": "whom",
+      "wh_kind": "obj"
+    },
+    "सोरनि": {
+      "en": "whose",
+      "wh_kind": "det"
+    },
+    "सोरजों": {
+      "en": "with whom",
+      "wh_kind": "adv"
+    },
+    "सोरनो": {
+      "en": "to whom",
+      "wh_kind": "adv"
+    },
+    "बबे": {
+      "en": "which",
+      "wh_kind": "det"
+    },
+    "माबे": {
+      "en": "which",
+      "wh_kind": "det"
+    },
+    "बबेखौ": {
+      "en": "which one",
+      "wh_kind": "obj"
+    },
+    "बबेनि": {
+      "en": "from which",
+      "wh_kind": "adv"
+    },
+    "बबेयाव": {
+      "en": "where",
+      "wh_kind": "adv"
+    },
+    "बबाव": {
+      "en": "where",
+      "wh_kind": "adv"
+    },
+    "बहा": {
+      "en": "where",
+      "wh_kind": "adv"
+    },
+    "बहाय": {
+      "en": "where",
+      "wh_kind": "adv"
+    },
+    "बहानिफ्राय": {
+      "en": "where ... from",
+      "wh_kind": "adv"
+    },
+    "माब्ला": {
+      "en": "when",
+      "wh_kind": "adv"
+    },
+    "माला": {
+      "en": "when",
+      "wh_kind": "adv"
+    },
+    "मानो": {
+      "en": "why",
+      "wh_kind": "adv"
+    },
+    "माबोरै": {
+      "en": "how",
+      "wh_kind": "adv"
+    },
+    "माब्रै": {
+      "en": "how",
+      "wh_kind": "adv"
+    },
+    "बेसे": {
+      "en": "how much",
+      "wh_kind": "det"
+    },
+    "बेसेबां": {
+      "en": "how much/many",
+      "wh_kind": "det"
+    }
+  },
+  "numerals": {
+    "लाथिखʼ": "zero",
+    "से": "one",
+    "नै": "two",
+    "थाम": "three",
+    "ब्रै": "four",
+    "बा": "five",
+    "दʼ": "six",
+    "द": "six",
+    "स्नि": "seven",
+    "दाइन": "eight",
+    "गु": "nine",
+    "जि": "ten",
+    "जिसे": "eleven",
+    "जिनै": "twelve",
+    "जिथाम": "thirteen",
+    "जिब्रै": "fourteen",
+    "जिबा": "fifteen",
+    "नैजि": "twenty",
+    "थामजि": "thirty",
+    "ब्रैजि": "forty",
+    "बाजि": "fifty",
+    "सेजौ": "one hundred",
+    "रोजा": "thousand"
+  },
+  "function_words": {
+    "दं": {
+      "pos": "v.aux.",
+      "gloss": "exist"
+    },
+    "दङ": {
+      "pos": "v.aux.",
+      "gloss": "exist"
+    },
+    "दों": {
+      "pos": "v.aux.",
+      "gloss": "exist"
+    },
+    "दंमोन": {
+      "pos": "v.aux.",
+      "gloss": "existed"
+    },
+    "गैया": {
+      "pos": "v.aux.",
+      "gloss": "not exist"
+    },
+    "गै": {
+      "pos": "v.aux.",
+      "gloss": "not exist"
+    },
+    "नङा": {
+      "pos": "v.aux.",
+      "gloss": "be not"
+    },
+    "नङामोन": {
+      "pos": "v.aux.",
+      "gloss": "was not"
+    },
+    "नंगौ": {
+      "pos": "v.aux.",
+      "gloss": "be true"
+    },
+    "नां": {
+      "pos": "v.",
+      "gloss": "need"
+    },
+    "नांगौ": {
+      "pos": "v.aux.",
+      "gloss": "need"
+    },
+    "नाङा": {
+      "pos": "v.aux.",
+      "gloss": "need"
+    },
+    "आरो": {
+      "pos": "conj.",
+      "gloss": "and"
+    },
+    "एबा": {
+      "pos": "conj.",
+      "gloss": "or"
+    },
+    "नाथाय": {
+      "pos": "conj.",
+      "gloss": "but"
+    },
+    "थेवबो": {
+      "pos": "conj.",
+      "gloss": "however"
+    },
+    "दि": {
+      "pos": "conj.",
+      "gloss": "that"
+    },
+    "जुदि": {
+      "pos": "conj.",
+      "gloss": "if"
+    },
+    "अब्ला": {
+      "pos": "adv.",
+      "gloss": "then"
+    },
+    "मानोना": {
+      "pos": "conj.",
+      "gloss": "because"
+    },
+    "बिनिखायनो": {
+      "pos": "conj.",
+      "gloss": "therefore"
+    },
+    "बेनिखायनो": {
+      "pos": "conj.",
+      "gloss": "therefore"
+    },
+    "नङाब्ला": {
+      "pos": "conj.",
+      "gloss": "otherwise"
+    },
+    "नङब्ला": {
+      "pos": "conj.",
+      "gloss": "otherwise"
+    },
+    "जाहाथे": {
+      "pos": "conj.",
+      "gloss": "so that"
+    },
+    "होमब्लासो": {
+      "pos": "conj.",
+      "gloss": "only then"
+    },
+    "होनना": {
+      "pos": "conj.",
+      "gloss": "that"
+    },
+    "होननानै": {
+      "pos": "conj.",
+      "gloss": "that"
+    },
+    "माथो": {
+      "pos": "part.",
+      "gloss": "reportedly"
+    },
+    "होनो": {
+      "pos": "part.",
+      "gloss": "reportedly"
+    },
+    "थाखाय": {
+      "pos": "postp.",
+      "gloss": "for"
+    },
+    "बायदि": {
+      "pos": "postp.",
+      "gloss": "like"
+    },
+    "बादि": {
+      "pos": "postp.",
+      "gloss": "like"
+    },
+    "लोगोसे": {
+      "pos": "postp.",
+      "gloss": "along with"
+    },
+    "अनगायै": {
+      "pos": "postp.",
+      "gloss": "except"
+    },
+    "अनगायैबो": {
+      "pos": "postp.",
+      "gloss": "besides"
+    },
+    "सोलायै": {
+      "pos": "postp.",
+      "gloss": "instead of"
+    },
+    "गेजेराव": {
+      "pos": "postp.",
+      "gloss": "between"
+    },
+    "सायाव": {
+      "pos": "postp.",
+      "gloss": "on"
+    },
+    "सिङाव": {
+      "pos": "postp.",
+      "gloss": "inside"
+    },
+    "सिगां": {
+      "pos": "postp.",
+      "gloss": "before"
+    },
+    "सिगांनो": {
+      "pos": "postp.",
+      "gloss": "before"
+    },
+    "सिगाङाव": {
+      "pos": "postp.",
+      "gloss": "in front of"
+    },
+    "उनाव": {
+      "pos": "postp.",
+      "gloss": "after"
+    },
+    "खाथियाव": {
+      "pos": "postp.",
+      "gloss": "near"
+    },
+    "बायजोआव": {
+      "pos": "postp.",
+      "gloss": "outside"
+    },
+    "सोमोन्दै": {
+      "pos": "postp.",
+      "gloss": "about"
+    },
+    "समाव": {
+      "pos": "postp.",
+      "gloss": "when"
+    },
+    "धरि": {
+      "pos": "postp.",
+      "gloss": "for"
+    },
+    "दारै": {
+      "pos": "postp.",
+      "gloss": "by"
+    },
+    "माब्ला": {
+      "pos": "adv.",
+      "gloss": "when"
+    },
+    "माला": {
+      "pos": "adv.",
+      "gloss": "when"
+    },
+    "मानो": {
+      "pos": "adv.",
+      "gloss": "why"
+    },
+    "बबेयाव": {
+      "pos": "adv.",
+      "gloss": "where"
+    },
+    "बबाव": {
+      "pos": "adv.",
+      "gloss": "where"
+    },
+    "बहा": {
+      "pos": "adv.",
+      "gloss": "where"
+    },
+    "बहाय": {
+      "pos": "adv.",
+      "gloss": "where"
+    },
+    "माबोरै": {
+      "pos": "adv.",
+      "gloss": "how"
+    },
+    "माब्रै": {
+      "pos": "adv.",
+      "gloss": "how"
+    },
+    "बेसे": {
+      "pos": "det.",
+      "gloss": "how much"
+    },
+    "बेसेबां": {
+      "pos": "det.",
+      "gloss": "how much/many"
+    },
+    "जेसेबां": {
+      "pos": "adv.",
+      "gloss": "as much as"
+    },
+    "एसेबां": {
+      "pos": "adv.",
+      "gloss": "so much"
+    },
+    "जेब्ला": {
+      "pos": "adv.",
+      "gloss": "when"
+    },
+    "जेब्लाबो": {
+      "pos": "adv.",
+      "gloss": "always"
+    },
+    "अराय": {
+      "pos": "adv.",
+      "gloss": "always"
+    },
+    "दा": {
+      "pos": "adv.",
+      "gloss": "now"
+    },
+    "दानो": {
+      "pos": "adv.",
+      "gloss": "right now"
+    },
+    "दासिमबो": {
+      "pos": "adv.",
+      "gloss": "yet"
+    },
+    "दिनै": {
+      "pos": "adv.",
+      "gloss": "today"
+    },
+    "फुं": {
+      "pos": "n.",
+      "gloss": "morning"
+    },
+    "बेयाव": {
+      "pos": "adv.",
+      "gloss": "here"
+    },
+    "सिगांआव": {
+      "pos": "adv.",
+      "gloss": "earlier"
+    },
+    "गाबोन": {
+      "pos": "adv.",
+      "gloss": "tomorrow"
+    },
+    "मैया": {
+      "pos": "adv.",
+      "gloss": "yesterday"
+    },
+    "बैखालि": {
+      "pos": "adv.",
+      "gloss": "that day"
+    },
+    "सिगांखालि": {
+      "pos": "adv.",
+      "gloss": "the previous day"
+    },
+    "उनखालि": {
+      "pos": "adv.",
+      "gloss": "the next day"
+    },
+    "लासै": {
+      "pos": "adv.",
+      "gloss": "slowly"
+    },
+    "लासैयै": {
+      "pos": "adv.",
+      "gloss": "slowly"
+    },
+    "थाब": {
+      "pos": "adv.",
+      "gloss": "quickly"
+    },
+    "गोख्रै": {
+      "pos": "adv.",
+      "gloss": "quickly"
+    },
+    "गोख्रोंयै": {
+      "pos": "adv.",
+      "gloss": "hard"
+    },
+    "मोजाङै": {
+      "pos": "adv.",
+      "gloss": "well"
+    },
+    "अननानै": {
+      "pos": "adv.",
+      "gloss": "please"
+    },
+    "थौ": {
+      "pos": "interj.",
+      "gloss": "let's"
+    },
+    "नामा": {
+      "pos": "part.",
+      "gloss": "[Q]"
+    },
+    "ना": {
+      "pos": "part.",
+      "gloss": "[Q]"
+    },
+    "दाबि": {
+      "pos": "part.",
+      "gloss": "perhaps"
+    },
+    "औ": {
+      "pos": "interj.",
+      "gloss": "yes"
+    },
+    "अउ": {
+      "pos": "interj.",
+      "gloss": "yes"
+    },
+    "अहो": {
+      "pos": "interj.",
+      "gloss": "no"
+    },
+    "हाबाब": {
+      "pos": "interj.",
+      "gloss": "alas"
+    },
+    "बाह": {
+      "pos": "interj.",
+      "gloss": "wow"
+    },
+    "आयʼ": {
+      "pos": "interj.",
+      "gloss": "oh"
+    },
+    "आयौ": {
+      "pos": "interj.",
+      "gloss": "alas"
+    },
+    "आहा": {
+      "pos": "interj.",
+      "gloss": "aha"
+    },
+    "ऐ": {
+      "pos": "interj.",
+      "gloss": "hey"
+    },
+    "नै": {
+      "pos": "interj.",
+      "gloss": "look"
+    },
+    "हे": {
+      "pos": "interj.",
+      "gloss": "O"
+    },
+    "ओइ": {
+      "pos": "interj.",
+      "gloss": "hello"
+    },
+    "लै": {
+      "pos": "part.",
+      "gloss": ""
+    },
+    "ब्रा": {
+      "pos": "part.",
+      "gloss": ""
+    },
+    "जेरै": {
+      "pos": "adv.",
+      "gloss": "for example"
+    },
+    "एरै": {
+      "pos": "adv.",
+      "gloss": "thus"
+    },
+    "खायफा": {
+      "pos": "det.",
+      "gloss": "some"
+    },
+    "खांयसे": {
+      "pos": "det.",
+      "gloss": "some"
+    },
+    "गोबां": {
+      "pos": "adj.",
+      "gloss": "many"
+    },
+    "एसे": {
+      "pos": "adj.",
+      "gloss": "a little"
+    },
+    "जोबोद": {
+      "pos": "adv.",
+      "gloss": "very"
+    },
+    "मोजां": {
+      "pos": "adj.",
+      "gloss": "good"
+    },
+    "गाहाम": {
+      "pos": "adj.",
+      "gloss": "good"
+    },
+    "गाज्रि": {
+      "pos": "adj.",
+      "gloss": "bad"
+    },
+    "समायना": {
+      "pos": "adj.",
+      "gloss": "beautiful"
+    },
+    "गिदिर": {
+      "pos": "adj.",
+      "gloss": "big"
+    },
+    "फिसा": {
+      "pos": "adj.",
+      "gloss": "small"
+    },
+    "उन्दै": {
+      "pos": "adj.",
+      "gloss": "young"
+    },
+    "गोदान": {
+      "pos": "adj.",
+      "gloss": "new"
+    },
+    "गोजाम": {
+      "pos": "adj.",
+      "gloss": "old"
+    },
+    "गोजौ": {
+      "pos": "adj.",
+      "gloss": "high"
+    },
+    "गाहाय": {
+      "pos": "adj.",
+      "gloss": "low"
+    },
+    "गुफुर": {
+      "pos": "adj.",
+      "gloss": "white"
+    },
+    "गोसोम": {
+      "pos": "adj.",
+      "gloss": "black"
+    },
+    "गोजा": {
+      "pos": "adj.",
+      "gloss": "red"
+    },
+    "गोरलै": {
+      "pos": "adj.",
+      "gloss": "tender"
+    },
+    "गोब्राब": {
+      "pos": "adj.",
+      "gloss": "difficult"
+    },
+    "गोरिब": {
+      "pos": "adj.",
+      "gloss": "poor"
+    },
+    "थार": {
+      "pos": "adj.",
+      "gloss": "honest"
+    },
+    "नंखाय": {
+      "pos": "adj.",
+      "gloss": "false"
+    },
+    "सैथो": {
+      "pos": "n.",
+      "gloss": "truth"
+    },
+    "असैथो": {
+      "pos": "adj.",
+      "gloss": "untrue"
+    },
+    "सम": {
+      "pos": "n.",
+      "gloss": "time"
+    },
+    "मुं": {
+      "pos": "n.",
+      "gloss": "name"
+    },
+    "ओंखाम": {
+      "pos": "n.",
+      "gloss": "rice"
+    },
+    "ओंख्रि": {
+      "pos": "n.",
+      "gloss": "curry"
+    },
+    "दै": {
+      "pos": "n.",
+      "gloss": "water"
+    },
+    "अखा": {
+      "pos": "n.",
+      "gloss": "rain"
+    },
+    "बिजाब": {
+      "pos": "n.",
+      "gloss": "book"
+    },
+    "मानसि": {
+      "pos": "n.",
+      "gloss": "person"
+    },
+    "सुबुं": {
+      "pos": "n.",
+      "gloss": "person"
+    },
+    "गथʼ": {
+      "pos": "n.",
+      "gloss": "child"
+    },
+    "फोरोंगिरि": {
+      "pos": "n.",
+      "gloss": "teacher"
+    },
+    "फरायसा": {
+      "pos": "n.",
+      "gloss": "student"
+    },
+    "फरायसालि": {
+      "pos": "n.",
+      "gloss": "school"
+    },
+    "बिमा": {
+      "pos": "n.",
+      "gloss": "mother"
+    },
+    "बिफा": {
+      "pos": "n.",
+      "gloss": "father"
+    },
+    "आयै": {
+      "pos": "n.",
+      "gloss": "mother"
+    },
+    "आफा": {
+      "pos": "n.",
+      "gloss": "father"
+    },
+    "आबै": {
+      "pos": "n.",
+      "gloss": "grandmother"
+    },
+    "आबौ": {
+      "pos": "n.",
+      "gloss": "grandfather"
+    },
+    "आदा": {
+      "pos": "n.",
+      "gloss": "elder brother"
+    },
+    "बिदा": {
+      "pos": "n.",
+      "gloss": "elder brother"
+    },
+    "आबʼ": {
+      "pos": "n.",
+      "gloss": "elder sister"
+    },
+    "आगै": {
+      "pos": "n.",
+      "gloss": "younger sister"
+    },
+    "बाबु": {
+      "pos": "n.",
+      "gloss": "son"
+    },
+    "बाजै": {
+      "pos": "n.",
+      "gloss": "sister-in-law"
+    },
+    "फंबाय": {
+      "pos": "n.",
+      "gloss": "younger brother"
+    },
+    "मोसौ": {
+      "pos": "n.",
+      "gloss": "cattle"
+    },
+    "बिफां": {
+      "pos": "n.",
+      "gloss": "tree"
+    },
+    "बिबार": {
+      "pos": "n.",
+      "gloss": "flower"
+    },
+    "गांसो": {
+      "pos": "n.",
+      "gloss": "grass"
+    },
+    "दाउसिन": {
+      "pos": "n.",
+      "gloss": "bird"
+    },
+    "अख्रां": {
+      "pos": "n.",
+      "gloss": "sky"
+    },
+    "दैमा": {
+      "pos": "n.",
+      "gloss": "river"
+    },
+    "गामि": {
+      "pos": "n.",
+      "gloss": "village"
+    },
+    "नʼ": {
+      "pos": "n.",
+      "gloss": "house"
+    },
+    "नव": {
+      "pos": "n.",
+      "gloss": "house"
+    },
+    "लामा": {
+      "pos": "n.",
+      "gloss": "road"
+    },
+    "दरजा": {
+      "pos": "n.",
+      "gloss": "door"
+    },
+    "हाबा": {
+      "pos": "n.",
+      "gloss": "work"
+    },
+    "खामानि": {
+      "pos": "n.",
+      "gloss": "work"
+    },
+    "बाथ्रा": {
+      "pos": "n.",
+      "gloss": "word"
+    },
+    "फोथार": {
+      "pos": "n.",
+      "gloss": "field"
+    },
+    "गियान": {
+      "pos": "n.",
+      "gloss": "knowledge"
+    },
+    "मायरं": {
+      "pos": "n.",
+      "gloss": "uncooked rice"
+    },
+    "थाखा": {
+      "pos": "n.",
+      "gloss": "rupee"
+    },
+    "रां": {
+      "pos": "n.",
+      "gloss": "money"
+    },
+    "खोलोम": {
+      "pos": "n.",
+      "gloss": "pen"
+    },
+    "इसोर": {
+      "pos": "n.",
+      "gloss": "God"
+    },
+    "इंराजि": {
+      "pos": "n.",
+      "gloss": "English"
+    },
+    "बरʼ": {
+      "pos": "n.",
+      "gloss": "Bodo"
+    },
+    "जा": {
+      "pos": "v.",
+      "gloss": "eat"
+    },
+    "लों": {
+      "pos": "v.",
+      "gloss": "drink"
+    },
+    "थां": {
+      "pos": "v.",
+      "gloss": "go"
+    },
+    "फै": {
+      "pos": "v.",
+      "gloss": "come"
+    },
+    "फराय": {
+      "pos": "v.",
+      "gloss": "read"
+    },
+    "लिर": {
+      "pos": "v.",
+      "gloss": "write"
+    },
+    "माव": {
+      "pos": "v.",
+      "gloss": "do"
+    },
+    "खालाम": {
+      "pos": "v.",
+      "gloss": "do"
+    },
+    "हो": {
+      "pos": "v.",
+      "gloss": "give"
+    },
+    "ला": {
+      "pos": "v.",
+      "gloss": "take"
+    },
+    "लां": {
+      "pos": "v.",
+      "gloss": "take"
+    },
+    "नु": {
+      "pos": "v.",
+      "gloss": "see"
+    },
+    "नाय": {
+      "pos": "v.",
+      "gloss": "look"
+    },
+    "खोना": {
+      "pos": "v.",
+      "gloss": "hear"
+    },
+    "बुं": {
+      "pos": "v.",
+      "gloss": "say"
+    },
+    "सों": {
+      "pos": "v.",
+      "gloss": "ask"
+    },
+    "सं": {
+      "pos": "v.",
+      "gloss": "cook"
+    },
+    "उन्दु": {
+      "pos": "v.",
+      "gloss": "sleep"
+    },
+    "खार": {
+      "pos": "v.",
+      "gloss": "run"
+    },
+    "थाबाय": {
+      "pos": "v.",
+      "gloss": "walk"
+    },
+    "जʼ": {
+      "pos": "v.",
+      "gloss": "sit"
+    },
+    "गसं": {
+      "pos": "v.",
+      "gloss": "stand"
+    },
+    "था": {
+      "pos": "v.",
+      "gloss": "stay"
+    },
+    "मोन": {
+      "pos": "v.",
+      "gloss": "get"
+    },
+    "मिथि": {
+      "pos": "v.",
+      "gloss": "know"
+    },
+    "मिन्थि": {
+      "pos": "v.",
+      "gloss": "know"
+    },
+    "बुजि": {
+      "pos": "v.",
+      "gloss": "understand"
+    },
+    "सोलों": {
+      "pos": "v.",
+      "gloss": "learn"
+    },
+    "फोरों": {
+      "pos": "v.",
+      "gloss": "teach"
+    },
+    "सान": {
+      "pos": "v.",
+      "gloss": "think"
+    },
+    "अन": {
+      "pos": "v.",
+      "gloss": "love"
+    },
+    "लुबै": {
+      "pos": "v.",
+      "gloss": "want"
+    },
+    "हा": {
+      "pos": "v.",
+      "gloss": "can"
+    },
+    "दान": {
+      "pos": "v.",
+      "gloss": "cut"
+    },
+    "बु": {
+      "pos": "v.",
+      "gloss": "beat"
+    },
+    "सिथार": {
+      "pos": "v.",
+      "gloss": "kill"
+    },
+    "बुथार": {
+      "pos": "v.",
+      "gloss": "kill"
+    },
+    "थै": {
+      "pos": "v.",
+      "gloss": "die"
+    },
+    "मोसा": {
+      "pos": "v.",
+      "gloss": "dance"
+    },
+    "गेले": {
+      "pos": "v.",
+      "gloss": "play"
+    },
+    "गाब": {
+      "pos": "v.",
+      "gloss": "cry"
+    },
+    "मिनि": {
+      "pos": "v.",
+      "gloss": "laugh"
+    },
+    "हम": {
+      "pos": "v.",
+      "gloss": "catch"
+    },
+    "बिर": {
+      "pos": "v.",
+      "gloss": "fly"
+    },
+    "सानस्रि": {
+      "pos": "v.",
+      "gloss": "swim"
+    },
+    "दुगै": {
+      "pos": "v.",
+      "gloss": "bathe"
+    },
+    "खेव": {
+      "pos": "v.",
+      "gloss": "open"
+    },
+    "मानि": {
+      "pos": "v.",
+      "gloss": "obey"
+    },
+    "फोथाय": {
+      "pos": "v.",
+      "gloss": "believe"
+    },
+    "सोलाय": {
+      "pos": "v.",
+      "gloss": "change"
+    },
+    "गोरोब": {
+      "pos": "v.",
+      "gloss": "agree"
+    },
+    "गिदिं": {
+      "pos": "v.",
+      "gloss": "revolve"
+    },
+    "उथ्रि": {
+      "pos": "v.",
+      "gloss": "pass"
+    },
+    "थिन": {
+      "pos": "v.",
+      "gloss": "order"
+    },
+    "खावलाय": {
+      "pos": "v.",
+      "gloss": "request"
+    },
+    "खिन्था": {
+      "pos": "v.",
+      "gloss": "tell"
+    },
+    "नाजा": {
+      "pos": "v.",
+      "gloss": "try"
+    },
+    "ने": {
+      "pos": "v.",
+      "gloss": "wait"
+    },
+    "रथʼ": {
+      "pos": "v.",
+      "gloss": "wait a bit"
+    },
+    "आपेल": {
+      "pos": "n.",
+      "gloss": "apple"
+    },
+    "आफेल": {
+      "pos": "n.",
+      "gloss": "apple"
+    },
+    "थाइजौ": {
+      "pos": "n.",
+      "gloss": "mango"
+    },
+    "माबा": {
+      "pos": "pron.",
+      "gloss": "something"
+    },
+    "लोमजा": {
+      "pos": "v.",
+      "gloss": "be ill"
+    },
+    "बानाय": {
+      "pos": "v.",
+      "gloss": "build"
+    },
+    "फालि": {
+      "pos": "v.",
+      "gloss": "celebrate"
+    },
+    "सौहै": {
+      "pos": "v.",
+      "gloss": "reach"
+    },
+    "सोमोनदै": {
+      "pos": "postp.",
+      "gloss": "about"
+    }
+  },
+  "classifier_noun_hints": {
+    "सा": "",
+    "मा": "",
+    "गां": "",
+    "गं": "",
+    "थं": "",
+    "थर": "",
+    "दर": "",
+    "खाव": "half",
+    "थ": "",
+    "फां": "",
+    "मोन": "",
+    "गर": "",
+    "स": "",
+    "दाब": "plot of",
+    "गा": "",
+    "थाइ": "",
+    "फालो": "herd of",
+    "हालि": "pair of",
+    "मुथा": "handful of",
+    "खेब": "time(s)",
+    "फं": "",
+    "दों": "",
+    "बार": "",
+    "जाब": "pile of",
+    "गुर": "",
+    "फेर": "",
+    "खादा": "basketful of",
+    "महन": "maund of",
+    "खुरै": "bowlful of",
+    "गारि": "cartload of"
+  },
+  "clause_splitters": [
+    "अब्ला",
+    "आरो",
+    "एबा",
+    "जाहाथे",
+    "थेवबो",
+    "दि",
+    "नङब्ला",
+    "नङाब्ला",
+    "नाथाय",
+    "बिनिखायनो",
+    "बेनिखायनो",
+    "मानोना",
+    "होमब्लासो"
+  ],
+  "trailing_q_particles": [
+    "दा",
+    "दाबि",
+    "ना",
+    "नामा",
+    "से"
+  ],
+  "trailing_vocative_particles": [
+    "ब्रा",
+    "लै"
+  ],
+  "quotative_markers": [
+    "होनना",
+    "होननानै"
+  ]
+}

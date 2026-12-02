@@ -1,0 +1,8493 @@
+{
+  "meta": {
+    "title": "Bodo Suffixes — बर' रावनि माखासे गोनां गोनां उन बासेबफोर",
+    "source": "Bodo Dictionary Appendix 9.00 (153 entries) + Dr. Madhuram Boro (Gojou Rawkhanthi) + Dr. Swarna Prabha Chainary (Boro Rawkhanthi, pp. 116-136)",
+    "total_entries": 224,
+    "ipa_convention": "bodo_g2p strict IPA (ɯ/ɔ, aspirated ʰ, ज=z, coda य/व=i/u)",
+    "book_notation_note": "Original book notation preserved in book_ipa ([ə]=ओ, [ɔ]=अ/', [əi]=ओइ/ै, [j]=ज, [y/w]=य/व)",
+    "schema_version": "2.0-pos-aware"
+  },
+  "suffixes": [
+    {
+      "id": "001",
+      "suffix": "अन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "अन"
+      ],
+      "ipa": "ɔn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ɔn"
+      ],
+      "r": [
+        "on"
+      ],
+      "b": [
+        "सिंनिफ्राय सायाव लाबोनाय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to mean 'to bring out a thing from inside'"
+      ],
+      "examples": [
+        "गोबाअन",
+        "थुअन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "002",
+      "suffix": "आ",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "आ",
+        "या",
+        "वा",
+        "ा"
+      ],
+      "ipa": "a",
+      "variant_ipa": {},
+      "book_ipa": [
+        "a"
+      ],
+      "r": [
+        "a",
+        "aa"
+      ],
+      "b": [
+        "मावग्रा उन बासेब"
+      ],
+      "e": [
+        "a nominative suffix"
+      ],
+      "examples": [
+        "जोमैआ",
+        "फामिआ"
+      ],
+      "cross_ref": null,
+      "category": "case_nominative",
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "numeral",
+        "pronoun"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "003",
+      "suffix": "आ",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "आ",
+        "या",
+        "वा",
+        "ा"
+      ],
+      "ipa": "a",
+      "variant_ipa": {},
+      "book_ipa": [
+        "a"
+      ],
+      "r": [
+        "a",
+        "aa"
+      ],
+      "b": [
+        "नङा दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a negative suffix"
+      ],
+      "examples": [
+        "जाया",
+        "थाङा"
+      ],
+      "cross_ref": null,
+      "category": "negative_verbal",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "004",
+      "suffix": "आय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "आय",
+        "ाय"
+      ],
+      "ipa": "ai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ay"
+      ],
+      "r": [
+        "ai"
+      ],
+      "b": [
+        "नि. बिम. खौ मा. बिम. खालामनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix for changing intransitive verb to transitive verb"
+      ],
+      "examples": [
+        "मिलि-मिलाय",
+        "बुजि-बुजाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_transitivizer",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "005",
+      "suffix": "आरि",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "आरि",
+        "यारि",
+        "ियारि",
+        "ारि"
+      ],
+      "ipa": "ari",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ari"
+      ],
+      "r": [
+        "ari",
+        "aari"
+      ],
+      "b": [
+        "माबाफोर हाबा मावग्रा सोदोबथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'professional'"
+      ],
+      "examples": [
+        "फालांगियारि",
+        "आबादारि"
+      ],
+      "cross_ref": null,
+      "category": "derivational_nominal",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun"
+    },
+    {
+      "id": "006",
+      "suffix": "आरि",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "आरि",
+        "यारि",
+        "ियारि",
+        "ारि"
+      ],
+      "ipa": "ari",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ari"
+      ],
+      "r": [
+        "ari",
+        "aari"
+      ],
+      "b": [
+        "बबेबा थावनियाव थाग्रा सोदोबथि दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'inhabitant of a place'"
+      ],
+      "examples": [
+        "दरंआरि",
+        "गवालपारारि"
+      ],
+      "cross_ref": null,
+      "category": "derivational_nominal",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun"
+    },
+    {
+      "id": "007",
+      "suffix": "आरि",
+      "homonym": 3,
+      "variants": [],
+      "surface_forms": [
+        "आरि",
+        "यारि",
+        "ियारि",
+        "ारि"
+      ],
+      "ipa": "ari",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ari"
+      ],
+      "r": [
+        "ari",
+        "aari"
+      ],
+      "b": [
+        "बिमुंखौ बिगुन खालामनायाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix used to make a noun an adjective"
+      ],
+      "examples": [
+        "फालांगियारि (फालांगिजों सोमोन्दो गोनां)",
+        "मिथिंगायारि (मिथिंगाजों सोमोन्दो गोनां)"
+      ],
+      "cross_ref": null,
+      "category": "derivational_adjectival",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "008",
+      "suffix": "ओ",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "ओ",
+        "यो",
+        "ो"
+      ],
+      "ipa": "ɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ə"
+      ],
+      "r": [
+        "w"
+      ],
+      "b": [
+        "नंगौ आरो अराय दा बिसान्दि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "an affirmative suffix and a suffix for the present indefinite tense"
+      ],
+      "examples": [
+        "थाङो",
+        "खारो"
+      ],
+      "cross_ref": null,
+      "category": "tense_aspect",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "009",
+      "suffix": "ओ",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "ओ",
+        "यो",
+        "ो"
+      ],
+      "ipa": "ɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ə"
+      ],
+      "r": [
+        "w"
+      ],
+      "b": [
+        "दिन्थि महरनि उन बासेब"
+      ],
+      "e": [
+        "a suffix for indicative mood"
+      ],
+      "examples": [
+        "जायो",
+        "थाङो"
+      ],
+      "cross_ref": null,
+      "category": "mood_indicative",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "010",
+      "suffix": "ओइ",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ओइ",
+        "ै",
+        "यै"
+      ],
+      "ipa": "ɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "əi"
+      ],
+      "r": [
+        "wi"
+      ],
+      "b": [
+        "नङा दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a negative suffix"
+      ],
+      "examples": [
+        "थाङै",
+        "मावै"
+      ],
+      "cross_ref": null,
+      "category": "negative_nonfinite",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": [
+        "adjective",
+        "adverb"
+      ]
+    },
+    {
+      "id": "011",
+      "suffix": "ओइनो",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ओइनो",
+        "ैनो",
+        "यैनो"
+      ],
+      "ipa": "ɯinɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "əinə"
+      ],
+      "r": [
+        "winw"
+      ],
+      "b": [
+        "मावजोबै मावफु ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix for nonfinite continuous form"
+      ],
+      "examples": [
+        "थाङैनो",
+        "खारैनो"
+      ],
+      "cross_ref": null,
+      "category": "nonfinite_continuous",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "012",
+      "suffix": "ख",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख'"
+      ],
+      "ipa": "kʰɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khɔ"
+      ],
+      "r": [
+        "kho"
+      ],
+      "b": [
+        "फोजोब ओंथियाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to mean to finish"
+      ],
+      "examples": [
+        "लोंख'"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "013",
+      "suffix": "खं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खं"
+      ],
+      "ipa": "kʰɔŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khɔŋ"
+      ],
+      "r": [
+        "khong"
+      ],
+      "b": [
+        "गाहायथिं ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'downward'"
+      ],
+      "examples": [
+        "बोखं",
+        "फायखं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "014",
+      "suffix": "खन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खन"
+      ],
+      "ipa": "kʰɔn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khɔn"
+      ],
+      "r": [
+        "khon"
+      ],
+      "b": [
+        "सोरगिदिं ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'surrounding'"
+      ],
+      "examples": [
+        "बेंखन",
+        "जाखन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "015",
+      "suffix": "खर",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खर"
+      ],
+      "ipa": "kʰɔr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khɔr"
+      ],
+      "r": [
+        "khor"
+      ],
+      "b": [
+        "गोबां, एबा थारै नंगौ, ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'much', 'many' etc."
+      ],
+      "examples": [
+        "जाखर",
+        "लोंखर",
+        "लाखर"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "016",
+      "suffix": "ख्रब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्रब"
+      ],
+      "ipa": "kʰrɔb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khrɔb"
+      ],
+      "r": [
+        "khrob"
+      ],
+      "b": [
+        "गरबहोनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'contraction'"
+      ],
+      "examples": [
+        "बुख्रब",
+        "जोख्रब",
+        "हानख्रब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "017",
+      "suffix": "ख्ल",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्ल"
+      ],
+      "ipa": "kʰlɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khlɔ"
+      ],
+      "r": [
+        "khlo"
+      ],
+      "b": [
+        "बुर्जानिफ्राय एबा गेजेरनिफ्राय दिहुननाय ओंथियाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to single out from many or from the middle'"
+      ],
+      "examples": [
+        "दानख्ल",
+        "बोख्ल",
+        "जाख्ल"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "018",
+      "suffix": "खा",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "खा"
+      ],
+      "ipa": "kʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "kha"
+      ],
+      "r": [
+        "kha",
+        "khaa"
+      ],
+      "b": [
+        "बोखा सोदोबथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix denoting 'to separate', 'to divide'"
+      ],
+      "examples": [
+        "दानखा",
+        "जोखा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "019",
+      "suffix": "खा",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "खा"
+      ],
+      "ipa": "kʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "kha"
+      ],
+      "r": [
+        "kha",
+        "khaa"
+      ],
+      "b": [
+        "मावग्रोनायखौ दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix which denotes 'in advance', 'already', 'beforehand'"
+      ],
+      "examples": [
+        "मावखा",
+        "जाखा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "020",
+      "suffix": "खां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खां"
+      ],
+      "ipa": "kʰaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khaŋ"
+      ],
+      "r": [
+        "khang",
+        "khaang"
+      ],
+      "b": [
+        "मावजोबनाय आरो बोखांनाय ओंथियाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a verbal suffix to mean 'completion' and 'mention'"
+      ],
+      "examples": [
+        "मावखां",
+        "जाखां",
+        "एरखां",
+        "रायखां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "021",
+      "suffix": "खान्दा",
+      "homonym": null,
+      "variants": [
+        "खोन्दा"
+      ],
+      "surface_forms": [
+        "खान्दा",
+        "खोन्दा"
+      ],
+      "ipa": "kʰanda",
+      "variant_ipa": {
+        "खोन्दा": "kʰɯnda"
+      },
+      "book_ipa": [
+        "khanda",
+        "khənda"
+      ],
+      "r": [
+        "khanda",
+        "khaandaa",
+        "khwnda",
+        "khwndaa"
+      ],
+      "b": [
+        "मावजोबै बाहागोखौ दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'incomplete'"
+      ],
+      "examples": [
+        "मावखोन्दा",
+        "जाखोन्दा",
+        "लोंखोन्दा",
+        "जाखान्दा",
+        "मावखान्दा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "022",
+      "suffix": "खाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खाय"
+      ],
+      "ipa": "kʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khay"
+      ],
+      "r": [
+        "khai"
+      ],
+      "b": [
+        "जाहोन दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "suffix to denote reason, cause"
+      ],
+      "examples": [
+        "बेनिखाय",
+        "जानायखाय",
+        "फैयैखाय"
+      ],
+      "cross_ref": null,
+      "category": "clause_causal",
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "verb"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "023",
+      "suffix": "खार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खार"
+      ],
+      "ipa": "kʰar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khar"
+      ],
+      "r": [
+        "khar",
+        "khaar"
+      ],
+      "b": [
+        "जायगा सोलायनायखौ दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix which denotes 'to replace'"
+      ],
+      "examples": [
+        "दानखार",
+        "बोखार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "024",
+      "suffix": "खाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खाव"
+      ],
+      "ipa": "kʰau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khaw"
+      ],
+      "r": [
+        "khau"
+      ],
+      "b": [
+        "बोखावनाय आरो सम होसोनाय ओंथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote division and a sense of immediacy"
+      ],
+      "examples": [
+        "दानखाव",
+        "खारखाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "025",
+      "suffix": "ख्राव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्राव"
+      ],
+      "ipa": "kʰrau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khraw"
+      ],
+      "r": [
+        "khrau"
+      ],
+      "b": [
+        "गोबारै हख्रिनाय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'a loud high-pitched piercing sound'"
+      ],
+      "examples": [
+        "गाबख्राव",
+        "हख्रिख्राव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "026",
+      "suffix": "ख्लाब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्लाब"
+      ],
+      "ipa": "kʰlab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khlab"
+      ],
+      "r": [
+        "khlab",
+        "khlaab"
+      ],
+      "b": [
+        "खावस्लिंसे दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'a slice'"
+      ],
+      "examples": [
+        "दानख्लाब",
+        "खुरख्लाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "027",
+      "suffix": "ख्लाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्लाय"
+      ],
+      "ipa": "kʰlai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khlay"
+      ],
+      "r": [
+        "khlai"
+      ],
+      "b": [
+        "गाहायथिं दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'downward' or 'from top to bottom'"
+      ],
+      "examples": [
+        "दानख्लाय",
+        "बोख्लाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "028",
+      "suffix": "खो",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "खो"
+      ],
+      "ipa": "kʰɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khə"
+      ],
+      "r": [
+        "khw"
+      ],
+      "b": [
+        "गोजौथिं, ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'upward'"
+      ],
+      "examples": [
+        "दानखो",
+        "मानखो"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "029",
+      "suffix": "खो",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "खो"
+      ],
+      "ipa": "kʰɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khə"
+      ],
+      "r": [
+        "khw"
+      ],
+      "b": [
+        "सोंनाय बाथ्रा दानायाव बाहायग्रा बिमावनि उन बासेब"
+      ],
+      "e": [
+        "a verbal suffix used in making interrogative sentence"
+      ],
+      "examples": [
+        "बहा थांखो?",
+        "मानो फैखो?",
+        "माब्ला जाखो?"
+      ],
+      "cross_ref": null,
+      "category": "mood_interrogative",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "030",
+      "suffix": "ख्लोब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्लोब"
+      ],
+      "ipa": "kʰlɯb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khləb"
+      ],
+      "r": [
+        "khlwb"
+      ],
+      "b": [
+        "खोबनाय एबा होथेनाय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to cover'"
+      ],
+      "examples": [
+        "जोख्लोब",
+        "बख्लोब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "031",
+      "suffix": "खु",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "खु"
+      ],
+      "ipa": "kʰu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khu"
+      ],
+      "r": [
+        "khu"
+      ],
+      "b": [
+        "रोदा सुनायनिफ्राय एबा ससे फबनायखौ बोखांनाय एबा दिहुननाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix which denotes 'to root out'"
+      ],
+      "examples": [
+        "बुखु",
+        "दानखु",
+        "जावखु"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "032",
+      "suffix": "ख्रुब",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "ख्रुब"
+      ],
+      "ipa": "kʰrub",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khrub"
+      ],
+      "r": [
+        "khrub"
+      ],
+      "b": [
+        "बाराद्राय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'too much'"
+      ],
+      "examples": [
+        "बुख्रुब",
+        "जावख्रुब",
+        "दानख्रुब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "033",
+      "suffix": "ख्रुब",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "ख्रुब"
+      ],
+      "ipa": "kʰrub",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khrub"
+      ],
+      "r": [
+        "khrub"
+      ],
+      "b": [
+        "गुरुबहोनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to crush'"
+      ],
+      "examples": [
+        "गाख्रुब",
+        "दानख्रुब",
+        "जोख्रुब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "034",
+      "suffix": "खे",
+      "homonym": null,
+      "variants": [
+        "ख्लें"
+      ],
+      "surface_forms": [
+        "खे",
+        "ख्लें"
+      ],
+      "ipa": "kʰe",
+      "variant_ipa": {
+        "ख्लें": "kʰleŋ"
+      },
+      "book_ipa": [
+        "khe",
+        "khleŋ"
+      ],
+      "r": [
+        "khe",
+        "khleng"
+      ],
+      "b": [
+        "खेंख्रा खालामनाय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to mean 'to slant'"
+      ],
+      "examples": [
+        "दानखे",
+        "बोखे",
+        "दानख्लें",
+        "बोख्लें"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "035",
+      "suffix": "ख्रेब",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "ख्रेब"
+      ],
+      "ipa": "kʰreb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khreb"
+      ],
+      "r": [
+        "khreb"
+      ],
+      "b": [
+        "फोजोबहां ओंथि दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'about to reduce to nothing'"
+      ],
+      "examples": [
+        "जाख्रेब",
+        "लोंख्रेब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "036",
+      "suffix": "ख्रेब",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "ख्रेब"
+      ],
+      "ipa": "kʰreb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khreb"
+      ],
+      "r": [
+        "khreb"
+      ],
+      "b": [
+        "गेरेबहो ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to crush'"
+      ],
+      "examples": [
+        "जाख्रेब",
+        "दानख्रेब",
+        "नाख्रेब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "037",
+      "suffix": "ख्रेम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ख्रेम"
+      ],
+      "ipa": "kʰrem",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khrem"
+      ],
+      "r": [
+        "khrem"
+      ],
+      "b": [
+        "(see ख्रेब q.v.)"
+      ],
+      "e": [
+        "see ख्रेब q.v."
+      ],
+      "examples": [
+        "होख्रेम",
+        "जोख्रेम"
+      ],
+      "cross_ref": "ख्रेब",
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "038",
+      "suffix": "ग'",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग'"
+      ],
+      "ipa": "gɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gɔ"
+      ],
+      "r": [
+        "go"
+      ],
+      "b": [
+        "सिगाङाव जोबग्रोनायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'finished beforehand'"
+      ],
+      "examples": [
+        "मावग'",
+        "जाग'",
+        "खारग'"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "039",
+      "suffix": "गा",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "गा"
+      ],
+      "ipa": "ga",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ga"
+      ],
+      "r": [
+        "ga",
+        "gaa"
+      ],
+      "b": [
+        "जोबनायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to finish', 'to stop'"
+      ],
+      "examples": [
+        "मावगा",
+        "फरायगा",
+        "मोनगा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "040",
+      "suffix": "गार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "गार"
+      ],
+      "ipa": "gar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gar"
+      ],
+      "r": [
+        "gar",
+        "gaar"
+      ],
+      "b": [
+        "फाराग जालांनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to break away'"
+      ],
+      "examples": [
+        "जानगार",
+        "बोगार",
+        "थांगार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "041",
+      "suffix": "ग्रा",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्रा"
+      ],
+      "ipa": "gra",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gra"
+      ],
+      "r": [
+        "gra",
+        "graa"
+      ],
+      "b": [
+        "मावनाय हाबानि बिगुमाखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'doer'"
+      ],
+      "examples": [
+        "मावग्रा",
+        "दामग्रा",
+        "जाग्रा",
+        "लोंग्रा"
+      ],
+      "cross_ref": null,
+      "category": "derivational_agent",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": [
+        "noun",
+        "adjective"
+      ]
+    },
+    {
+      "id": "042",
+      "suffix": "ग्रां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्रां"
+      ],
+      "ipa": "graŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "graŋ"
+      ],
+      "r": [
+        "grang",
+        "graang"
+      ],
+      "b": [
+        "मोनै एबा हामैखौ मावनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to do something with no locus standi, undue'"
+      ],
+      "examples": [
+        "दानग्रां",
+        "मावग्रां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "043",
+      "suffix": "ग्लां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्लां"
+      ],
+      "ipa": "glaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "glaŋ"
+      ],
+      "r": [
+        "glang",
+        "glaang"
+      ],
+      "b": [
+        "जिरायनाय मुङै मावनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do at ease, leisurely'"
+      ],
+      "examples": [
+        "मोसाग्लां",
+        "मावग्लां",
+        "थाबायग्लां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "044",
+      "suffix": "ग्लाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्लाय"
+      ],
+      "ipa": "glai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "glay"
+      ],
+      "r": [
+        "glai"
+      ],
+      "b": [
+        "एंगारनाय एबा खमायबोनाय ओंथि फोरमायनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to hand over or to come down'"
+      ],
+      "examples": [
+        "एंग्लाय",
+        "सुग्लाय",
+        "गंग्लाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "045",
+      "suffix": "गोदाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "गोदाव"
+      ],
+      "ipa": "gɯdau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gədaw"
+      ],
+      "r": [
+        "gwdau"
+      ],
+      "b": [
+        "गोजौथिं ओंथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'upward'"
+      ],
+      "examples": [
+        "जोगदाव (जो + गोदाव)",
+        "नायगोदाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "046",
+      "suffix": "ग्रोम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्रोम"
+      ],
+      "ipa": "grɯm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "grəm"
+      ],
+      "r": [
+        "grwm"
+      ],
+      "b": [
+        "नायगिरनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to search'"
+      ],
+      "examples": [
+        "दांग्रोम",
+        "सुग्रोम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "047",
+      "suffix": "ग्लुं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्लुं"
+      ],
+      "ipa": "gluŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gluŋ"
+      ],
+      "r": [
+        "glung"
+      ],
+      "b": [
+        "सायख'नाय गैयै ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'doing something indiscriminately'"
+      ],
+      "examples": [
+        "दानग्लुं",
+        "सावग्लुं",
+        "खाग्लुं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "048",
+      "suffix": "ग्लि",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्लि"
+      ],
+      "ipa": "gli",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gli"
+      ],
+      "r": [
+        "gli"
+      ],
+      "b": [
+        "बाराद्राय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'to use up'"
+      ],
+      "examples": [
+        "दानग्लि",
+        "सुग्लि",
+        "बुग्लि"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "049",
+      "suffix": "गेब",
+      "homonym": null,
+      "variants": [
+        "ग्लेब"
+      ],
+      "surface_forms": [
+        "गेब",
+        "ग्लेब"
+      ],
+      "ipa": "geb",
+      "variant_ipa": {
+        "ग्लेब": "gleb"
+      },
+      "book_ipa": [
+        "geb",
+        "gleb"
+      ],
+      "r": [
+        "geb",
+        "gleb"
+      ],
+      "b": [
+        "राननाय, सेबनाय एबा गाज्रि जानाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to express the meaning of 'to reduce', 'to decay' etc."
+      ],
+      "examples": [
+        "बुगेब",
+        "बुग्लेब",
+        "गागेब",
+        "गाग्लेब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "050",
+      "suffix": "ग्लेम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ग्लेम"
+      ],
+      "ipa": "glem",
+      "variant_ipa": {},
+      "book_ipa": [
+        "glem"
+      ],
+      "r": [
+        "glem"
+      ],
+      "b": [
+        "गेलेमहोनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'felling'"
+      ],
+      "examples": [
+        "गाग्लेम",
+        "नाग्लेम",
+        "दानग्लेम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "051",
+      "suffix": "जब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "जब"
+      ],
+      "ipa": "zɔb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jɔb"
+      ],
+      "r": [
+        "job"
+      ],
+      "b": [
+        "खौसे एबा गावनि खालाम ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to unite', 'to encompass'"
+      ],
+      "examples": [
+        "बोजब",
+        "गजब",
+        "खबजब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "052",
+      "suffix": "जाब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "जाब"
+      ],
+      "ipa": "zab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jab"
+      ],
+      "r": [
+        "jab",
+        "jaab"
+      ],
+      "b": [
+        "लोगो लाफानाय एबा नांफानाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'together'"
+      ],
+      "examples": [
+        "मावजाब",
+        "खारजाब",
+        "फिनजाब",
+        "जाजाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "053",
+      "suffix": "ज्रां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ज्रां"
+      ],
+      "ipa": "zraŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jraŋ"
+      ],
+      "r": [
+        "jrang",
+        "jraang"
+      ],
+      "b": [
+        "गोसो गैयि मावनाय फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do lightly, superficially'"
+      ],
+      "examples": [
+        "मावज्रां",
+        "फरायज्रां",
+        "लिरज्रां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "054",
+      "suffix": "ज्राब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ज्राब"
+      ],
+      "ipa": "zrab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jrab"
+      ],
+      "r": [
+        "jrab",
+        "jraab"
+      ],
+      "b": [
+        "माबाफोर मुवा हायाव गारनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to throw on the ground'"
+      ],
+      "examples": [
+        "गारज्राब",
+        "खुबैज्राब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "055",
+      "suffix": "ज्लाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ज्लाय"
+      ],
+      "ipa": "zlai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jlay"
+      ],
+      "r": [
+        "jlai"
+      ],
+      "b": [
+        "गोरोबलायनानै एबा गावजों गाव मावनाय दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do mutually or each other'"
+      ],
+      "examples": [
+        "मावज्लाय",
+        "जाज्लाय",
+        "नांज्लाय",
+        "बुज्लाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "056",
+      "suffix": "जोब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "जोब"
+      ],
+      "ipa": "zɯb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jəb"
+      ],
+      "r": [
+        "jwb"
+      ],
+      "b": [
+        "गासैबो मावनाय दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to accomplish'"
+      ],
+      "examples": [
+        "मावजोब",
+        "जाजोब",
+        "लोंजोब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "057",
+      "suffix": "ज्रिद",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ज्रिद"
+      ],
+      "ipa": "zrid",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jrid"
+      ],
+      "r": [
+        "jrid"
+      ],
+      "b": [
+        "एफाल' मावनाय दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do very little'"
+      ],
+      "examples": [
+        "मावज्रिद",
+        "थांज्रिद"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "058",
+      "suffix": "जेन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "जेन"
+      ],
+      "ipa": "zen",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jen"
+      ],
+      "r": [
+        "jen"
+      ],
+      "b": [
+        "खामानियाव गिबि आखाइ होनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to begin', 'to start'"
+      ],
+      "examples": [
+        "मावजेन",
+        "फरायजेन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "059",
+      "suffix": "थ'",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थ'"
+      ],
+      "ipa": "tʰɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thɔ"
+      ],
+      "r": [
+        "tho"
+      ],
+      "b": [
+        "दान्दिसेनि थाखाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'for a while'"
+      ],
+      "examples": [
+        "थाथ'",
+        "गसंथ'"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "060",
+      "suffix": "थ्र",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थ्र"
+      ],
+      "ipa": "tʰrɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thrɔ"
+      ],
+      "r": [
+        "thro"
+      ],
+      "b": [
+        "बुर्जाखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'a large quantity'"
+      ],
+      "examples": [
+        "दानथ्र",
+        "बानथ्र",
+        "जाथ्र"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "061",
+      "suffix": "थ्रम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थ्रम"
+      ],
+      "ipa": "tʰrɔm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thrɔm"
+      ],
+      "r": [
+        "throm"
+      ],
+      "b": [
+        "थरमहोनाय एबा फुदुइनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'contraction' or 'to narrow down'"
+      ],
+      "examples": [
+        "बुथ्रम",
+        "गाथ्रम",
+        "बोथ्रम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "062",
+      "suffix": "थाब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थाब"
+      ],
+      "ipa": "tʰab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thab"
+      ],
+      "r": [
+        "thab",
+        "thaab"
+      ],
+      "b": [
+        "खामानियाव नांथाबनायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'attachment'"
+      ],
+      "examples": [
+        "नांथाब",
+        "मावथाब",
+        "जाथाब",
+        "लोंथाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "063",
+      "suffix": "थाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थाय"
+      ],
+      "ipa": "tʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thay"
+      ],
+      "r": [
+        "thai"
+      ],
+      "b": [
+        "मावगुबैनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do in practice'"
+      ],
+      "examples": [
+        "मावथाय",
+        "जाथाय",
+        "थांथाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "064",
+      "suffix": "थार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थार"
+      ],
+      "ipa": "tʰar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thar"
+      ],
+      "r": [
+        "thar",
+        "thaar"
+      ],
+      "b": [
+        "गमामा एबा थारै दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'without fail'"
+      ],
+      "examples": [
+        "थांथार",
+        "मावथार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "065",
+      "suffix": "थारमार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थारमार"
+      ],
+      "ipa": "tʰarmar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "tharmar"
+      ],
+      "r": [
+        "tharmar",
+        "thaarmaar"
+      ],
+      "b": [
+        "ब्रा ब्रायैनो मावनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do without fail'"
+      ],
+      "examples": [
+        "जाथारमार",
+        "बुथारमार",
+        "थांथारमार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "066",
+      "suffix": "थाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थाव"
+      ],
+      "ipa": "tʰau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thaw"
+      ],
+      "r": [
+        "thau"
+      ],
+      "b": [
+        "खामानियाव एबा गोसोआव गोनां ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix that denotes 'worth'"
+      ],
+      "examples": [
+        "नायथाव",
+        "जाथाव",
+        "बुंथाव"
+      ],
+      "cross_ref": null,
+      "category": "derivational_adjectival",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "067",
+      "suffix": "थों",
+      "homonym": null,
+      "variants": [
+        "थोंसै"
+      ],
+      "surface_forms": [
+        "थों",
+        "थोंसै"
+      ],
+      "ipa": "tʰɯŋ",
+      "variant_ipa": {
+        "थोंसै": "tʰɯŋsɯi"
+      },
+      "book_ipa": [
+        "thəŋ",
+        "thəŋsəi"
+      ],
+      "r": [
+        "thwng",
+        "thwngswi"
+      ],
+      "b": [
+        "जानो होनायखौ फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to let someone do', 'to let something be'"
+      ],
+      "examples": [
+        "मावथों",
+        "मावथोंसै",
+        "जाथों",
+        "जाथोंसै",
+        "लोंथों",
+        "लोंथोंसै"
+      ],
+      "cross_ref": null,
+      "category": "mood_imperative",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "068",
+      "suffix": "थ्रोद",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थ्रोद"
+      ],
+      "ipa": "tʰrɯd",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thrəd"
+      ],
+      "r": [
+        "thrwd"
+      ],
+      "b": [
+        "दोरोदहोनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'displace'"
+      ],
+      "examples": [
+        "जोथ्रोद",
+        "दावथ्रोद",
+        "बोथ्रोद"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "069",
+      "suffix": "थुम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थुम"
+      ],
+      "ipa": "tʰum",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thum"
+      ],
+      "r": [
+        "thum"
+      ],
+      "b": [
+        "जमा खालामनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to heap together'"
+      ],
+      "examples": [
+        "लाथुम",
+        "दोनथुम",
+        "जाथुम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "070",
+      "suffix": "थि",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "थि"
+      ],
+      "ipa": "tʰi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thi"
+      ],
+      "r": [
+        "thi"
+      ],
+      "b": [
+        "मालायनि सिगाङाव मावनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to demonstrate before somebody'"
+      ],
+      "examples": [
+        "फरायथि",
+        "लिरथि",
+        "मावथि"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "071",
+      "suffix": "थे",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "थे"
+      ],
+      "ipa": "tʰe",
+      "variant_ipa": {},
+      "book_ipa": [
+        "the"
+      ],
+      "r": [
+        "the"
+      ],
+      "b": [
+        "होबथानाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to block'"
+      ],
+      "examples": [
+        "फांथे",
+        "दानथे",
+        "जोथे"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "072",
+      "suffix": "द",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "द'"
+      ],
+      "ipa": "dɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dɔ"
+      ],
+      "r": [
+        "do"
+      ],
+      "b": [
+        "समजों गोरोबहोनानै मावनो थोननायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'in conformity with time'"
+      ],
+      "examples": [
+        "जाद'",
+        "थांद'",
+        "दानद'",
+        "लोंद'"
+      ],
+      "cross_ref": null,
+      "category": "mood_imperative",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "073",
+      "suffix": "दब",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "दब"
+      ],
+      "ipa": "dɔb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dɔb"
+      ],
+      "r": [
+        "dob"
+      ],
+      "b": [
+        "दसे ओंथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'a little while'"
+      ],
+      "examples": [
+        "बुंदब",
+        "सानदब",
+        "थादब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "074",
+      "suffix": "दब",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "दब"
+      ],
+      "ipa": "dɔb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dɔb"
+      ],
+      "r": [
+        "dob"
+      ],
+      "b": [
+        "खंखाय खालामनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to bend'"
+      ],
+      "examples": [
+        "नारदब",
+        "बोदब",
+        "गादब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "075",
+      "suffix": "दाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दाव"
+      ],
+      "ipa": "dau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "daw"
+      ],
+      "r": [
+        "dau"
+      ],
+      "b": [
+        "खालामजेननाय ओंथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'initiation'"
+      ],
+      "examples": [
+        "मावदाव",
+        "थांदाव",
+        "सोंदाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "076",
+      "suffix": "द्राय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "द्राय"
+      ],
+      "ipa": "drai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dray"
+      ],
+      "r": [
+        "drai"
+      ],
+      "b": [
+        "बारा ओंथि दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'much more'"
+      ],
+      "examples": [
+        "बाराद्राय",
+        "थांद्राय",
+        "जाद्राय",
+        "लोंद्राय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_degree",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb",
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "077",
+      "suffix": "दला",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दला",
+        "द्ला"
+      ],
+      "ipa": "dla",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dla"
+      ],
+      "r": [
+        "dla",
+        "dlaa"
+      ],
+      "b": [
+        "जायखि जाया ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'indiscriminately'"
+      ],
+      "examples": [
+        "जादला",
+        "लोंदला",
+        "बोदला"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "078",
+      "suffix": "दलाब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दलाब",
+        "द्लाब"
+      ],
+      "ipa": "dlab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dlab"
+      ],
+      "r": [
+        "dlab",
+        "dlaab"
+      ],
+      "b": [
+        "बुर्जाथार ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'in quantity'"
+      ],
+      "examples": [
+        "जादलाब",
+        "मावदलाब",
+        "लोंदलाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "079",
+      "suffix": "दो",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दो"
+      ],
+      "ipa": "dɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "də"
+      ],
+      "r": [
+        "dw"
+      ],
+      "b": [
+        "मानिनानै लानाय एबा थोननाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'allowance' or 'order'"
+      ],
+      "examples": [
+        "जादो",
+        "लोंदो",
+        "थांदो",
+        "मावदो"
+      ],
+      "cross_ref": null,
+      "category": "mood_imperative",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "080",
+      "suffix": "दिं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दिं"
+      ],
+      "ipa": "diŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "diŋ"
+      ],
+      "r": [
+        "ding"
+      ],
+      "b": [
+        "सोरगिदिं, ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'around'"
+      ],
+      "examples": [
+        "मावदिं",
+        "सानदिं",
+        "खारदिं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "081",
+      "suffix": "दलुन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "दलुन",
+        "द्लुन"
+      ],
+      "ipa": "dlun",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dlun"
+      ],
+      "r": [
+        "dlun"
+      ],
+      "b": [
+        "नांगौनिफ्राय एरखेनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'deviation'"
+      ],
+      "examples": [
+        "देदलुन",
+        "मावदलुन",
+        "सावदलुन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "082",
+      "suffix": "ना",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "ना"
+      ],
+      "ipa": "na",
+      "variant_ipa": {},
+      "book_ipa": [
+        "na"
+      ],
+      "r": [
+        "na",
+        "naa"
+      ],
+      "b": [
+        "गोरोबथारनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'appropriate', 'symmetrical'"
+      ],
+      "examples": [
+        "साबना",
+        "हामना"
+      ],
+      "cross_ref": null,
+      "category": "derivational_adjectival",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "083",
+      "suffix": "नां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "नां"
+      ],
+      "ipa": "naŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naŋ"
+      ],
+      "r": [
+        "nang",
+        "naang"
+      ],
+      "b": [
+        "जेरै बादि नांगौ बेखौ दिन्थिनायाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'due'"
+      ],
+      "examples": [
+        "फुजिनां",
+        "सिबिनां",
+        "मानिनां"
+      ],
+      "cross_ref": null,
+      "category": "derivational_adjectival",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "084",
+      "suffix": "नानै",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "नानै"
+      ],
+      "ipa": "nanɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nanəi"
+      ],
+      "r": [
+        "nanwi",
+        "naanwi"
+      ],
+      "b": [
+        "जोबथ'यै मावनाय फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'non-finite doing'"
+      ],
+      "examples": [
+        "फैनानै",
+        "थांनानै",
+        "मावनानै"
+      ],
+      "cross_ref": null,
+      "category": "nonfinite_participle",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "085",
+      "suffix": "नाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "नाय"
+      ],
+      "ipa": "nai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nay"
+      ],
+      "r": [
+        "nai"
+      ],
+      "b": [
+        "बिमावखौ बिमुं आरो बिगुन खालामनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix used in making a verb a noun and an adjective"
+      ],
+      "examples": [
+        "जाबनाय",
+        "खांनाय",
+        "फोजोबनाय"
+      ],
+      "cross_ref": null,
+      "category": "derivational_gerund",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": [
+        "noun",
+        "adjective"
+      ]
+    },
+    {
+      "id": "086",
+      "suffix": "फ्लं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्लं"
+      ],
+      "ipa": "pʰlɔŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phlɔŋ"
+      ],
+      "r": [
+        "phlong"
+      ],
+      "b": [
+        "जिहोनाय, गब्लं खालामनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to make hole in'"
+      ],
+      "examples": [
+        "सुफ्लं",
+        "जोफ्लं",
+        "दानफ्लं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "087",
+      "suffix": "फा",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "फा"
+      ],
+      "ipa": "pʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "pha"
+      ],
+      "r": [
+        "pha",
+        "phaa"
+      ],
+      "b": [
+        "लोगो जादेरनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to associate with'"
+      ],
+      "examples": [
+        "थांफा",
+        "लोंफा",
+        "मावफा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "088",
+      "suffix": "फाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फाय"
+      ],
+      "ipa": "pʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phay"
+      ],
+      "r": [
+        "phai"
+      ],
+      "b": [
+        "सिफायनाय ओंथियाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to break'"
+      ],
+      "examples": [
+        "दानफाय",
+        "बुफाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "089",
+      "suffix": "फ्लां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्लां"
+      ],
+      "ipa": "pʰlaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phlaŋ"
+      ],
+      "r": [
+        "phlang",
+        "phlaang"
+      ],
+      "b": [
+        "बोरैबा गोरोन्थि मावनाय फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'by chance' or 'by mistake'"
+      ],
+      "examples": [
+        "मावफ्लां",
+        "दानफ्लां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "090",
+      "suffix": "फ्राम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्राम"
+      ],
+      "ipa": "pʰram",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phram"
+      ],
+      "r": [
+        "phram",
+        "phraam"
+      ],
+      "b": [
+        "आद्रा ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'half done'"
+      ],
+      "examples": [
+        "मावफ्राम",
+        "जाफ्राम",
+        "थांफ्राम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "091",
+      "suffix": "फ्ला",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्ला"
+      ],
+      "ipa": "pʰla",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phla"
+      ],
+      "r": [
+        "phla",
+        "phlaa"
+      ],
+      "b": [
+        "सा साज्रां दिन्थिनाय, ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'pretence'"
+      ],
+      "examples": [
+        "जाफ्ला",
+        "लोंफ्ला",
+        "थांफ्ला"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "092",
+      "suffix": "फ्लाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्लाय"
+      ],
+      "ipa": "pʰlai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phlay"
+      ],
+      "r": [
+        "phlai"
+      ],
+      "b": [
+        "गले गले मावनायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'habitual', 'repetition'"
+      ],
+      "examples": [
+        "मावफ्लाय",
+        "थांफ्लाय",
+        "फैफ्लाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "093",
+      "suffix": "फ्लाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्लाव"
+      ],
+      "ipa": "pʰlau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phlaw"
+      ],
+      "r": [
+        "phlau"
+      ],
+      "b": [
+        "'फोलावनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "suffix to denote 'to make elastic'"
+      ],
+      "examples": [
+        "बोफ्लाव",
+        "दानफ्लाव",
+        "साफ्लाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "094",
+      "suffix": "फ्लोम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्लोम"
+      ],
+      "ipa": "pʰlɯm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phləm"
+      ],
+      "r": [
+        "phlwm"
+      ],
+      "b": [
+        "फोलोमनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to cover'"
+      ],
+      "examples": [
+        "बोफ्लोम",
+        "नारफ्लोम",
+        "हुफ्लोम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "095",
+      "suffix": "फिन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फिन"
+      ],
+      "ipa": "pʰin",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phin"
+      ],
+      "r": [
+        "phin"
+      ],
+      "b": [
+        "आरोबाव, फिरायनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "suffix to denote 'again', 'return'"
+      ],
+      "examples": [
+        "दानफिन",
+        "मावफिन",
+        "हरफिन",
+        "फैफिन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "096",
+      "suffix": "फ्ले",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्ले"
+      ],
+      "ipa": "pʰle",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phle"
+      ],
+      "r": [
+        "phle"
+      ],
+      "b": [
+        "गेब्लेनाय एबा गेब्लेहोनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to make pieces'"
+      ],
+      "examples": [
+        "जिफ्ले",
+        "दानफ्ले",
+        "बोफ्ले"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "097",
+      "suffix": "फु",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फु"
+      ],
+      "ipa": "pʰu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phu"
+      ],
+      "r": [
+        "phu"
+      ],
+      "b": [
+        "खामानियाव नांनानै दं ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'in full swing'"
+      ],
+      "examples": [
+        "जाफु",
+        "लोंफु",
+        "मावफु"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "098",
+      "suffix": "फुं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फुं"
+      ],
+      "ipa": "pʰuŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phuŋ"
+      ],
+      "r": [
+        "phung"
+      ],
+      "b": [
+        "मावनानै फोजोबनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to execute'"
+      ],
+      "examples": [
+        "मावफुं",
+        "जाफुं",
+        "लोंफुं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "099",
+      "suffix": "फ्रु",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "फ्रु"
+      ],
+      "ipa": "pʰru",
+      "variant_ipa": {},
+      "book_ipa": [
+        "phru"
+      ],
+      "r": [
+        "phru"
+      ],
+      "b": [
+        "माबाफोर बेसाद गुब्रुनाय एबा गावस्रानाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to crush', 'to shatter'"
+      ],
+      "examples": [
+        "गाफ्रु",
+        "अरफ्रु",
+        "जोफ्रु"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "100",
+      "suffix": "ब्र",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ब्र"
+      ],
+      "ipa": "brɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "brɔ"
+      ],
+      "r": [
+        "bro"
+      ],
+      "b": [
+        "नांगौनि बारा दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'more than necessary'"
+      ],
+      "examples": [
+        "जाब्र",
+        "थांब्र",
+        "हाबब्र"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "101",
+      "suffix": "ब्रब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ब्रब"
+      ],
+      "ipa": "brɔb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "brɔb"
+      ],
+      "r": [
+        "brob"
+      ],
+      "b": [
+        "सम थोआ थोआ, ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'insufficient time', 'immediacy'"
+      ],
+      "examples": [
+        "मावब्रब",
+        "थांब्रब",
+        "जाब्रब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "102",
+      "suffix": "बा",
+      "homonym": null,
+      "variants": [
+        "ब्ला"
+      ],
+      "surface_forms": [
+        "बा",
+        "ब्ला"
+      ],
+      "ipa": "ba",
+      "variant_ipa": {
+        "ब्ला": "bla"
+      },
+      "book_ipa": [
+        "ba",
+        "bla"
+      ],
+      "r": [
+        "ba",
+        "baa",
+        "bla",
+        "blaa"
+      ],
+      "b": [
+        "जाथावगौ एबा जाथावैखौ फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote condition - if, in case"
+      ],
+      "examples": [
+        "जानोबा",
+        "जानोब्ला",
+        "फैबा",
+        "फैब्ला"
+      ],
+      "cross_ref": null,
+      "category": "clause_conditional",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "103",
+      "suffix": "बाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "बाय"
+      ],
+      "ipa": "bai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bay"
+      ],
+      "r": [
+        "bai"
+      ],
+      "b": [
+        "बावैसो जानाय ओंथि फोरमायनायाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix used to form present perfect tense"
+      ],
+      "examples": [
+        "जाबाय",
+        "मावबाय",
+        "थांबाय"
+      ],
+      "cross_ref": null,
+      "category": "tense_aspect",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "104",
+      "suffix": "बाव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "बाव"
+      ],
+      "ipa": "bau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "baw"
+      ],
+      "r": [
+        "bau"
+      ],
+      "b": [
+        "मावफिननाय, जाफिननाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'again'"
+      ],
+      "examples": [
+        "दानबाव",
+        "जाबाव",
+        "खारबाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "105",
+      "suffix": "ब्राम",
+      "homonym": null,
+      "variants": [
+        "ब्रोम"
+      ],
+      "surface_forms": [
+        "ब्राम",
+        "ब्रोम"
+      ],
+      "ipa": "bram",
+      "variant_ipa": {
+        "ब्रोम": "brɯm"
+      },
+      "book_ipa": [
+        "bram",
+        "brəm"
+      ],
+      "r": [
+        "bram",
+        "braam",
+        "brwm"
+      ],
+      "b": [
+        "एसे, एफा नि ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'a little', 'a piecemeal'"
+      ],
+      "examples": [
+        "जाब्राम",
+        "जाब्रोम",
+        "लाब्राम",
+        "लाब्रोम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "106",
+      "suffix": "बो",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "बो"
+      ],
+      "ipa": "bɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bə"
+      ],
+      "r": [
+        "bw"
+      ],
+      "b": [
+        "लोगोसेयै, लोगोआव, लादेरनानै ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'also', 'too'"
+      ],
+      "examples": [
+        "आंबो",
+        "बिसोरबो",
+        "बयबो"
+      ],
+      "cross_ref": null,
+      "category": "enclitic_inclusive",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "any"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "107",
+      "suffix": "बो",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "बो"
+      ],
+      "ipa": "bɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bə"
+      ],
+      "r": [
+        "bw"
+      ],
+      "b": [
+        "फारियै, फारि फारि ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'gradually'"
+      ],
+      "examples": [
+        "मावबो",
+        "जाबो",
+        "दानबो"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "108",
+      "suffix": "ब्रुं",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ब्रुं"
+      ],
+      "ipa": "bruŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "bruŋ"
+      ],
+      "r": [
+        "brung"
+      ],
+      "b": [
+        "जानदला मानदला मावनाय ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'indiscriminate'"
+      ],
+      "examples": [
+        "दानब्रुं",
+        "खाब्रुं",
+        "सावब्रुं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "109",
+      "suffix": "ब्लां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ब्लां"
+      ],
+      "ipa": "blaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "blaŋ"
+      ],
+      "r": [
+        "blang",
+        "blaang"
+      ],
+      "b": [
+        "गुवार ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'wide open'"
+      ],
+      "examples": [
+        "नारब्लां",
+        "दानब्लां",
+        "जोब्लां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "110",
+      "suffix": "मार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "मार"
+      ],
+      "ipa": "mar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mar"
+      ],
+      "r": [
+        "mar",
+        "maar"
+      ],
+      "b": [
+        "जाफुंनायखौ दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to come to reality'"
+      ],
+      "examples": [
+        "जामार",
+        "लोंमार",
+        "थांमार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "111",
+      "suffix": "मारनो",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "मारनो"
+      ],
+      "ipa": "marnɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "marnə"
+      ],
+      "r": [
+        "marnw",
+        "maarnw"
+      ],
+      "b": [
+        "माबा मोनसे जानायनि लोगो लोगो ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'as soon as'"
+      ],
+      "examples": [
+        "थांमारनो",
+        "जामारनो",
+        "लोंमारनो"
+      ],
+      "cross_ref": null,
+      "category": "clause_temporal",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "112",
+      "suffix": "ल",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ल'"
+      ],
+      "ipa": "lɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "lɔ"
+      ],
+      "r": [
+        "lo"
+      ],
+      "b": [
+        "लोगो गैफायै दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'dissociation', 'only'"
+      ],
+      "examples": [
+        "आंल'",
+        "बिसोरल'",
+        "नोंल'"
+      ],
+      "cross_ref": null,
+      "category": "enclitic_exclusive",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "any"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "113",
+      "suffix": "ला",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "ला"
+      ],
+      "ipa": "la",
+      "variant_ipa": {},
+      "book_ipa": [
+        "la"
+      ],
+      "r": [
+        "la",
+        "laa"
+      ],
+      "b": [
+        "'आरोबाव खालामनाय नङा' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do no more or no longer'"
+      ],
+      "examples": [
+        "थांला",
+        "फैला",
+        "जाला",
+        "लोंला"
+      ],
+      "cross_ref": null,
+      "category": "negative_verbal",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "114",
+      "suffix": "लां",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "लां"
+      ],
+      "ipa": "laŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "laŋ"
+      ],
+      "r": [
+        "lang",
+        "laang"
+      ],
+      "b": [
+        "'फारियै' माव ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to go on (doing)' etc."
+      ],
+      "examples": [
+        "मावलां",
+        "लिरलां",
+        "एवलां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "115",
+      "suffix": "लां",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "लां"
+      ],
+      "ipa": "laŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "laŋ"
+      ],
+      "r": [
+        "lang",
+        "laang"
+      ],
+      "b": [
+        "फोजोबनानै थां, ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to accomplish and depart'"
+      ],
+      "examples": [
+        "जालां",
+        "लोंलां",
+        "मावलां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "116",
+      "suffix": "लु",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "लु"
+      ],
+      "ipa": "lu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "lu"
+      ],
+      "r": [
+        "lu"
+      ],
+      "b": [
+        "सर' थानाय एबा जानाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "to show a constant habit"
+      ],
+      "examples": [
+        "जालु",
+        "थांलु",
+        "लोंलु"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "117",
+      "suffix": "लै",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "लै"
+      ],
+      "ipa": "lɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ləi"
+      ],
+      "r": [
+        "lwi"
+      ],
+      "b": [
+        "सोमोन्दो एबा मानसिखौ लिंहरनायाव बाहायग्रा उन बासेब (कथित / colloquial vocative)"
+      ],
+      "e": [
+        "colloquial vocative / calling suffix attached to kinship terms or verbs (untranslated in English)"
+      ],
+      "examples": [
+        "आयैलै",
+        "आफालै",
+        "आदालै",
+        "आब'लै",
+        "आबौलै",
+        "आबैलै",
+        "आगैलै",
+        "बाबुलै",
+        "बाजैलै",
+        "फंबायलै",
+        "थांलै",
+        "फैलै"
+      ],
+      "cross_ref": null,
+      "category": "vocative_calling",
+      "register": "colloquial_spoken",
+      "dialect": "Kamrupian Bodo (and kinship vocatives)",
+      "source": "BDAI Native Community Verification (Colloquial Vocative -लै)",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "verb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "118",
+      "suffix": "स'",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "स'"
+      ],
+      "ipa": "sɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sɔ"
+      ],
+      "r": [
+        "so"
+      ],
+      "b": [
+        "बाहागो खालामनाय एबा खोन्दो खालामनाय दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to make section', 'to cut into or between'"
+      ],
+      "examples": [
+        "दानस'",
+        "खेबस'",
+        "बोस'"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "119",
+      "suffix": "स'",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "स'"
+      ],
+      "ipa": "sɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sɔ"
+      ],
+      "r": [
+        "so"
+      ],
+      "b": [
+        "गेजेराव माबाफोर हाबा मावनाय फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'in middle', 'to interpose', 'to mediate'"
+      ],
+      "examples": [
+        "बानस'",
+        "मावस'",
+        "नायस'",
+        "बारस'"
+      ],
+      "cross_ref": null,
+      "book_suffix": "स",
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "120",
+      "suffix": "सन",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सन"
+      ],
+      "ipa": "sɔn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sɔn"
+      ],
+      "r": [
+        "son"
+      ],
+      "b": [
+        "'मिथिस्लाबालाबा' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'incidentally'"
+      ],
+      "examples": [
+        "जासन",
+        "नायसन",
+        "नुसन",
+        "लोंसन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "121",
+      "suffix": "स्र",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्र"
+      ],
+      "ipa": "srɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "srɔ"
+      ],
+      "r": [
+        "sro"
+      ],
+      "b": [
+        "सायख'नाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'selected'"
+      ],
+      "examples": [
+        "ओंखारस्र",
+        "बारस्र",
+        "सुस्र"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "122",
+      "suffix": "सा",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सा"
+      ],
+      "ipa": "sa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sa"
+      ],
+      "r": [
+        "sa",
+        "saa"
+      ],
+      "b": [
+        "'फिसा' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'diminutive'"
+      ],
+      "examples": [
+        "गनसा",
+        "गुन्द्रासा",
+        "दाउसा"
+      ],
+      "cross_ref": null,
+      "category": "derivational_diminutive",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun"
+    },
+    {
+      "id": "123",
+      "suffix": "साब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "साब"
+      ],
+      "ipa": "sab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sab"
+      ],
+      "r": [
+        "sab",
+        "saab"
+      ],
+      "b": [
+        "'जाबजुब' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'unsatisfactory'"
+      ],
+      "examples": [
+        "जासाब",
+        "लोंसाब",
+        "मावसाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "124",
+      "suffix": "सार",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सार"
+      ],
+      "ipa": "sar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sar"
+      ],
+      "r": [
+        "sar",
+        "saar"
+      ],
+      "b": [
+        "'गुवारै गेवनाय, मावफुंनाय एबा खारदलानाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to spread', 'to scatter'"
+      ],
+      "examples": [
+        "खारसार",
+        "बोसार",
+        "फोसार",
+        "गेवसार"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "125",
+      "suffix": "साव",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "साव"
+      ],
+      "ipa": "sau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "saw"
+      ],
+      "r": [
+        "sau"
+      ],
+      "b": [
+        "'बुर्जा ओंखारथिनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'appearing in large quantity or number'"
+      ],
+      "examples": [
+        "गोरसाव",
+        "ओंखारसाव",
+        "गारसाव"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "126",
+      "suffix": "स्रा",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्रा"
+      ],
+      "ipa": "sra",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sra"
+      ],
+      "r": [
+        "sra",
+        "sraa"
+      ],
+      "b": [
+        "जोबथानाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'ultimate'"
+      ],
+      "examples": [
+        "मावस्रा",
+        "थांस्रा",
+        "जास्रा"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "127",
+      "suffix": "स्राउ",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "स्राउ"
+      ],
+      "ipa": "srau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "srau"
+      ],
+      "r": [
+        "srau"
+      ],
+      "b": [
+        "'गोरान महरनि' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'the state of being dry'"
+      ],
+      "examples": [
+        "हास्राउ",
+        "रानस्राउ"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "128",
+      "suffix": "स्राउ",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "स्राउ"
+      ],
+      "ipa": "srau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "srau"
+      ],
+      "r": [
+        "srau"
+      ],
+      "b": [
+        "'खनसेयैनो गोबां' एबा 'जयै मावनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'in a large number at a time'"
+      ],
+      "examples": [
+        "गाबस्राउ",
+        "मानस्राउ"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "129",
+      "suffix": "स्राउ",
+      "homonym": 3,
+      "variants": [],
+      "surface_forms": [
+        "स्राउ"
+      ],
+      "ipa": "srau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "srau"
+      ],
+      "r": [
+        "srau"
+      ],
+      "b": [
+        "गोसारनाय, फ्राव फ्राव ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to scatter, to throw about loosely, to sprinkle'"
+      ],
+      "examples": [
+        "जोस्राउ",
+        "फोस्राउ",
+        "खुबैस्राउ"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "130",
+      "suffix": "स्रां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्रां"
+      ],
+      "ipa": "sraŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sraŋ"
+      ],
+      "r": [
+        "srang",
+        "sraang"
+      ],
+      "b": [
+        "मावजोबनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'clear'"
+      ],
+      "examples": [
+        "दुगैस्रां",
+        "जास्रां",
+        "लोंस्रां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "131",
+      "suffix": "स्लाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्लाय"
+      ],
+      "ipa": "slai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "slay"
+      ],
+      "r": [
+        "slai"
+      ],
+      "b": [
+        "'सोलायनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to change'"
+      ],
+      "examples": [
+        "दानस्लाय",
+        "बानस्लाय",
+        "गारस्लाय"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "132",
+      "suffix": "सोम",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "सोम"
+      ],
+      "ipa": "sɯm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "səm"
+      ],
+      "r": [
+        "swm"
+      ],
+      "b": [
+        "'गोसो होथाबनानै मावनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do whole-heartedly'"
+      ],
+      "examples": [
+        "मावसोम",
+        "दांसोम",
+        "फरायसोम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "133",
+      "suffix": "सोम",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "सोम"
+      ],
+      "ipa": "sɯm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "səm"
+      ],
+      "r": [
+        "swm"
+      ],
+      "b": [
+        "बादा होसेयावबो मावनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to go against prohibition'"
+      ],
+      "examples": [
+        "जासोम",
+        "लोंसोम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "134",
+      "suffix": "स्रोद",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्रोद"
+      ],
+      "ipa": "srɯd",
+      "variant_ipa": {},
+      "book_ipa": [
+        "srəd"
+      ],
+      "r": [
+        "srwd"
+      ],
+      "b": [
+        "गान्थि गोनां खानाय दिन्थिनो बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to knot'"
+      ],
+      "examples": [
+        "बोनस्रोद",
+        "खास्रोद",
+        "बोस्रोद"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "135",
+      "suffix": "सि",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "सि"
+      ],
+      "ipa": "si",
+      "variant_ipa": {},
+      "book_ipa": [
+        "si"
+      ],
+      "r": [
+        "si"
+      ],
+      "b": [
+        "'हाबाया जाहां' एबा 'मावहां' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'about to be', 'about to do'"
+      ],
+      "examples": [
+        "मावसि मावसि",
+        "जासि जासि",
+        "थांसि थांसि"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "136",
+      "suffix": "सि",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "सि"
+      ],
+      "ipa": "si",
+      "variant_ipa": {},
+      "book_ipa": [
+        "si"
+      ],
+      "r": [
+        "si"
+      ],
+      "b": [
+        "'बोलोजों माखौबा जिहोनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to tear'"
+      ],
+      "examples": [
+        "जोसि",
+        "थुसि",
+        "दानसि"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "137",
+      "suffix": "सिन",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "सिन"
+      ],
+      "ipa": "sin",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sin"
+      ],
+      "r": [
+        "sin"
+      ],
+      "b": [
+        "'बारा आरो बारा' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'more and more'"
+      ],
+      "examples": [
+        "बुसिन",
+        "दानसिन",
+        "जोसिन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "138",
+      "suffix": "सिन",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "सिन"
+      ],
+      "ipa": "sin",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sin"
+      ],
+      "r": [
+        "sin"
+      ],
+      "b": [
+        "'मोनसेनि सायाव जाबनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to place one thing upon another', 'to impose upon'"
+      ],
+      "examples": [
+        "जाबसिन",
+        "होसिन",
+        "गासिन"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "139",
+      "suffix": "सिम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सिम"
+      ],
+      "ipa": "sim",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sim"
+      ],
+      "r": [
+        "sim"
+      ],
+      "b": [
+        "सिमा थांखिनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to', 'upto'"
+      ],
+      "examples": [
+        "गुवाहाटीसिम",
+        "नोंनिसिम",
+        "आंनिसिम"
+      ],
+      "cross_ref": null,
+      "category": "case_terminative",
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adverb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "140",
+      "suffix": "स्लिं",
+      "homonym": 1,
+      "variants": [],
+      "surface_forms": [
+        "स्लिं"
+      ],
+      "ipa": "sliŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sliŋ"
+      ],
+      "r": [
+        "sling"
+      ],
+      "b": [
+        "'इसेल' सोलोंजेननाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'the work of a novice' or 'an apprentice'"
+      ],
+      "examples": [
+        "फरायस्लिं",
+        "लिरस्लिं",
+        "मावस्लिं"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "141",
+      "suffix": "स्लिं",
+      "homonym": 2,
+      "variants": [],
+      "surface_forms": [
+        "स्लिं"
+      ],
+      "ipa": "sliŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sliŋ"
+      ],
+      "r": [
+        "sling"
+      ],
+      "b": [
+        "(see ख्लाब q.v.)"
+      ],
+      "e": [
+        "see ख्लाब q.v."
+      ],
+      "examples": [],
+      "cross_ref": "ख्लाब",
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "142",
+      "suffix": "स्लिब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्लिब"
+      ],
+      "ipa": "slib",
+      "variant_ipa": {},
+      "book_ipa": [
+        "slib"
+      ],
+      "r": [
+        "slib"
+      ],
+      "b": [
+        "'सिलिबहोनाय' एबा 'जोबथा इसे बाहागो' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to taper' or 'the last and least portion'"
+      ],
+      "examples": [
+        "दानस्लिब",
+        "सनस्लिब",
+        "सैस्लिब",
+        "सोलास्लिब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "143",
+      "suffix": "स्लिम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "स्लिम"
+      ],
+      "ipa": "slim",
+      "variant_ipa": {},
+      "book_ipa": [
+        "slim"
+      ],
+      "r": [
+        "slim"
+      ],
+      "b": [
+        "'खुध्राखुध्रि गैयै खालामनाय' एबा 'साफा खालामनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to make smooth' or 'to clean'"
+      ],
+      "examples": [
+        "दानस्लिम",
+        "सनस्लिम",
+        "दुस्लिम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "144",
+      "suffix": "सुला",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सुला"
+      ],
+      "ipa": "sula",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sula"
+      ],
+      "r": [
+        "sula",
+        "sulaa"
+      ],
+      "b": [
+        "\"सर'\" एबा 'आखुआव बाराद्राय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote habitual excess or immoderation"
+      ],
+      "examples": [
+        "जासुला",
+        "सिबिसुला",
+        "लुबैसुला"
+      ],
+      "cross_ref": null,
+      "category": "derivational_habitual",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": [
+        "adjective",
+        "noun"
+      ]
+    },
+    {
+      "id": "145",
+      "suffix": "सेब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सेब"
+      ],
+      "ipa": "seb",
+      "variant_ipa": {},
+      "book_ipa": [
+        "seb"
+      ],
+      "r": [
+        "seb"
+      ],
+      "b": [
+        "'गुसेब खालामनाय' ओंथियाव बाहायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to narrow down'"
+      ],
+      "examples": [
+        "दानसेब",
+        "नारसेब",
+        "खासेब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "146",
+      "suffix": "सेम",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "सेम"
+      ],
+      "ipa": "sem",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sem"
+      ],
+      "r": [
+        "sem"
+      ],
+      "b": [
+        "'फेसेमनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to minimise'"
+      ],
+      "examples": [
+        "दानसेम",
+        "लोंसेम",
+        "जासेम"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "147",
+      "suffix": "हर",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हर"
+      ],
+      "ipa": "hɔr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hɔr"
+      ],
+      "r": [
+        "hor"
+      ],
+      "b": [
+        "'बेनिफ्राय बैसिम' एबा 'बैनिफ्राय बेसिम' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'from here to there' or 'from there to here'"
+      ],
+      "examples": [
+        "लाहर",
+        "लिंहर",
+        "खुबैहर"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "148",
+      "suffix": "हां",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हां"
+      ],
+      "ipa": "haŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "haŋ"
+      ],
+      "r": [
+        "hang",
+        "haang"
+      ],
+      "b": [
+        "'हाबाखौ खालामनोसै' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'about to (do something)'"
+      ],
+      "examples": [
+        "मावहां",
+        "जाहां",
+        "फैहां",
+        "खारहां"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "149",
+      "suffix": "हाब",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हाब"
+      ],
+      "ipa": "hab",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hab"
+      ],
+      "r": [
+        "hab",
+        "haab"
+      ],
+      "b": [
+        "'मावहाबनाय' एबा 'होहाबनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'with full attention' or 'persistently'"
+      ],
+      "examples": [
+        "फरायहाब",
+        "दानहाब",
+        "लोंहाब"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "150",
+      "suffix": "हाय",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हाय"
+      ],
+      "ipa": "hai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hay"
+      ],
+      "r": [
+        "hai"
+      ],
+      "b": [
+        "हिन्जावफोर बाहायग्रा रावनि उन बासेब"
+      ],
+      "e": [
+        "a suffix used in female language"
+      ],
+      "examples": [
+        "थांहाय",
+        "फैहाय",
+        "हाबायहाय"
+      ],
+      "cross_ref": null,
+      "category": "enclitic_discourse",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "verb",
+        "adverb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "151",
+      "suffix": "हो",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हो"
+      ],
+      "ipa": "hɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hə"
+      ],
+      "r": [
+        "hw"
+      ],
+      "b": [
+        "'मावनो होनाय' एबा 'गनायनाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to let' or 'to allow to'"
+      ],
+      "examples": [
+        "फरायहो",
+        "दानहो",
+        "फैहो"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "152",
+      "suffix": "हे",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "हे"
+      ],
+      "ipa": "he",
+      "variant_ipa": {},
+      "book_ipa": [
+        "he"
+      ],
+      "r": [
+        "he"
+      ],
+      "b": [
+        "'खेंख्रा खालामनाय एबा जानाय' ओंथि फोरमायग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to curve', 'to make crooked'"
+      ],
+      "examples": [
+        "अरहे",
+        "जोहे",
+        "बोहे"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "153",
+      "suffix": "है",
+      "homonym": null,
+      "variants": [],
+      "surface_forms": [
+        "है"
+      ],
+      "ipa": "hɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "həi"
+      ],
+      "r": [
+        "hwi"
+      ],
+      "b": [
+        "जायगा दोरोदनानै खामानि मावनाय दिन्थिग्रा उन बासेब"
+      ],
+      "e": [
+        "a suffix to denote 'to do something at a distance'"
+      ],
+      "examples": [
+        "मावहै",
+        "थाहै",
+        "जाहै",
+        "लोंहै"
+      ],
+      "cross_ref": null,
+      "category": "verbal_extension",
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "154",
+      "suffix": "दों",
+      "homonym": null,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "दों"
+      ],
+      "ipa": "dɯŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dəŋ"
+      ],
+      "r": [
+        "dwng"
+      ],
+      "b": [
+        "जाफु दा बिदिन्था (Present Progressive / Present Perfect) दिन्थिग्रा थाइजा बेखेवफा"
+      ],
+      "e": [
+        "a verbal tense suffix forming the present progressive / present perfect tense"
+      ],
+      "examples": [
+        "बियो बिजाब फरायदों",
+        "बियो ओंखाम जादों",
+        "जदों",
+        "दानदों"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70-75)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "155",
+      "suffix": "दोंमोन",
+      "homonym": null,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "दोंमोन"
+      ],
+      "ipa": "dɯŋmɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "dəŋmən"
+      ],
+      "r": [
+        "dwngmwn"
+      ],
+      "b": [
+        "मोन गोदो बिदिन्था (Past Indefinite / Past Continuous) दिन्थिग्रा थाइजा बेखेवफा"
+      ],
+      "e": [
+        "a verbal tense suffix forming the past indefinite / past continuous tense"
+      ],
+      "examples": [
+        "बियो थांदोंमोन",
+        "बियो बिजाब फरायदोंमोन",
+        "जदोंमोन",
+        "दानदोंमोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 72-75)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "156",
+      "suffix": "मोन",
+      "homonym": 1,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "मोन"
+      ],
+      "ipa": "mɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mən"
+      ],
+      "r": [
+        "mwn"
+      ],
+      "b": [
+        "मोन गोदो बिदिन्था (Past Indefinite) दिन्थिग्रा बेखेवफा"
+      ],
+      "e": [
+        "a past tense / remote past suffix used on verbs and predicates"
+      ],
+      "examples": [
+        "तुलारामा सानस्रि गाहायमोन",
+        "थांदोंमोन",
+        "जायामोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 72, 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "157",
+      "suffix": "गौमोन",
+      "homonym": null,
+      "category": "tense_mood",
+      "variants": [],
+      "surface_forms": [
+        "गौमोन"
+      ],
+      "ipa": "gɯumɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gəumən"
+      ],
+      "r": [
+        "gwumwn"
+      ],
+      "b": [
+        "गौमोन गोदो बिदिन्था (Preterite Conditional) दिन्थिग्रा थाइजा बेखेवफा"
+      ],
+      "e": [
+        "a verbal suffix forming the preterite conditional tense ('would have ...')"
+      ],
+      "examples": [
+        "थांगौमोन",
+        "जगौमोन",
+        "दानगौमोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 72-75)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "158",
+      "suffix": "गोन",
+      "homonym": null,
+      "category": "tense_mood",
+      "variants": [],
+      "surface_forms": [
+        "गोन"
+      ],
+      "ipa": "gɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gən"
+      ],
+      "r": [
+        "gwn"
+      ],
+      "b": [
+        "इयुन बिदिन्था (Future Tense) आरो इयुन खावलायनाय महर दिन्थिग्रा थाइजा बेखेवफा"
+      ],
+      "e": [
+        "a verbal suffix forming the future tense and future imperative ('will ...')"
+      ],
+      "examples": [
+        "बिसोर गाबोन थांगोन",
+        "जगोन",
+        "दानगोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 71-75)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "159",
+      "suffix": "गौ",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "गौ"
+      ],
+      "ipa": "gɯu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gəu"
+      ],
+      "r": [
+        "gwu"
+      ],
+      "b": [
+        "लुबैनाय एबा नांगौ ओंथि फोरमायग्रा थाइजा दाजाबदा"
+      ],
+      "e": [
+        "a verbal modal suffix expressing desire, willingness, or necessity"
+      ],
+      "examples": [
+        "आं थांगौ",
+        "जागौ",
+        "नांगौ"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "160",
+      "suffix": "सै",
+      "homonym": null,
+      "category": "tense_mood",
+      "variants": [],
+      "surface_forms": [
+        "सै"
+      ],
+      "ipa": "sɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "səi"
+      ],
+      "r": [
+        "swi"
+      ],
+      "b": [
+        "थांखि आरो अराय दा ओंथि फोरमायग्रा थाइजा दाजाबदा"
+      ],
+      "e": [
+        "a verbal suffix expressing immediate intention or imminent action"
+      ],
+      "examples": [
+        "आं जानोसै",
+        "थांनोसै",
+        "मावथोंसै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "161",
+      "suffix": "नो",
+      "homonym": 1,
+      "category": "mood_infinitive",
+      "variants": [],
+      "surface_forms": [
+        "नो"
+      ],
+      "ipa": "nɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nə"
+      ],
+      "r": [
+        "nw"
+      ],
+      "b": [
+        "जोबथायै महर (Infinitive Mood) आरो इयुन थांखि दिन्थिग्रा थाइजा दाजाबदा"
+      ],
+      "e": [
+        "an infinitive and purposive verbal suffix ('to ...')"
+      ],
+      "examples": [
+        "आं थांनो फैबाय",
+        "आं जानो",
+        "ओंखाम जानो हमदों"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70, 71, 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "162",
+      "suffix": "नो",
+      "homonym": 2,
+      "category": "case_dative",
+      "variants": [],
+      "surface_forms": [
+        "नो"
+      ],
+      "ipa": "nɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nə"
+      ],
+      "r": [
+        "nw"
+      ],
+      "b": [
+        "लेङाइ मावजाग्रा (Indirect Object / Dative) दिन्थिग्रा बेखेवफा"
+      ],
+      "e": [
+        "a dative case suffix ('to / for') marking the indirect object"
+      ],
+      "examples": [
+        "बिबायारिनो",
+        "फोरोंगिरिनो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 70)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "163",
+      "suffix": "नि",
+      "homonym": 1,
+      "category": "mood_imperative",
+      "variants": [],
+      "surface_forms": [
+        "नि"
+      ],
+      "ipa": "ni",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ni"
+      ],
+      "r": [
+        "ni"
+      ],
+      "b": [
+        "गिबि सुबुंसाइयाव आर'ज गावनायबादि खावलायनाय महर दिन्थिग्रा थाइजा दाजाबदा"
+      ],
+      "e": [
+        "a 1st-person imperative / hortative verbal suffix ('let me / let us ...')"
+      ],
+      "examples": [
+        "आं थांनि",
+        "जों जानि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 72)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "164",
+      "suffix": "नि",
+      "homonym": 2,
+      "category": "case_genitive",
+      "variants": [],
+      "surface_forms": [
+        "नि"
+      ],
+      "ipa": "ni",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ni"
+      ],
+      "r": [
+        "ni"
+      ],
+      "b": [
+        "सोमोन्दो दिन्थिग्रा (Genitive) बेखेवफा"
+      ],
+      "e": [
+        "a genitive/possessive case suffix ('of / 's')"
+      ],
+      "examples": [
+        "आंनि",
+        "बाथ्रानि",
+        "थाइजानि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70-78)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "165",
+      "suffix": "साय",
+      "homonym": null,
+      "category": "mood_imperative",
+      "variants": [],
+      "surface_forms": [
+        "साय"
+      ],
+      "ipa": "sai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "say"
+      ],
+      "r": [
+        "sai"
+      ],
+      "b": [
+        "गुरै खावलायनाय एबा आर'ज गावनाय महर दिन्थिग्रा थाइजा दाजाबदा"
+      ],
+      "e": [
+        "a polite or gentle imperative verbal suffix"
+      ],
+      "examples": [
+        "नों जनायसाय"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 72)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "166",
+      "suffix": "आखै",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "आखै",
+        "याखै",
+        "वाखै",
+        "ाखै"
+      ],
+      "ipa": "akʰɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "akhəi"
+      ],
+      "r": [
+        "akhwi",
+        "aakhwi"
+      ],
+      "b": [
+        "थिरांथा नङै (Definite Negative) फोरमायनायाव बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a definite negative perfect verbal suffix ('has/have not yet ...')"
+      ],
+      "examples": [
+        "हराखै",
+        "जायाखै",
+        "फैयाखै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "167",
+      "suffix": "आखिसै",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "आखिसै",
+        "याखिसै",
+        "वाखिसै",
+        "ाखिसै"
+      ],
+      "ipa": "akʰisɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "akhisəi"
+      ],
+      "r": [
+        "akhiswi",
+        "aakhiswi"
+      ],
+      "b": [
+        "थिरांथा नङै (Definite Emphatic Negative) फोरमायनायाव बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a definite emphatic negative verbal suffix ('will not / has not at all ...')"
+      ],
+      "examples": [
+        "हराखिसै",
+        "जायाखिसै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "168",
+      "suffix": "आमोन",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "आमोन",
+        "यामोन",
+        "वामोन",
+        "ामोन"
+      ],
+      "ipa": "amɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "amən"
+      ],
+      "r": [
+        "amwn",
+        "aamwn"
+      ],
+      "b": [
+        "गोदो बिदिन्थायाव थिरांथा नङै (Negative Past) फोरमायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a definite negative past verbal suffix ('did not / had not ...')"
+      ],
+      "examples": [
+        "जायामोन",
+        "थाङामोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "169",
+      "suffix": "लिया",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "लिया"
+      ],
+      "ipa": "lija",
+      "variant_ipa": {},
+      "book_ipa": [
+        "lija"
+      ],
+      "r": [
+        "liya",
+        "liyaa"
+      ],
+      "b": [
+        "आरोबाव जानो एबा मावनो नङै थिरांथा (Definite Cessation Negative) फोरमायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a definite negative verbal suffix denoting cessation ('no longer / will not anymore')"
+      ],
+      "examples": [
+        "जालिया",
+        "थांलिया",
+        "फैलिया"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "170",
+      "suffix": "फोर",
+      "homonym": null,
+      "category": "nominal_plural",
+      "variants": [
+        "फ्रा"
+      ],
+      "surface_forms": [
+        "फोर",
+        "फ्रा",
+        "फोरा"
+      ],
+      "ipa": "pʰɯr",
+      "variant_ipa": {
+        "फ्रा": "pʰra"
+      },
+      "book_ipa": [
+        "phər",
+        "phra"
+      ],
+      "r": [
+        "phwr",
+        "phra",
+        "phraa"
+      ],
+      "b": [
+        "बां सानराइ (Plural) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a plural suffix attached to nouns and pronouns (contracts with nominative -आ to फ्रा)"
+      ],
+      "examples": [
+        "मानसिफोर",
+        "मानसिफ्रा",
+        "मोसौफोरा",
+        "गथ'फोर"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 76 & Affixes)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "pronoun"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "171",
+      "suffix": "खौ",
+      "homonym": null,
+      "category": "case_accusative",
+      "variants": [],
+      "surface_forms": [
+        "खौ"
+      ],
+      "ipa": "kʰɯu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khəu"
+      ],
+      "r": [
+        "khwu"
+      ],
+      "b": [
+        "मावजाग्रा (Accusative / Direct Object) दिन्थिग्रा बेखेवफा"
+      ],
+      "e": [
+        "an accusative case suffix marking the direct object"
+      ],
+      "examples": [
+        "गथ'खौ",
+        "बेखौ",
+        "नोंखौ"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70, 76, 78)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "172",
+      "suffix": "जों",
+      "homonym": null,
+      "category": "case_instrumental",
+      "variants": [],
+      "surface_forms": [
+        "जों"
+      ],
+      "ipa": "zɯŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jəŋ"
+      ],
+      "r": [
+        "jwng"
+      ],
+      "b": [
+        "हेफाजाब एबा लोगो दिन्थिग्रा (Instrumental / Comitative) बेखेवफा"
+      ],
+      "e": [
+        "an instrumental and comitative case suffix ('with / by / along with')"
+      ],
+      "examples": [
+        "आथिंजों",
+        "हेफाजाबजों",
+        "सोदोबजों"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70, 71, 76)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "173",
+      "suffix": "आव",
+      "homonym": null,
+      "category": "case_locative",
+      "variants": [],
+      "surface_forms": [
+        "आव",
+        "याव",
+        "वाव",
+        "ाव"
+      ],
+      "ipa": "au",
+      "variant_ipa": {},
+      "book_ipa": [
+        "aw"
+      ],
+      "r": [
+        "au"
+      ],
+      "b": [
+        "मुंमा आरो अनजिमा (सुबुं नङै) नि उनाव जायगा एबा सम दिन्थिग्रा बेखेवगा स्नि (Locative) बेखेवफा"
+      ],
+      "e": [
+        "a locative case suffix ('in / at / on')"
+      ],
+      "examples": [
+        "बिबाराव",
+        "बिफाङाव",
+        "दैयाव",
+        "दैफोराव",
+        "नआव",
+        "गोसोआव"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61-63, 70-76)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "174",
+      "suffix": "इ",
+      "homonym": null,
+      "category": "feminine_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "इ",
+        "ि"
+      ],
+      "ipa": "i",
+      "variant_ipa": {},
+      "book_ipa": [
+        "i"
+      ],
+      "r": [
+        "i"
+      ],
+      "b": [
+        "जो आथोन (Feminine) आरो थाइलालि (Adjectival) सोदोब दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a feminine gender and adjectival derivational suffix"
+      ],
+      "examples": [
+        "बुन्दा-बुन्दि",
+        "फुद्ला-फुद्लि",
+        "उरगा-उरगि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 76 & Affixes)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "adjective",
+        "verb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "175",
+      "suffix": "निफ्राय",
+      "homonym": null,
+      "category": "case_ablative",
+      "variants": [],
+      "surface_forms": [
+        "निफ्राय"
+      ],
+      "ipa": "nipʰrai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "niphray"
+      ],
+      "r": [
+        "niphrai"
+      ],
+      "b": [
+        "बेखेवगा बा (Ablative Case) दिन्थिग्रा सोदोब बेखेवफा"
+      ],
+      "e": [
+        "an ablative case suffix ('from / out of / since')"
+      ],
+      "examples": [
+        "गथ'निफ्राय",
+        "बिबारनिफ्राय",
+        "आंनिफ्राय",
+        "बिसोरनिफ्राय"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61-69)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adverb"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "176",
+      "suffix": "हा",
+      "homonym": null,
+      "category": "case_genitive",
+      "variants": [],
+      "surface_forms": [
+        "हा"
+      ],
+      "ipa": "ha",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ha"
+      ],
+      "r": [
+        "ha",
+        "haa"
+      ],
+      "b": [
+        "थाइजाजों सोमोन्दो लाखिनो ज'ग्रा बेखेवगा द' (Genitive Case) बेखेवफा"
+      ],
+      "e": [
+        "a genitive/possessive case suffix linking a noun to a verb ('belonging to / has')"
+      ],
+      "examples": [
+        "गथ'हा",
+        "हांसोहा",
+        "बिबारहा",
+        "बिफांहा",
+        "थाइजाहा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61-63, 70)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun",
+        "adjective",
+        "numeral"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "177",
+      "suffix": "नियाव",
+      "homonym": null,
+      "category": "case_locative_animate",
+      "variants": [],
+      "surface_forms": [
+        "नियाव"
+      ],
+      "ipa": "nijau",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nijaw"
+      ],
+      "r": [
+        "niyau"
+      ],
+      "b": [
+        "मुंराइ आरो जिउ जुनाद दिन्थिग्रा मुंमानि उनाव ज'ग्रा बेखेवगा स्नि (Animate Locative) बेखेवफा"
+      ],
+      "e": [
+        "an animate/pronominal locative case suffix ('with / at / near a person or living being')"
+      ],
+      "examples": [
+        "गथ'नियाव",
+        "हांसोनियाव",
+        "आंनियाव",
+        "बिनियाव",
+        "नोंथांमोननियाव"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61-62, 68-69)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "178",
+      "suffix": "ओ",
+      "homonym": 3,
+      "category": "case_nominative_pronoun",
+      "variants": [],
+      "surface_forms": [
+        "ओ",
+        "यो",
+        "ो"
+      ],
+      "ipa": "ɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ə"
+      ],
+      "r": [
+        "w"
+      ],
+      "b": [
+        "मुंराइनि उनाव थिरांथा (Definitive) दिन्थिनो ज'ग्रा बेखेवगा से (Nominative) बेखेवफा"
+      ],
+      "e": [
+        "a definitive nominative case suffix attached to pronouns (triggers ं -> ङ sandhi: आङो, जोङो, नोङो)"
+      ],
+      "examples": [
+        "आङो",
+        "जोङो",
+        "नोङो",
+        "नोंसोरो",
+        "बियो",
+        "बिसोरो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61, 68-69)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "pronoun"
+      ],
+      "result_pos": "pronoun"
+    },
+    {
+      "id": "179",
+      "suffix": "सोर",
+      "homonym": null,
+      "category": "pronoun_plural",
+      "variants": [],
+      "surface_forms": [
+        "सोर"
+      ],
+      "ipa": "sɯr",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sər"
+      ],
+      "r": [
+        "swr"
+      ],
+      "b": [
+        "मान गैयै गेजेर आरो उजेर सुबुंसाइ मुंराइनि बां सानराइ (Plural) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a plural suffix used on non-honorific 2nd- and 3rd-person pronouns"
+      ],
+      "examples": [
+        "नोंसोर",
+        "बिसोर",
+        "बैसोर"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 67-69)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "pronoun"
+      ],
+      "result_pos": "pronoun"
+    },
+    {
+      "id": "180",
+      "suffix": "मोन",
+      "homonym": 2,
+      "category": "pronoun_plural_honorific",
+      "variants": [],
+      "surface_forms": [
+        "मोन"
+      ],
+      "ipa": "mɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "mən"
+      ],
+      "r": [
+        "mwn"
+      ],
+      "b": [
+        "मान गोनां मुंराइ आरो सुबुंनि बां सानराइ (Honorific / Associative Plural) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an honorific or associative plural suffix attached to honorific pronouns and kinship/personal nouns"
+      ],
+      "examples": [
+        "नोंथांमोन",
+        "बिथांमोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 67-68)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "pronoun",
+        "noun"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "181",
+      "suffix": "थां",
+      "homonym": null,
+      "category": "pronoun_honorific",
+      "variants": [],
+      "surface_forms": [
+        "थां"
+      ],
+      "ipa": "tʰaŋ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thaŋ"
+      ],
+      "r": [
+        "thang",
+        "thaang"
+      ],
+      "b": [
+        "गेजेर आरो उजेर सुबुंसाइ मुंराइयाव मान गोनां (Honorific) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an honorific suffix forming respectful 2nd- and 3rd-person pronouns"
+      ],
+      "examples": [
+        "नोंथां",
+        "बिथां",
+        "नोंथांमोन",
+        "बिथांमोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 67-69)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "pronoun"
+      ],
+      "result_pos": "pronoun"
+    },
+    {
+      "id": "182",
+      "suffix": "गासिनो",
+      "homonym": null,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "गासिनो"
+      ],
+      "ipa": "gasinɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "gasinə"
+      ],
+      "r": [
+        "gasinw",
+        "gaasinw"
+      ],
+      "b": [
+        "हाबाया सोलिगासिनो थानाय सम (Continuous Aspect) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a continuous/progressive verbal aspect suffix (used with auxiliary दं/था, e.g. 'is/was ...-ing')"
+      ],
+      "examples": [
+        "फैगासिनो दं",
+        "जागासिनो थानाय",
+        "सोलिगासिनो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 71, 72, 95)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "183",
+      "suffix": "जा",
+      "homonym": null,
+      "category": "voice_passive",
+      "variants": [],
+      "surface_forms": [
+        "जा"
+      ],
+      "ipa": "za",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ja"
+      ],
+      "r": [
+        "ja",
+        "jaa"
+      ],
+      "b": [
+        "मावजाग्रा महर एबा मोन्दांनाय (Passive / Experiential) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a passive or experiential verbal suffix ('to be ...-ed / to feel ...')"
+      ],
+      "examples": [
+        "मावजाग्रा",
+        "मोनजायो",
+        "उखैजागोन",
+        "बुजायजायो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 70, 93, 97, 98)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "184",
+      "suffix": "सान्दि",
+      "homonym": null,
+      "category": "clause_temporal",
+      "variants": [],
+      "surface_forms": [
+        "सान्दि"
+      ],
+      "ipa": "sandi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sandi"
+      ],
+      "r": [
+        "sandi",
+        "saandi"
+      ],
+      "b": [
+        "जेसेबां सम थायो बेसेबां सम (As long as / While) ओंथि फोरमायग्रा जाफुङै थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a non-finite temporal verbal suffix denoting 'as long as / while'"
+      ],
+      "examples": [
+        "थासान्दि",
+        "जिव थासान्दि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 99)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "185",
+      "suffix": "जासे",
+      "homonym": null,
+      "category": "clause_extent",
+      "variants": [],
+      "surface_forms": [
+        "जासे"
+      ],
+      "ipa": "zase",
+      "variant_ipa": {},
+      "book_ipa": [
+        "jase"
+      ],
+      "r": [
+        "jase",
+        "jaase"
+      ],
+      "b": [
+        "सिमा एबा जखा (Until / As much as / To the extent of) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a verbal/extent suffix denoting 'until, up to, as much as, to the extent of'"
+      ],
+      "examples": [
+        "हमथायाजासे",
+        "मोजोमजासे"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 98 & Numeral Definitives)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "186",
+      "suffix": "सो",
+      "homonym": null,
+      "category": "particle_focus",
+      "variants": [],
+      "surface_forms": [
+        "सो"
+      ],
+      "ipa": "sɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sə"
+      ],
+      "r": [
+        "sw"
+      ],
+      "b": [
+        "सायख'नानै बोलो होनाय (Exclusive / Focus Emphatic) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an exclusive focus/emphatic suffix ('only, indeed, it is ... that')"
+      ],
+      "examples": [
+        "होमब्लासो",
+        "बेयावसो",
+        "बाहागोसो",
+        "गुबुनजों जफानानैसो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 69, 96, 99 & Affixes)",
+      "cross_ref": null,
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "any"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "187",
+      "suffix": "गिरि",
+      "homonym": null,
+      "category": "derivational_agent",
+      "variants": [],
+      "surface_forms": [
+        "गिरि"
+      ],
+      "ipa": "giri",
+      "variant_ipa": {},
+      "book_ipa": [
+        "giri"
+      ],
+      "r": [
+        "giri"
+      ],
+      "b": [
+        "खामानि मावग्रा एबा बिगोमा (Agent / Doer / Master) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an agentive/occupational nominal suffix denoting 'doer, practitioner, leader, or owner'"
+      ],
+      "examples": [
+        "लिरगिरि",
+        "फोरोंगिरि",
+        "आफादगिरि",
+        "हेफाजाबगिरि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 107, 108, 113 & Affixes)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "noun"
+    },
+    {
+      "id": "188",
+      "suffix": "सुमै",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [
+        "सुमा"
+      ],
+      "surface_forms": [
+        "सुमै",
+        "सुमा"
+      ],
+      "ipa": "sumɯi",
+      "variant_ipa": {
+        "सुमा": "suma"
+      },
+      "book_ipa": [
+        "suməi",
+        "suma"
+      ],
+      "r": [
+        "sumwi",
+        "suma",
+        "sumaa"
+      ],
+      "b": [
+        "माबा हाबायाव गोरों एबा आबुं गुन गोनां दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a derivational suffix denoting 'wise, adept, thoughtful, or richly endowed with a quality'"
+      ],
+      "examples": [
+        "सानसुमै",
+        "सानसुमा",
+        "अनसुमै",
+        "अनसुमा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 97, 107, 108)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "189",
+      "suffix": "सुलि",
+      "homonym": null,
+      "category": "derivational_feminine",
+      "variants": [],
+      "surface_forms": [
+        "सुलि"
+      ],
+      "ipa": "suli",
+      "variant_ipa": {},
+      "book_ipa": [
+        "suli"
+      ],
+      "r": [
+        "suli"
+      ],
+      "b": [
+        "हिनजाव आथोन (Feminine) नि आखुआव बाराद्राय एबा सर' ओंथि फोरमायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a feminine habitual/adjectival suffix corresponding to masculine -सुला"
+      ],
+      "examples": [
+        "धोरोमसुलि",
+        "अनसुलि",
+        "जासुलि",
+        "लुबैसुलि",
+        "लाजिसुलि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 106-107)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "result_pos": [
+        "adjective",
+        "noun"
+      ]
+    },
+    {
+      "id": "190",
+      "suffix": "फ्रोम",
+      "homonym": null,
+      "category": "distributive",
+      "variants": [
+        "फ्रोमबो"
+      ],
+      "surface_forms": [
+        "फ्रोम",
+        "फ्रोमबो"
+      ],
+      "ipa": "pʰrɯm",
+      "variant_ipa": {
+        "फ्रोमबो": "pʰrɯmbɯ"
+      },
+      "book_ipa": [
+        "phrəm",
+        "phrəmbə"
+      ],
+      "r": [
+        "phrwm",
+        "phrwmbw"
+      ],
+      "b": [
+        "खनले-खनले एबा मोनफा-मोनफा (Distributive 'every / each') दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a distributive suffix denoting 'every, each' (e.g. नफ्रोम, खनफ्रोम, सानफ्रोमबो)"
+      ],
+      "examples": [
+        "नफ्रोम",
+        "खनफ्रोम",
+        "मोनफ्रोमबो",
+        "सानफ्रोमबो"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 88, 105)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "numeral"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "191",
+      "suffix": "रोम",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "रोम"
+      ],
+      "ipa": "rɯm",
+      "variant_ipa": {},
+      "book_ipa": [
+        "rəm"
+      ],
+      "r": [
+        "rwm"
+      ],
+      "b": [
+        "मुंमा एबा थाइजानिफ्राय थाइलालि (Adjective) सोदोब दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an adjectival derivational suffix denoting '-ish, having the appearance/quality of'"
+      ],
+      "examples": [
+        "बेलारोम",
+        "थेन्थावरोम",
+        "थैरोम"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 106-107)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "192",
+      "suffix": "ग्रो",
+      "homonym": null,
+      "category": "verbal_aspect",
+      "variants": [],
+      "surface_forms": [
+        "ग्रो"
+      ],
+      "ipa": "grɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "grə"
+      ],
+      "r": [
+        "grw"
+      ],
+      "b": [
+        "सिगांनो मावना लानाय एबा जानाय (Beforehand / First) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a verbal suffix denoting 'beforehand, first, in advance'"
+      ],
+      "examples": [
+        "जाग्रोनांगौ",
+        "सिनायग्रोना",
+        "बेखेवग्रोना",
+        "बुंग्रोनानै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 101, 116, 119)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "193",
+      "suffix": "खोमा",
+      "homonym": null,
+      "category": "verbal_manner",
+      "variants": [],
+      "surface_forms": [
+        "खोमा"
+      ],
+      "ipa": "kʰɯma",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khəma"
+      ],
+      "r": [
+        "khwma",
+        "khwmaa"
+      ],
+      "b": [
+        "सिरि सिरि एबा नुजायाजासे (Secretly / Stealthily) मावनाय दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a verbal suffix denoting 'secretly, stealthily, hiddenly'"
+      ],
+      "examples": [
+        "साखोमायो",
+        "नायखोमा",
+        "थाखोमा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 119)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "194",
+      "suffix": "नांगौ",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "नांगौ"
+      ],
+      "ipa": "naŋgɯu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naŋgəu"
+      ],
+      "r": [
+        "nanggwu",
+        "naanggwu"
+      ],
+      "b": [
+        "मावथारनांगौ एबा गोनांथि (Obligation / Necessity 'must / should') दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a modal verbal suffix expressing obligation or necessity ('must, should, need to')"
+      ],
+      "examples": [
+        "थानांगौ",
+        "फज'नांगौ",
+        "दिन्थिनांगौ",
+        "सोलोंनांगौ"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 83, 105, 119)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "195",
+      "suffix": "नांगोन",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "नांगोन"
+      ],
+      "ipa": "naŋgɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naŋgən"
+      ],
+      "r": [
+        "nanggwn",
+        "naanggwn"
+      ],
+      "b": [
+        "इयुन समाव गोनांथि (Future Obligation 'will have to / will need to') दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a future modal verbal suffix expressing future obligation ('will have to / will need to')"
+      ],
+      "examples": [
+        "नाजानोबो नांगोन",
+        "सोलोंनांगोन",
+        "गोरोबनांगोन"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 94, 119)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "196",
+      "suffix": "ख्रुइ",
+      "homonym": null,
+      "category": "case_comparative",
+      "variants": [
+        "खुइ"
+      ],
+      "surface_forms": [
+        "ख्रुइ",
+        "खुइ"
+      ],
+      "ipa": "kʰrui",
+      "variant_ipa": {
+        "खुइ": "kʰui"
+      },
+      "book_ipa": [
+        "khrui",
+        "khui"
+      ],
+      "r": [
+        "khrui",
+        "khui"
+      ],
+      "b": [
+        "रुजुनाय (Comparative 'than') दिन्थिनो बेखेवगा द'नि उनाव ज'ग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a comparative suffix attached after genitive -नि ('than / compared to')"
+      ],
+      "examples": [
+        "जुनादनिखुइ",
+        "खान्थिनिखुइ",
+        "बिनिख्रुइ"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 83, 119)",
+      "cross_ref": null,
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "197",
+      "suffix": "मा",
+      "homonym": null,
+      "category": "derivational_augmentative",
+      "variants": [],
+      "surface_forms": [
+        "मा"
+      ],
+      "ipa": "ma",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ma"
+      ],
+      "r": [
+        "ma",
+        "maa"
+      ],
+      "b": [
+        "गिदिर एबा गुबै (Augmentative / Large / Main) दिन्थिग्रा मुंमा उन दाजाबदा"
+      ],
+      "e": [
+        "an augmentative nominal suffix denoting 'large, main, major' (contrast diminutive -सा)"
+      ],
+      "examples": [
+        "दाउमा",
+        "दैमा",
+        "सोदोबमा",
+        "हाग्रामा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 107)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun"
+    },
+    {
+      "id": "198",
+      "suffix": "रि",
+      "homonym": null,
+      "category": "derivational_adjectival",
+      "variants": [],
+      "surface_forms": [
+        "रि"
+      ],
+      "ipa": "ri",
+      "variant_ipa": {},
+      "book_ipa": [
+        "ri"
+      ],
+      "r": [
+        "ri"
+      ],
+      "b": [
+        "मुंमा एबा थारजानिफ्राय थाइलालि सोदोब दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an adjectival/nominalizing suffix denoting 'pertaining to / characterized by'"
+      ],
+      "examples": [
+        "बिबारि",
+        "आसारि",
+        "साहारि",
+        "नुसारि"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 86, 106, 113)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "adjective"
+    },
+    {
+      "id": "199",
+      "suffix": "फेरै",
+      "homonym": null,
+      "category": "negative_experiential",
+      "variants": [],
+      "surface_forms": [
+        "फेरै"
+      ],
+      "ipa": "pʰerɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "pherəi"
+      ],
+      "r": [
+        "pherwi"
+      ],
+      "b": [
+        "सिगां माब्लाबाबो जायाखै (Never Experienced) ओंथि फोरमायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a negative experiential suffix denoting 'never before / unprecedented'"
+      ],
+      "examples": [
+        "खोनाफेरै",
+        "नुफेरै"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, p. 113)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": [
+        "verb",
+        "adjective"
+      ]
+    },
+    {
+      "id": "200",
+      "suffix": "लाय",
+      "homonym": null,
+      "category": "verbal_reciprocal",
+      "variants": [],
+      "surface_forms": [
+        "लाय"
+      ],
+      "ipa": "lai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "lay"
+      ],
+      "r": [
+        "lai"
+      ],
+      "b": [
+        "गावजों गाव एबा फिन फिन (Reciprocal / Mutual) मावनाय दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a reciprocal verbal suffix denoting 'mutually, each other'"
+      ],
+      "examples": [
+        "रायलाय",
+        "गोरोबलाय",
+        "नांलाय",
+        "बुलाय"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 110, 117)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "inner_verbal",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "201",
+      "suffix": "थि",
+      "homonym": 2,
+      "category": "numeral_ordinal",
+      "variants": [],
+      "surface_forms": [
+        "थि"
+      ],
+      "ipa": "tʰi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thi"
+      ],
+      "r": [
+        "thi"
+      ],
+      "b": [
+        "अनजिमा सोदोबनिफ्राय फारि दिन्थिग्रा (Ordinal) सोदोब दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an ordinal numeral suffix forming ordinal numbers ('-nd, -rd, -th', e.g. नैथि 2nd, थामथि 3rd, ब्रैथि 4th, जिथि 10th)"
+      ],
+      "examples": [
+        "नैथि",
+        "थामथि",
+        "ब्रैथि",
+        "बाथि",
+        "जिथि",
+        "सेजौथि"
+      ],
+      "source": "Recall Vocabulary in Boro (p. 142); Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 61, 82, 105, 116)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral"
+      ],
+      "result_pos": [
+        "numeral",
+        "adjective"
+      ]
+    },
+    {
+      "id": "202",
+      "suffix": "फा",
+      "homonym": 2,
+      "category": "numeral_distributive",
+      "variants": [],
+      "surface_forms": [
+        "फा"
+      ],
+      "ipa": "pʰa",
+      "variant_ipa": {},
+      "book_ipa": [
+        "pha"
+      ],
+      "r": [
+        "pha",
+        "phaa"
+      ],
+      "b": [
+        "मोनफ्रोमबो एबा गावबा-गाव मोनसेयै (Distributive 'each / one each') दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a distributive suffix attached to numeral classifiers and nouns ('each, one each, every single')"
+      ],
+      "examples": [
+        "मोनफा",
+        "साफा",
+        "नफा नफा",
+        "खनफा खनफा"
+      ],
+      "source": "Dr. Madhuram Boro (Gojou Rawkhanthi, pp. 88, 94, 107)",
+      "cross_ref": null,
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "numeral",
+        "noun"
+      ],
+      "result_pos": [
+        "numeral",
+        "adverb"
+      ]
+    },
+    {
+      "id": "203",
+      "suffix": "आखैमोन",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "आखैमोन",
+        "याखैमोन",
+        "वाखैमोन",
+        "ाखैमोन"
+      ],
+      "ipa": "akʰɯimɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "akhəimən"
+      ],
+      "r": [
+        "akhwimwn",
+        "aakhwimwn"
+      ],
+      "b": [
+        "गोदो समाव नङि (Negative Past / Past Perfect) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a negative past / past perfect verbal suffix ('had not ... / did not ...')"
+      ],
+      "examples": [
+        "थाङाखैमोन",
+        "फैयाखैमोन",
+        "जायाखैमोन"
+      ],
+      "source": "Dr. Swarna Prabha Chainary (Boro Rawkhanthi, p. 131)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "204",
+      "suffix": "बायमोन",
+      "homonym": null,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "बायमोन"
+      ],
+      "ipa": "baimɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "baimən"
+      ],
+      "r": [
+        "baimwn"
+      ],
+      "b": [
+        "गोदो जाफु सम (Past Perfect) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a past perfect verbal tense suffix ('had + V3')"
+      ],
+      "examples": [
+        "थांबायमोन",
+        "थैबायमोन",
+        "जाबायमोन"
+      ],
+      "source": "Standard Bodo Grammar (Past Perfect -बाय + मोन)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "205",
+      "suffix": "नांगौमोन",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "नांगौमोन"
+      ],
+      "ipa": "naŋgɯumɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naŋgəumən"
+      ],
+      "r": [
+        "nanggwumwn",
+        "naanggwumwn"
+      ],
+      "b": [
+        "गोदो समाव मावथारनांगौमोन (Past Obligation 'should have') दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a past modal obligation suffix ('should have + V3')"
+      ],
+      "examples": [
+        "थांनांगौमोन",
+        "मावनांगौमोन"
+      ],
+      "source": "Standard Bodo Grammar (Modal -नांगौ + मोन)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "206",
+      "suffix": "हागौ",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "हागौ"
+      ],
+      "ipa": "hagɯu",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hagəu"
+      ],
+      "r": [
+        "hagwu",
+        "haagwu"
+      ],
+      "b": [
+        "जानो हानाय खाबु (Possibility 'may / might') दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a modal suffix denoting possibility or permission ('may / might')"
+      ],
+      "examples": [
+        "हाहागौ",
+        "फैहागौ",
+        "जाहागौ"
+      ],
+      "source": "Standard Bodo Grammar (Possibility Modal -हागौ)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "207",
+      "suffix": "हागौमोन",
+      "homonym": null,
+      "category": "mood_modal",
+      "variants": [],
+      "surface_forms": [
+        "हागौमोन"
+      ],
+      "ipa": "hagɯumɯn",
+      "variant_ipa": {},
+      "book_ipa": [
+        "hagəumən"
+      ],
+      "r": [
+        "hagwumwn",
+        "haagwumwn"
+      ],
+      "b": [
+        "गोदो समाव जानो हानायमोन (Unreal/Past Ability or Possibility 'could have / might have') दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a past/unreal modal suffix denoting 'could have / might have + V3'"
+      ],
+      "examples": [
+        "खालामनो हागौमोन",
+        "जाहागौमोन"
+      ],
+      "source": "Standard Bodo Grammar (Modal -हागौ + मोन)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "208",
+      "suffix": "ब्लाबो",
+      "homonym": null,
+      "category": "clause_concessive",
+      "variants": [
+        "बाबो"
+      ],
+      "surface_forms": [
+        "ब्लाबो",
+        "बाबो"
+      ],
+      "ipa": "blabɯ",
+      "variant_ipa": {
+        "बाबो": "babɯ"
+      },
+      "book_ipa": [
+        "blabə",
+        "babə"
+      ],
+      "r": [
+        "blabw",
+        "blaabw",
+        "babw",
+        "baabw"
+      ],
+      "b": [
+        "अब्लाबो एबा हेंथा थाब्लाबो (Although / Even if / Even though) ओंथि फोरमायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a concessive conditional suffix denoting 'although, even though, even if'"
+      ],
+      "examples": [
+        "गोरिबब्लाबो",
+        "हाब्लाबो",
+        "बुङाब्लाबो",
+        "थाब्लाबो"
+      ],
+      "source": "Dr. Swarna Prabha Chainary (Boro Rawkhanthi, p. 121); Dr. Madhuram Boro",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "209",
+      "suffix": "मोनब्ला",
+      "homonym": null,
+      "category": "clause_conditional_past",
+      "variants": [
+        "ब्लामोन"
+      ],
+      "surface_forms": [
+        "मोनब्ला",
+        "ब्लामोन"
+      ],
+      "ipa": "mɯnbla",
+      "variant_ipa": {
+        "ब्लामोन": "blamɯn"
+      },
+      "book_ipa": [
+        "mənbla",
+        "blamən"
+      ],
+      "r": [
+        "mwnbla",
+        "mwnblaa",
+        "blamwn",
+        "blaamwn"
+      ],
+      "b": [
+        "गोदो समाव जायाखैमोन कण्डिसन (Counterfactual Conditional 'if ... had') दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a counterfactual / 3rd-conditional suffix denoting 'if ... had + V3'"
+      ],
+      "examples": [
+        "फैमोनब्ला",
+        "फरायमोनब्ला",
+        "जामोनब्ला"
+      ],
+      "source": "Standard Bodo Grammar (Conditional -मोन + ब्ला)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "210",
+      "suffix": "आसिम",
+      "homonym": null,
+      "category": "clause_extent",
+      "variants": [
+        "जासिम"
+      ],
+      "surface_forms": [
+        "आसिम",
+        "यासिम",
+        "वासिम",
+        "ासिम",
+        "जासिम"
+      ],
+      "ipa": "asim",
+      "variant_ipa": {
+        "जासिम": "zasim"
+      },
+      "book_ipa": [
+        "asim",
+        "jasim"
+      ],
+      "r": [
+        "asim",
+        "aasim",
+        "jasim",
+        "jaasim"
+      ],
+      "b": [
+        "समनि सिमा (Until / Till) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a temporal limit suffix attached to verbs denoting 'until / till'"
+      ],
+      "examples": [
+        "फैयासिम",
+        "थाजासिम",
+        "फैजासिम"
+      ],
+      "source": "Standard Bodo Grammar (Temporal Limit -आसिम / -जासिम)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb",
+        "noun"
+      ],
+      "result_pos": "adverb"
+    },
+    {
+      "id": "211",
+      "suffix": "ना",
+      "homonym": 2,
+      "category": "interrogative_particle",
+      "variants": [],
+      "surface_forms": [
+        "ना"
+      ],
+      "ipa": "na",
+      "variant_ipa": {},
+      "book_ipa": [
+        "na"
+      ],
+      "r": [
+        "na",
+        "naa"
+      ],
+      "b": [
+        "थाइजानि उनाव जफानानै सोंनाय (Yes/No Question) दिन्थिग्रा महरथि उन दाजाबदा"
+      ],
+      "e": [
+        "an interrogative verbal clitic forming Yes/No questions (spoken variant of दा/नामा)"
+      ],
+      "examples": [
+        "थाङोना?",
+        "जाबायना?",
+        "हायोना?",
+        "थाङाना?"
+      ],
+      "source": "Dr. Swarna Prabha Chainary (Boro Rawkhanthi, p. 123)",
+      "cross_ref": null,
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "212",
+      "suffix": "दा",
+      "homonym": null,
+      "category": "interrogative_particle",
+      "variants": [],
+      "surface_forms": [
+        "दा"
+      ],
+      "ipa": "da",
+      "variant_ipa": {},
+      "book_ipa": [
+        "da"
+      ],
+      "r": [
+        "da",
+        "daa"
+      ],
+      "b": [
+        "थाइजानि उनाव जफानानै सोंनाय (Yes/No Question) दिन्थिग्रा महरथि उन दाजाबदा"
+      ],
+      "e": [
+        "an interrogative verbal clitic forming Yes/No questions"
+      ],
+      "examples": [
+        "गाबदोंदा?",
+        "थांगोनदा?",
+        "मावमारगोन दा?"
+      ],
+      "source": "Dr. Swarna Prabha Chainary (Boro Rawkhanthi, p. 123)",
+      "cross_ref": null,
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "verb",
+        "noun",
+        "adjective"
+      ],
+      "result_pos": "same"
+    },
+    {
+      "id": "213",
+      "suffix": "आसै",
+      "homonym": null,
+      "category": "negative_verbal",
+      "variants": [],
+      "surface_forms": [
+        "आसै",
+        "यासै",
+        "वासै",
+        "ासै"
+      ],
+      "ipa": "asɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "asəi"
+      ],
+      "r": [
+        "aswi",
+        "aaswi"
+      ],
+      "b": [
+        "गोदो समाव नङि (Negative Past) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a negative past verbal suffix ('did not ...')"
+      ],
+      "examples": [
+        "थाङासै",
+        "जायासै"
+      ],
+      "source": "Standard Bodo Grammar (Negative Past -आसै)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "214",
+      "suffix": "नायसै",
+      "homonym": null,
+      "category": "tense_aspect",
+      "variants": [],
+      "surface_forms": [
+        "नायसै"
+      ],
+      "ipa": "naisɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "naysəi"
+      ],
+      "r": [
+        "naiswi"
+      ],
+      "b": [
+        "सल' एबा गोदो जाथाय फोरमायनाय (Narrative Past) दिन्थिग्रा थाइजा उन दाजाबदा"
+      ],
+      "e": [
+        "a finite narrative past verbal suffix used in storytelling ('V-ed')"
+      ],
+      "examples": [
+        "होनायसै",
+        "मोननायसै",
+        "लिंबोथारनायसै",
+        "थांनायसै"
+      ],
+      "source": "Standard Literary Bodo Narrative Grammar (-नाय + -सै)",
+      "cross_ref": null,
+      "affix_type": "verbal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "verb"
+    },
+    {
+      "id": "215",
+      "suffix": "नो",
+      "homonym": 3,
+      "category": "enclitic_emphatic",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "any"
+      ],
+      "result_pos": "same",
+      "variants": [],
+      "surface_forms": [
+        "नो"
+      ],
+      "ipa": "nɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "nə"
+      ],
+      "r": [
+        "nw"
+      ],
+      "b": [
+        "बाथ्रायाव बोलो होनाय (Emphatic Enclitic) दिन्थिग्रा महरथि उन दाजाबदा"
+      ],
+      "e": [
+        "an emphatic/focus enclitic particle ('indeed, very, self')"
+      ],
+      "examples": [
+        "नोंनो",
+        "गावनो",
+        "दानो",
+        "बेनिखायनो"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 38)",
+      "cross_ref": null
+    },
+    {
+      "id": "216",
+      "suffix": "थ'",
+      "homonym": 2,
+      "category": "enclitic_emphatic",
+      "affix_type": "enclitic",
+      "slot_layer": "enclitic",
+      "applies_to": [
+        "any"
+      ],
+      "result_pos": "same",
+      "variants": [],
+      "surface_forms": [
+        "थ'"
+      ],
+      "ipa": "tʰɔ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thɔ"
+      ],
+      "r": [
+        "tho"
+      ],
+      "b": [
+        "गोरोबथि एबा बोलो दिन्थिग्रा उन महरथि दाजाबदा"
+      ],
+      "e": [
+        "a discourse/emphatic enclitic ('indeed, of course, as for')"
+      ],
+      "examples": [
+        "बेनोथ'",
+        "नोंबोथ'",
+        "बियोथ'"
+      ],
+      "source": "Gibi Raokhanthi (p. 44); Raw Aro Ronsai (p. 96)",
+      "cross_ref": null
+    },
+    {
+      "id": "217",
+      "suffix": "ओइ",
+      "homonym": 2,
+      "category": "derivational_adverbial",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "adjective",
+        "noun"
+      ],
+      "result_pos": "adverb",
+      "variants": [],
+      "surface_forms": [
+        "ओइ",
+        "ै",
+        "यै",
+        "वै"
+      ],
+      "ipa": "ɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "əi"
+      ],
+      "r": [
+        "wi"
+      ],
+      "b": [
+        "थाइलालिनिफ्राय थाइजा थाइलालि (Adverb) दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a productive adverbializing suffix forming manner adverbs from adjectives ('-ly')"
+      ],
+      "examples": [
+        "गुफुरै",
+        "मोजाङै",
+        "गोजौवै",
+        "गाहायै",
+        "लासैयै"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 17)",
+      "cross_ref": null
+    },
+    {
+      "id": "218",
+      "suffix": "सिन",
+      "homonym": 3,
+      "category": "degree_comparative",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "variants": [],
+      "surface_forms": [
+        "सिन"
+      ],
+      "ipa": "sin",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sin"
+      ],
+      "r": [
+        "sin"
+      ],
+      "b": [
+        "थाइलालि रुजुनायनि मोननैनि गेजेराव रुजुनाय (Comparative Degree) उन दाजाबदा"
+      ],
+      "e": [
+        "a comparative degree suffix attached to adjectives/adverbs ('-er, more')"
+      ],
+      "examples": [
+        "मोजांसिन",
+        "लाउसिन",
+        "गुसुंसिन",
+        "गोनांसिन"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, pp. 17, 49)",
+      "cross_ref": null
+    },
+    {
+      "id": "219",
+      "suffix": "सिनथार",
+      "homonym": null,
+      "category": "degree_superlative",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "adjective",
+        "adverb"
+      ],
+      "result_pos": "same",
+      "variants": [],
+      "surface_forms": [
+        "सिनथार"
+      ],
+      "ipa": "sintʰar",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sinthar"
+      ],
+      "r": [
+        "sinthar",
+        "sinthaar"
+      ],
+      "b": [
+        "थाइलालि रुजुनायनि गोबांनि गेजेराव रुजुनाय (Superlative Degree) उन दाजाबदा"
+      ],
+      "e": [
+        "a superlative degree suffix attached to adjectives/adverbs ('-est, most')"
+      ],
+      "examples": [
+        "साबसिनथार",
+        "मोजांसिनथार"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 17)",
+      "cross_ref": "सिन"
+    },
+    {
+      "id": "220",
+      "suffix": "खै",
+      "homonym": null,
+      "category": "case_comparative",
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun"
+      ],
+      "result_pos": "same",
+      "variants": [],
+      "surface_forms": [
+        "खै"
+      ],
+      "ipa": "kʰɯi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "khəi"
+      ],
+      "r": [
+        "khwi"
+      ],
+      "b": [
+        "रुजुनाय (Comparative 'than') दिन्थिग्रा उन दाजाबदा (ख्रुइ नि लोगो महर)"
+      ],
+      "e": [
+        "comparative suffix attached after genitive -नि ('than', variant of -ख्रुइ)"
+      ],
+      "examples": [
+        "गंसेनिखै",
+        "ननिखै"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 17)",
+      "cross_ref": "ख्रुइ"
+    },
+    {
+      "id": "221",
+      "suffix": "थि",
+      "homonym": 3,
+      "category": "derivational_abstract",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun",
+        "verb",
+        "adjective"
+      ],
+      "result_pos": "noun",
+      "variants": [],
+      "surface_forms": [
+        "थि"
+      ],
+      "ipa": "tʰi",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thi"
+      ],
+      "r": [
+        "thi"
+      ],
+      "b": [
+        "गुन दिन्थिग्रा मुंमा (Abstract Noun) दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an abstract noun derivational suffix ('-ness, -ity, -hood')"
+      ],
+      "examples": [
+        "सुबुंथि",
+        "सिनायथि",
+        "फारागथि",
+        "सानथि"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, pp. 10, 64)",
+      "cross_ref": null
+    },
+    {
+      "id": "222",
+      "suffix": "थाइ",
+      "homonym": null,
+      "category": "derivational_nominal",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "verb"
+      ],
+      "result_pos": "noun",
+      "variants": [],
+      "surface_forms": [
+        "थाइ"
+      ],
+      "ipa": "tʰai",
+      "variant_ipa": {},
+      "book_ipa": [
+        "thai"
+      ],
+      "r": [
+        "thai",
+        "thaai"
+      ],
+      "b": [
+        "थाइजानिफ्राय मुंमा सोदोब दानो बाहायग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "a nominalizing suffix forming nouns from verbs (result/work/act)"
+      ],
+      "examples": [
+        "नुथाइ",
+        "खन्थाइ",
+        "रायथाइ",
+        "लिरथाइ"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, pp. 12, 64)",
+      "cross_ref": null
+    },
+    {
+      "id": "223",
+      "suffix": "नाव",
+      "homonym": null,
+      "category": "case_locative_animate",
+      "affix_type": "nominal_suffix",
+      "slot_layer": "outer_inflectional",
+      "applies_to": [
+        "noun",
+        "pronoun"
+      ],
+      "result_pos": "same",
+      "variants": [
+        "न्याव"
+      ],
+      "surface_forms": [
+        "नाव",
+        "न्याव"
+      ],
+      "ipa": "nau",
+      "variant_ipa": {
+        "न्याव": "njau"
+      },
+      "book_ipa": [
+        "naw",
+        "nyaw"
+      ],
+      "r": [
+        "nau",
+        "nyau"
+      ],
+      "b": [
+        "मुंराइ आरो जिउ-जुनादनि उनाव ज'ग्रा मावजाथा (Animate Locative) बेखेवफा"
+      ],
+      "e": [
+        "animate/pronominal locative case suffix (short variant of -नियाव)"
+      ],
+      "examples": [
+        "आंनाव",
+        "मानसिनाव",
+        "बिसोरनाव"
+      ],
+      "source": "Kamal Kumar Brahma (Gibi Raokhanthi, pp. 6, 22-23)",
+      "cross_ref": "नियाव"
+    },
+    {
+      "id": "224",
+      "suffix": "सो",
+      "homonym": 2,
+      "category": "kinship_honorific",
+      "affix_type": "derivational_suffix",
+      "slot_layer": "derivational",
+      "applies_to": [
+        "noun"
+      ],
+      "result_pos": "noun",
+      "variants": [],
+      "surface_forms": [
+        "सो"
+      ],
+      "ipa": "sɯ",
+      "variant_ipa": {},
+      "book_ipa": [
+        "sə"
+      ],
+      "r": [
+        "sw"
+      ],
+      "b": [
+        "सोमोन्दो दिन्थिग्रा सोदोबाव मान गोनां (Honorific Kinship) दिन्थिग्रा उन दाजाबदा"
+      ],
+      "e": [
+        "an honorific suffix attached to kinship terms"
+      ],
+      "examples": [
+        "आमाइसो",
+        "बानायसो",
+        "बिहावसो",
+        "जावैसो"
+      ],
+      "source": "Prof. Madhu Ram Baro (Raw Aro Ronsai, p. 11)",
+      "cross_ref": null
+    }
+  ]
+}

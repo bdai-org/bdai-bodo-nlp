@@ -1,0 +1,577 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "description": "Curated high-frequency MT lexical overrides, spelling variants, and literary multi-word expressions",
+    "license": "CC-BY-4.0"
+  },
+  "हादोर": {
+    "gloss": "countryside",
+    "pos": "noun",
+    "r": [
+      "hadwr"
+    ],
+    "ipa": "hadɯr",
+    "e": [
+      "countryside",
+      "country",
+      "region"
+    ]
+  },
+  "हादर": {
+    "gloss": "countryside",
+    "pos": "noun",
+    "r": [
+      "hador"
+    ],
+    "ipa": "hadɔr",
+    "e": [
+      "countryside",
+      "country",
+      "province"
+    ]
+  },
+  "सोहोर": {
+    "gloss": "town",
+    "pos": "noun",
+    "r": [
+      "swhwr"
+    ],
+    "ipa": "sɯhɯr",
+    "e": [
+      "town",
+      "city"
+    ]
+  },
+  "सलʼ": {
+    "gloss": "story",
+    "pos": "noun",
+    "r": [
+      "solo"
+    ],
+    "ipa": "sɔlɔ",
+    "e": [
+      "story",
+      "tale",
+      "fable"
+    ]
+  },
+  "थासारि": {
+    "gloss": "situation",
+    "pos": "noun",
+    "r": [
+      "thasari"
+    ],
+    "ipa": "tʰasari",
+    "e": [
+      "situation",
+      "condition"
+    ]
+  },
+  "साबसिन": {
+    "gloss": "better",
+    "pos": "adjective",
+    "r": [
+      "sabsin"
+    ],
+    "ipa": "sabsin",
+    "e": [
+      "better",
+      "finer",
+      "superior"
+    ]
+  },
+  "गिथावना": {
+    "gloss": "frightening",
+    "pos": "adjective",
+    "r": [
+      "githauna"
+    ],
+    "ipa": "gitʰauna",
+    "e": [
+      "frightening",
+      "fierce",
+      "scary"
+    ]
+  },
+  "गोनांथि": {
+    "gloss": "importance",
+    "pos": "noun",
+    "r": [
+      "gwnangthi"
+    ],
+    "ipa": "gɯnaŋtʰi",
+    "e": [
+      "importance",
+      "necessity",
+      "value"
+    ]
+  },
+  "गोजोननाय": {
+    "gloss": "contentment",
+    "pos": "noun",
+    "r": [
+      "gwjwnnai"
+    ],
+    "ipa": "gɯzɯnnai",
+    "e": [
+      "contentment",
+      "peace",
+      "happiness"
+    ]
+  },
+  "लाक्जारि": {
+    "gloss": "luxury",
+    "pos": "noun",
+    "r": [
+      "lakjari"
+    ],
+    "ipa": "lakzari",
+    "e": [
+      "luxury"
+    ]
+  },
+  "माउजि": {
+    "gloss": "cat",
+    "pos": "noun",
+    "r": [
+      "mauji"
+    ],
+    "ipa": "mauzi",
+    "e": [
+      "cat"
+    ]
+  },
+  "मावजि": {
+    "gloss": "cat",
+    "pos": "noun",
+    "r": [
+      "mauji"
+    ],
+    "ipa": "mauzi",
+    "e": [
+      "cat"
+    ]
+  },
+  "बराय": {
+    "gloss": "welcome",
+    "pos": "verb",
+    "r": [
+      "borai"
+    ],
+    "ipa": "bɔrai",
+    "e": [
+      "to welcome",
+      "to receive warmly"
+    ]
+  },
+  "लिंबो": {
+    "gloss": "invite",
+    "pos": "verb",
+    "r": [
+      "lingbw"
+    ],
+    "ipa": "liŋbɯ",
+    "e": [
+      "to invite",
+      "to bring along"
+    ]
+  },
+  "दिन्थि": {
+    "gloss": "show",
+    "pos": "verb",
+    "r": [
+      "dinthi"
+    ],
+    "ipa": "dintʰi",
+    "e": [
+      "to show",
+      "to demonstrate"
+    ]
+  },
+  "गुबुन": {
+    "gloss": "different",
+    "pos": "adjective",
+    "r": [
+      "gubun"
+    ],
+    "ipa": "gubun",
+    "e": [
+      "different",
+      "other"
+    ]
+  },
+  "जाग्रा": {
+    "gloss": "edible",
+    "pos": "adjective",
+    "r": [
+      "jagra"
+    ],
+    "ipa": "zagra",
+    "e": [
+      "edible",
+      "eater"
+    ]
+  },
+  "जाग्रा आदार": {
+    "gloss": "food",
+    "pos": "noun",
+    "r": [
+      "jagra adar"
+    ],
+    "ipa": "zagra adar",
+    "e": [
+      "food",
+      "meal",
+      "edible food"
+    ]
+  },
+  "बेसेन गोसा": {
+    "gloss": "expensive",
+    "pos": "adjective",
+    "r": [
+      "besen gwsa"
+    ],
+    "ipa": "besen gɯsa",
+    "e": [
+      "expensive",
+      "costly",
+      "rich"
+    ]
+  },
+  "लोगो मोन": {
+    "gloss": "meet",
+    "pos": "verb",
+    "r": [
+      "lwgw mwn"
+    ],
+    "ipa": "lɯgɯ mɯn",
+    "e": [
+      "to meet",
+      "to encounter"
+    ]
+  },
+  "बरायै बरायै": {
+    "gloss": "warmly welcoming",
+    "pos": "adverb",
+    "r": [
+      "boraiwi boraiwi"
+    ],
+    "ipa": "bɔraiɯi bɔraiɯi",
+    "e": [
+      "warmly welcoming"
+    ],
+    "word_type": "converb"
+  },
+  "खिन्था": {
+    "gloss": "tell",
+    "pos": "verb",
+    "r": [
+      "khintha",
+      "khinthaa"
+    ],
+    "ipa": "kʰintʰa",
+    "e": [
+      "to tell",
+      "to narrate",
+      "to inform"
+    ]
+  },
+  "बरʼ": {
+    "gloss": "Bodo",
+    "pos": "noun",
+    "r": [
+      "boro",
+      "bodo"
+    ],
+    "ipa": "bɔrɔ",
+    "e": [
+      "the Bodo people",
+      "the Bodo language",
+      "a Bodo person"
+    ],
+    "senses": [
+      {
+        "gloss": "Bodo",
+        "pos": "noun",
+        "e": [
+          "the Bodo people",
+          "the Bodo language"
+        ]
+      },
+      {
+        "gloss": "boro paddy",
+        "pos": "noun",
+        "e": [
+          "a species of paddy cultivated on dried-up moor land"
+        ]
+      },
+      {
+        "gloss": "prepared paddy seedbed",
+        "pos": "noun",
+        "e": [
+          "preparation of land for planting paddy or seedlings"
+        ]
+      }
+    ]
+  },
+  "थागिबि": {
+    "gloss": "indigenous",
+    "pos": "adjective",
+    "r": [
+      "thagibi",
+      "thaagibi"
+    ],
+    "ipa": "tʰagibi",
+    "e": [
+      "indigenous",
+      "native",
+      "original inhabitant"
+    ]
+  },
+  "सुबुं": {
+    "gloss": "person",
+    "pos": "noun",
+    "r": [
+      "subung"
+    ],
+    "ipa": "subuŋ",
+    "e": [
+      "person",
+      "human being",
+      "people"
+    ]
+  },
+  "कलेज": {
+    "gloss": "college",
+    "pos": "noun",
+    "variants": [
+      "कʼलेज",
+      "खलेज",
+      "कलेज"
+    ],
+    "r": [
+      "kolej",
+      "college"
+    ],
+    "ipa": "kɔlez",
+    "e": [
+      "college"
+    ]
+  },
+  "स्कुल": {
+    "gloss": "school",
+    "pos": "noun",
+    "variants": [
+      "इस्कुल",
+      "स्खुल"
+    ],
+    "r": [
+      "skul",
+      "school"
+    ],
+    "ipa": "skul",
+    "e": [
+      "school"
+    ]
+  },
+  "अफिस": {
+    "gloss": "office",
+    "pos": "noun",
+    "variants": [
+      "अफिश"
+    ],
+    "r": [
+      "ophis",
+      "office"
+    ],
+    "ipa": "ɔpʰis",
+    "e": [
+      "office"
+    ]
+  },
+  "मालाय": {
+    "gloss": "others",
+    "pos": "noun",
+    "variants": [
+      "दस्रा"
+    ],
+    "r": [
+      "malai",
+      "maalai"
+    ],
+    "ipa": "malai",
+    "e": [
+      "others",
+      "other people",
+      "another person"
+    ]
+  },
+  "फन": {
+    "gloss": "phone",
+    "pos": "noun",
+    "variants": [
+      "फʼन",
+      "फोन"
+    ],
+    "r": [
+      "phon",
+      "phone"
+    ],
+    "ipa": "pʰɔn",
+    "e": [
+      "phone",
+      "telephone"
+    ]
+  },
+  "नामबार": {
+    "gloss": "number",
+    "pos": "noun",
+    "variants": [
+      "नम्बर",
+      "नाम्बार",
+      "नंबार"
+    ],
+    "r": [
+      "nambar",
+      "number"
+    ],
+    "ipa": "nambar",
+    "e": [
+      "number"
+    ]
+  },
+  "फन हर": {
+    "gloss": "call",
+    "pos": "verb",
+    "r": [
+      "phon hor"
+    ],
+    "ipa": "pʰɔn hɔr",
+    "e": [
+      "to call",
+      "to make a phone call"
+    ]
+  },
+  "फʼन हर": {
+    "gloss": "call",
+    "pos": "verb",
+    "r": [
+      "phon hor"
+    ],
+    "ipa": "pʰɔn hɔr",
+    "e": [
+      "to call",
+      "to make a phone call"
+    ]
+  },
+  "फोन हर": {
+    "gloss": "call",
+    "pos": "verb",
+    "r": [
+      "phon hor"
+    ],
+    "ipa": "pʰɔn hɔr",
+    "e": [
+      "to call",
+      "to make a phone call"
+    ]
+  },
+  "रं नामबार": {
+    "gloss": "wrong number",
+    "pos": "noun",
+    "r": [
+      "rong nambar"
+    ],
+    "ipa": "rɔŋ nambar",
+    "e": [
+      "wrong number"
+    ]
+  },
+  "रं नम्बर": {
+    "gloss": "wrong number",
+    "pos": "noun",
+    "r": [
+      "rong nombor"
+    ],
+    "ipa": "rɔŋ nɔmbɔr",
+    "e": [
+      "wrong number"
+    ]
+  },
+  "रं नाम्बार": {
+    "gloss": "wrong number",
+    "pos": "noun",
+    "r": [
+      "rong nambar"
+    ],
+    "ipa": "rɔŋ nambar",
+    "e": [
+      "wrong number"
+    ]
+  },
+  "रं नंबार": {
+    "gloss": "wrong number",
+    "pos": "noun",
+    "r": [
+      "rong nombar"
+    ],
+    "ipa": "rɔŋ nɔmbar",
+    "e": [
+      "wrong number"
+    ]
+  },
+  "गोसो थो": {
+    "gloss": "fall in love",
+    "pos": "verb",
+    "r": [
+      "gwsw thw"
+    ],
+    "ipa": "gɯsɯ tʰɯ",
+    "e": [
+      "to fall in love",
+      "to love"
+    ]
+  },
+  "मोजां मोन": {
+    "gloss": "love",
+    "pos": "verb",
+    "r": [
+      "mwjaang mwn"
+    ],
+    "ipa": "mɯzaŋ mɯn",
+    "e": [
+      "to love",
+      "to be fond of"
+    ]
+  },
+  "फसाय": {
+    "gloss": "like",
+    "pos": "verb",
+    "r": [
+      "phwsai",
+      "phasai"
+    ],
+    "ipa": "pʰɔsai",
+    "e": [
+      "to like",
+      "to prefer",
+      "to choose"
+    ]
+  },
+  "आखाइ": {
+    "gloss": "hand",
+    "pos": "noun",
+    "variants": [
+      "आखाय"
+    ],
+    "r": [
+      "akhai",
+      "aakhai"
+    ],
+    "ipa": "akʰai",
+    "e": [
+      "hand",
+      "arm"
+    ]
+  }
+}
