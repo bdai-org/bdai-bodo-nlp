@@ -601,6 +601,7 @@ POLYSEMOUS_WORDS: Dict[str, List[str]] = {
     "बियो": ["he/she", "this / it"],
     "गुदुं": ["hot", "hole", "opening"],
     "गरं": ["hole", "gorge", "mountain pass"],
+    "थांखि": ["goal", "purpose", "plan", "decision"],
 }
 
 # Regex detecting Bihung metalinguistic / inflected-form glosses (e.g. "the present indefinite form of the verb जा")
@@ -1262,9 +1263,19 @@ class BodoDraftTranslator:
                     features["phenomena"].append("instrumental")
                     continue
                 if sn == "नो":
-                    features["case"] = "DAT"
-                    features["tags"].append("DAT")
-                    features["phenomena"].append("dative")
+                    if features["case"] is not None:
+                        features["focus"].append("emphatic")
+                        features["tags"].append("EMPH")
+                        features["phenomena"].append("emphatic_enclitic")
+                    elif stem in ("बे", "बै"):
+                        features["case"] = "NOM"
+                        features["focus"].append("emphatic")
+                        features["tags"].append("EMPH")
+                        features["phenomena"].append("emphatic_demonstrative")
+                    else:
+                        features["case"] = "DAT"
+                        features["tags"].append("DAT")
+                        features["phenomena"].append("dative")
                     continue
                 if sn == "निफ्राय":
                     features["case"] = "ABL"
@@ -1558,12 +1569,16 @@ class BodoDraftTranslator:
             else:
                 features["role"] = "verb"
         elif is_nominalized:
-            if features["case"] == "ACC":
-                features["role"] = "object"
-            elif features["case"] in ("LOC", "INS", "DAT", "ABL", "ALL", "GEN", "COMP", "CAUSE"):
-                features["role"] = "oblique"
-            else:
-                features["role"] = "noun"
+         if features["case"] == "ACC":
+             features["role"] = "object"
+         elif features["case"] == "NOM":
+             features["role"] = "subject"
+         elif features["case"] == "GEN":
+             features["role"] = "possessive"
+         elif features["case"] in ("LOC", "INS", "DAT", "ABL", "ALL", "COMP", "CAUSE"):
+             features["role"] = "oblique"
+         else:
+             features["role"] = "noun"
         elif stem in BUILTIN_PRONOUNS:
             if features["case"] == "ACC":
                 features["role"] = "object"
@@ -2584,6 +2599,8 @@ class BodoDraftTranslator:
                         matched_la = None
                     elif key_chk == ("मोजां", "जा") and not any(hc in sentence for hc in _HEALTH_CUES):
                         matched_la = None
+                    elif key_chk == ("थांखि", "ला") and out and out[-1]["features"]["role"] in ("adj", "quantifier", "possessive"):
+                        matched_la = None
 
                 if matched_la is not None:
                     la, inf_key = matched_la
@@ -2717,6 +2734,9 @@ class BodoDraftTranslator:
         poss_owner = cur.get("_np_core") or (cur.get("stem_gloss") or cur.get("surface") or "")
         # Never stack "'s" onto a phrase that already uses "of" or "'s"
         if " of " in poss_owner.lower() or "'s" in poss_owner or str(cur.get("en", "")).lower().startswith("of "):
+            return False
+        # Nominalized actions (V-नायनि) and geographic places prefer analytic "of" ("purpose of my coming")
+        if cur["features"].get("mood") == "nominalized" or cur["features"].get("is_place"):
             return False
         # Aboutness / content head nouns ("story of ...", "importance of ...") prefer analytic "of"
         if nxt["stem"] in _OF_HEAD_NOUNS:
@@ -3346,6 +3366,24 @@ class BodoDraftTranslator:
                 grouped.pop(k_deg)
                 continue
             k_deg += 1
+        
+        # Contextual disambiguation for polysemous थांखि ("goal" / "purpose" / "plan" / "decision")
+        _clause_stems_tk = {t["stem"] for t in grouped}
+        for _ti, _tk_th in enumerate(grouped):
+            if _tk_th["stem"] != "थांखि":
+                continue
+            _prev_is_nmlz = _ti > 0 and grouped[_ti - 1]["features"].get("mood") == "nominalized"
+            _new_th_gloss = None
+            if _prev_is_nmlz:
+                _new_th_gloss = "purpose"
+            elif "ला" in _clause_stems_tk:
+                _new_th_gloss = "decision"
+            elif _clause_stems_tk & {"बानाय", "थियारि", "सालाय"}:
+                _new_th_gloss = "plan"
+            if _new_th_gloss:
+                _tk_th["stem_gloss"] = _new_th_gloss
+                _tk_th["en"] = self._render_nominal_en("थांखि", _new_th_gloss, _tk_th["features"])
+                _tk_th["features"]["phenomena"].append(f"thangkhi_sense_{_new_th_gloss}")
 
         # First merge modifiers into possessive nouns left-to-right (e.g. नोंनि + न'नि -> "your house" [GEN, inanimate])
         # so chained possessives like "नोंनि न'नि गुदुङा" stay cleanly grouped!
@@ -3363,7 +3401,12 @@ class BodoDraftTranslator:
                     or (cur_p["features"].get("is_proper_noun") and nxt_p["features"].get("is_proper_noun") and cur_p["features"].get("case") is None)
                 )
             ):
-                base_poss = nxt_p.get("_np_core") or (nxt_p["stem_gloss"] or nxt_p["surface"])
+                if nxt_p.get("_np_core"):
+                    base_poss = nxt_p["_np_core"]
+                elif nxt_p["features"].get("mood") == "nominalized":
+                    base_poss = _inflect_en_verb(nxt_p["stem_gloss"] or nxt_p["surface"], "ing")
+                else:
+                    base_poss = nxt_p["stem_gloss"] or nxt_p["surface"]
                 made_poss_pl = bool(nxt_p["features"].get("plural"))
                 if (
                     (cur_r == "quantifier" and cur_p["features"].get("plural"))
@@ -3457,7 +3500,12 @@ class BodoDraftTranslator:
                     and cur["stem"] not in BUILTIN_PRONOUNS
                     and not self._use_saxon_genitive(cur, nxt)
                 ):
-                    poss_raw = cur.get("_np_core") or (cur["stem_gloss"] or cur["surface"])
+                    if cur.get("_np_core"):
+                        poss_raw = cur["_np_core"]
+                    elif cur["features"].get("mood") == "nominalized":
+                        poss_raw = _inflect_en_verb(cur["stem_gloss"] or cur["surface"], "ing")
+                    else:
+                        poss_raw = cur["stem_gloss"] or cur["surface"]
                     poss_owner = self._format_of_possessor(poss_raw, cur)
                     if nxt_core.lower().startswith(EXISTING_DETERMINER_STARTS):
                         head_with_det = nxt_core
@@ -3549,6 +3597,18 @@ class BodoDraftTranslator:
             chunks.append(cur)
             j += 1
 
+        # Clause-final bare nominalized verb with an object/oblique (e.g. नोंखौ लोगो हमनाय -> "meeting you")
+        if (
+            len(chunks) >= 2
+            and chunks[-1]["features"].get("mood") == "nominalized"
+            and chunks[-1]["features"].get("case") is None
+            and any(c["features"]["role"] in ("object", "oblique", "adv") for c in chunks[:-1])
+            and not any(c["features"]["role"] in ("subject", "verb", "clause_verb") for c in chunks[:-1])
+        ):
+            chunks[-1]["features"]["role"] = "verb"
+            chunks[-1]["features"]["mood"] = "gerund"
+            chunks[-1]["features"]["phenomena"].append("gerund_complement")
+        
         # Clause-final -नो in a question is prospective future ("will ..."), NOT infinitive ("to ...")
         if chunks and chunks[-1]["features"]["role"] == "infinitive_verb":
             if is_question_sent or is_yn_q:
@@ -3564,6 +3624,34 @@ class BodoDraftTranslator:
             subj_parts = [c["en"] for c in chunks if c["features"]["role"] == "subject"]
             obj_parts = [c["en"] for c in chunks if c["features"]["role"] != "subject"]
             return " ".join(subj_parts + [cvb_tok["en"]] + obj_parts).strip(), None
+
+        # Detect Bodo alternative (A-not-A) question: "V-ना V-NEG" or "V ना V-NEG" -> "... or not"
+        is_alt_or_not = False
+        if (
+            len(chunks) >= 2
+            and chunks[-1]["features"]["role"] == "verb"
+            and chunks[-1]["features"].get("neg")
+            and chunks[-2]["features"]["role"] == "verb"
+            and chunks[-2]["features"].get("attached_q")
+            and not chunks[-2]["features"].get("neg")
+            and chunks[-1]["stem"] == chunks[-2]["stem"]
+        ):
+            chunks.pop()  # drop negative echo; keep affirmative V-ना as main_verb
+            is_alt_or_not = True
+            is_yn_q = True
+        elif (
+            len(chunks) >= 3
+            and chunks[-1]["features"]["role"] == "verb"
+            and chunks[-1]["features"].get("neg")
+            and chunks[-2]["norm"] in ("ना", "दा", "नामा")
+            and chunks[-3]["features"]["role"] == "verb"
+            and not chunks[-3]["features"].get("neg")
+            and chunks[-1]["stem"] == chunks[-3]["stem"]
+        ):
+            chunks.pop()  # drop negative echo
+            chunks.pop()  # drop standalone ना/दा/नामा particle
+            is_alt_or_not = True
+            is_yn_q = True
 
         # Identify main clause-final verb (regular or subordinating clause_verb like -ब्ला, -मोनब्ला, -ब्लाबो, -नायखाय, -आसिम)
         main_verb = None
@@ -4167,11 +4255,14 @@ class BodoDraftTranslator:
                 wh_txt = "where"
                 obl_txt = f"{obl_txt} from".strip()
 
+            inf_txt = " ".join(
+                oc["en"] for oc in other_chunks if oc["features"]["role"] == "infinitive_verb"
+            )
             if indirect_wh:
                 verb_decl = " ".join(p for p in (v_aux, v_rest) if p)
-                parts = [lead_txt, wh_txt, subj_txt, verb_decl, obj_txt, pred_txt, obl_txt]
+                parts = [lead_txt, wh_txt, subj_txt, verb_decl, inf_txt, obj_txt, pred_txt, obl_txt]
             else:
-                parts = [lead_txt, wh_txt, inv_aux, subj_txt, inv_rest, obj_txt, pred_txt, obl_txt]
+                parts = [lead_txt, wh_txt, inv_aux, subj_txt, inv_rest, inf_txt, obj_txt, pred_txt, obl_txt]
             return " ".join(p for p in parts if p).strip(), lead_subord
 
         # Yes/No Question Assembly (Auxiliary Inversion!)
@@ -4194,7 +4285,11 @@ class BodoDraftTranslator:
                     main_verb["stem"], main_verb["stem_gloss"], f_base,
                     subj_person=1, subj_num="pl", cond_style=cond_style, caus_obj=caus_obj_txt,
                 )
-            parts = lead_interjs + [inv_aux, subj_txt, inv_rest, obj_txt, pred_txt, obl_txt]
+            inf_txt = " ".join(
+                oc["en"] for oc in other_chunks if oc["features"]["role"] == "infinitive_verb"
+            )
+            alt_tail = "or not" if is_alt_or_not else ""
+            parts = lead_interjs + [inv_aux, subj_txt, inv_rest, inf_txt, obj_txt, pred_txt, obl_txt, alt_tail]
             return " ".join(p for p in parts if p).strip(), lead_subord
 
         # English prepositional-object verbs (e.g. ने / नेथ' "wait" + ACC -> "wait for [me]", नाय "look" -> "look at")
@@ -4392,6 +4487,87 @@ class BodoDraftTranslator:
         else:
             analyzed_core = analyzed
 
+        # --- Special Pattern C: Medial Equational Copula जाबाय ("X-आ(नो) जाबाय Y" -> "X is [that] Y") ---
+        jabay_idx = next(
+            (
+                idx for idx, t in enumerate(analyzed_core)
+                if 0 < idx < len(analyzed_core) - 1
+                and t["norm"] == "जाबाय"
+                and not any(lt["features"]["role"] in ("verb", "clause_verb") for lt in analyzed_core[:idx])
+            ),
+            None,
+        )
+        if jabay_idx is not None:
+            lhs_toks = analyzed_core[:jabay_idx]
+            rhs_toks = analyzed_core[jabay_idx + 1 :]
+            if lhs_toks and lhs_toks[-1]["stem"] == "थांखि":
+                rhs_last_mood = rhs_toks[-1]["features"].get("mood") if rhs_toks else None
+                rhs_has_fut = any(rt["features"].get("tense") == "future" for rt in rhs_toks)
+                lhs_has_nmlz = any(lt["features"].get("mood") == "nominalized" for lt in lhs_toks[:-1])
+                chosen_th = None
+                if lhs_has_nmlz or rhs_last_mood in ("infinitive", "nominalized"):
+                    chosen_th = "purpose"
+                elif rhs_has_fut:
+                    chosen_th = "plan"
+                if chosen_th:
+                    lhs_toks = [dict(t, features=dict(t["features"])) for t in lhs_toks]
+                    lhs_toks[-1]["stem_gloss"] = chosen_th
+                    lhs_toks[-1]["en"] = self._render_nominal_en("थांखि", chosen_th, lhs_toks[-1]["features"])
+
+            lhs_en, _ = self._assemble_clause_svo(lhs_toks, is_question_sent=False, discourse_gender=discourse_gender)
+            if lhs_toks and lhs_toks[-1]["features"].get("case") == "NOM" and lhs_toks[-1]["stem"] not in BUILTIN_PRONOUNS:
+                lhs_en = _add_definite_the(lhs_en, lhs_toks[-1]["features"], is_pronoun=False)
+
+            rhs_en, rhs_sub = self._assemble_clause_svo(rhs_toks, is_question_sent=is_q, discourse_gender=discourse_gender)
+            if rhs_sub:
+                rhs_en = f"{rhs_sub} {rhs_en}".strip()
+
+            lhs_is_pl = bool(lhs_toks and lhs_toks[-1]["features"].get("plural"))
+            cop_eq = "are" if lhs_is_pl else "is"
+            rhs_is_finite = any(
+                rt["features"]["role"] == "verb"
+                and rt["features"].get("mood") not in ("infinitive", "gerund", "nominalized")
+                for rt in rhs_toks
+            )
+            linker_eq = f"{cop_eq} that" if rhs_is_finite else cop_eq
+            en_draft = f"{lhs_en} {linker_eq} {rhs_en}".strip()
+            en_draft = re.sub(r"\s+([,?!.])", r"\1", en_draft)
+            if tag_suffix:
+                en_draft = en_draft.rstrip(",. ") + tag_suffix
+            if en_draft:
+                en_draft = en_draft[0].upper() + en_draft[1:]
+                if end_punct and not en_draft.endswith((".", "?", "!")):
+                    en_draft += end_punct
+
+            analyzed_core[jabay_idx]["literal"] = "is[COP]"
+            phens = ["equational_copula_jabay"]
+            for t in analyzed:
+                for ph in t["features"].get("phenomena", []):
+                    if ph not in phens:
+                        phens.append(ph)
+            gram_slots = []
+            for t in analyzed:
+                p0 = t["pos"][0].rstrip(".").upper() if t["pos"] else t["features"]["role"].upper()
+                tags_t = ".".join(t["features"].get("tags") or [])
+                gram_slots.append(f"{p0}[{tags_t}]" if tags_t else p0)
+            known_cnt = sum(1 for t in analyzed if t["known"])
+            for t_clean in analyzed:
+                t_clean.pop("_alt_analyses", None)
+                t_clean.pop("_orig_ref", None)
+            return {
+                "brx": raw,
+                "en_draft": en_draft,
+                "en_literal": " ".join(t["literal"] for t in analyzed),
+                "grammatical_analysis": " + ".join(gram_slots),
+                "resolved_gender": discourse_gender,
+                "ambiguities": [],
+                "verified_match": self.verified_tm.get(self.g2p.normalize_bodo(raw).rstrip("।.?! ")),
+                "tokens": analyzed,
+                "idioms": [{"brx": t["surface"], "en": t["en"], "pos": t["pos"]} for t in analyzed if t["is_mwe"]],
+                "phenomena": phens,
+                "coverage": round(known_cnt / len(analyzed), 3) if analyzed else 1.0,
+            }
+        
         # Detect Conditional Type 2 vs Type 3 across the whole sentence
         has_goumwn = any(t["features"].get("mood") == "conditional" for t in analyzed_core)
         has_mwnbla = any(t["features"].get("mood") == "if_past_perf" for t in analyzed_core)

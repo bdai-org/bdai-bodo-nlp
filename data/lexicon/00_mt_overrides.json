@@ -176,6 +176,13 @@
       "to bring along"
     ]
   },
+  "लुबै": {
+    "gloss": "want",
+    "pos": "verb",
+    "r": ["lubwi"],
+    "ipa": "lubɯi",
+    "e": ["to want", "to desire", "to wish"]
+  },
   "दिन्थि": {
     "gloss": "show",
     "pos": "verb",
@@ -573,5 +580,33 @@
       "hand",
       "arm"
     ]
+  },
+  "जोबथा": {
+    "gloss": "final",
+    "pos": "adjective",
+    "r": ["jwbtha", "zwbtha"],
+    "ipa": "zɯbtʰa",
+    "e": ["final", "last", "ultimate"]
+  },
+  "थांखि": {
+    "gloss": "goal",
+    "pos": "noun",
+    "r": ["thangkhi", "thaangkhi"],
+    "ipa": "tʰaŋkʰi",
+    "e": ["goal", "purpose", "plan", "decision", "aim", "objective"]
+  },
+  "लोगो हम": {
+    "gloss": "meet",
+    "pos": "verb",
+    "r": ["lwgw hom"],
+    "ipa": "lɯgɯ hɔm",
+    "e": ["to meet", "to meet up with"]
+  },
+  "थांखि ला": {
+    "gloss": "decide",
+    "pos": "verb",
+    "r": ["thangkhi la", "thaangkhi laa"],
+    "ipa": "tʰaŋkʰi la",
+    "e": ["to decide", "to make a decision", "to aim"]
   }
 }

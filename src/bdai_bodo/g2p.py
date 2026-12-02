@@ -473,7 +473,10 @@ class Token:
 # ==============================================================================
 def _find_json_file(candidates: Sequence[str]) -> Optional[Path]:
     base_dir = Path(__file__).resolve().parent
+    repo_morph = base_dir.parents[1] / "data" / "morphology" if len(base_dir.parents) >= 2 else None
     search_dirs = [
+        *([repo_morph] if repo_morph is not None else []),
+        Path("data") / "morphology",
         base_dir / "data_json", base_dir / "bihung_json", base_dir,
         Path("data_json"), Path("bihung_json"), Path("."),
     ]
@@ -482,7 +485,7 @@ def _find_json_file(candidates: Sequence[str]) -> Optional[Path]:
             continue
         for name in candidates:
             p = directory / name
-            if p.exists():
+            if p.is_file():
                 return p
     return None
 
@@ -876,20 +879,19 @@ class PrefixInventory:
 _DEFAULT_SUFFIX_INVENTORY: Optional[SuffixInventory] = None
 _DEFAULT_PREFIX_INVENTORY: Optional[PrefixInventory] = None
 
-
 def load_prefixes(path: Optional[Union[str, Path]] = None) -> PrefixInventory:
-    """Load prefixes.json from an explicit path or beside g2p.py."""
+    """Load prefixes.json from an explicit path or data/morphology."""
     if path is not None:
         return PrefixInventory.from_json(path)
-    found = _find_json_file(("prefixes.json"))
+    found = _find_json_file(("prefixes.json",))
     return PrefixInventory.from_json(found) if found is not None else PrefixInventory()
 
 
 def load_suffixes(path: Optional[Union[str, Path]] = None) -> SuffixInventory:
-    """Load suffixes.json from an explicit path or beside g2p.py."""
+    """Load suffixes.json from an explicit path or data/morphology."""
     if path is not None:
         return SuffixInventory.from_json(path)
-    found = _find_json_file(("suffixes.json"))
+    found = _find_json_file(("suffixes.json",))
     return SuffixInventory.from_json(found) if found is not None else SuffixInventory()
 
 
@@ -911,10 +913,11 @@ def get_default_prefix_inventory() -> PrefixInventory:
 # Forward Pipeline: Devanagari -> IPA & Standardized Roman
 # ==============================================================================
 def normalize_bodo(text: str) -> str:
-    """NFC-normalize and unify all Bodo apostrophe variants to U+02BC."""
+    """NFC-normalize, unify Bodo apostrophes to U+02BC, and collapse duplicate anusvara (ंं -> ं)."""
     text = unicodedata.normalize("NFC", text.strip())
     for ap in APOSTROPHES:
         text = text.replace(ap, "\u02bc")
+    text = re.sub(r"\u0902{2,}", "\u0902", text)
     return text
 
 
